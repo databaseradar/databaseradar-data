@@ -21,4 +21,4 @@ Editorial text such as overviews, comparisons and FAQs is not part of this repos
 
 ## Corrections
 
-Found a wrong version, license or date? Open an issue with a link to the primary source, or email corrections@databaseradar.com. Records are updated on the site first and exported here.
+Found a wrong version, license or date? Open an issue with a link to the primary source, or email corrections@databaseradar.com. Records are updated on the site first; this repository syncs from databaseradar.com/open-data/ every day.

@@ -1,0 +1,93 @@
+{
+  "slug": "aerospike",
+  "name": "Aerospike, Inc.",
+  "org_type": "company",
+  "website": "https://aerospike.com",
+  "hq": {
+    "city": "Mountain View",
+    "region": "CA",
+    "country": "US"
+  },
+  "founded_year": 2009,
+  "founders": [
+    {
+      "name": "Brian Bulkowski",
+      "role": "Co-founder"
+    },
+    {
+      "name": "Srini V. Srinivasan",
+      "role": "Co-founder"
+    },
+    {
+      "name": "Gian-Paolo Musumeci",
+      "role": "Co-founder"
+    }
+  ],
+  "ownership": "private",
+  "products": [
+    "aerospike"
+  ],
+  "funding_total_usd": 161000000,
+  "funding_notes": "Computed from disclosed round amounts only ($20M Series C 2014, $32M Series D 2019, $109M growth round 2024). Earlier rounds, including 2012 funding from NEA, Draper Associates, Columbus Nova Technology Partners and Alsop Louie Partners, were not disclosed and are excluded, so the true total is higher.",
+  "funding_rounds": [
+    {
+      "date": "2024-04-04",
+      "round": "Growth",
+      "amount_usd": 109000000,
+      "lead_investors": [
+        "Sumeru Equity Partners"
+      ],
+      "investors": [
+        "Alsop Louie Partners"
+      ],
+      "source": "https://aerospike.com/news/aerospike-closes-109m-in-growth-capital-from-sumeru-equity-partners/"
+    },
+    {
+      "date": "2019-11-18",
+      "round": "Series D",
+      "amount_usd": 32000000,
+      "lead_investors": [
+        "Triangle Peak Partners"
+      ],
+      "investors": [
+        "NewView Capital",
+        "Alsop Louie Partners",
+        "Eastward Capital Partners"
+      ],
+      "source": "https://aerospike.com/news/press-release/raises-32-million-series-D-round"
+    },
+    {
+      "date": "2014-06-24",
+      "round": "Series C",
+      "amount_usd": 20000000,
+      "lead_investors": [
+        "New Enterprise Associates"
+      ],
+      "investors": [
+        "Columbus Nova Technology Partners",
+        "Alsop Louie Partners",
+        "Regis McKenna"
+      ],
+      "source": "https://dataconomy.com/2014/06/25/aerospike-gain-20-million-funding-plan-expand-new-markets/"
+    }
+  ],
+  "acquisitions": [
+    {
+      "date": "2012-08-01",
+      "target_name": "AlchemyDB",
+      "summary": "Added the AlchemyDB NoSQL engine to broaden the data models the database could serve. The source gives only August 2012, so the day is approximate.",
+      "amount_usd": null,
+      "source": "https://en.wikipedia.org/wiki/Aerospike_(company)"
+    }
+  ],
+  "sources": [
+    "https://aerospike.com/news/aerospike-closes-109m-in-growth-capital-from-sumeru-equity-partners/",
+    "https://aerospike.com/news/press-release/raises-32-million-series-D-round",
+    "https://aerospike.com/bio/don-dama",
+    "https://itbrief.news/story/aerospike-names-don-dama-as-chief-executive-officer",
+    "https://dataconomy.com/2014/06/25/aerospike-gain-20-million-funding-plan-expand-new-markets/",
+    "https://en.wikipedia.org/wiki/Aerospike_(company)"
+  ],
+  "last_verified": "2026-12-03",
+  "profile_url": "https://databaseradar.com/companies/aerospike/"
+}

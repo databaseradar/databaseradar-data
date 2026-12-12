@@ -1,0 +1,43 @@
+{
+  "slug": "risingwave-labs",
+  "name": "RisingWave Labs",
+  "org_type": "company",
+  "website": "https://risingwave.com",
+  "hq": {
+    "city": "San Francisco",
+    "region": "CA",
+    "country": "US"
+  },
+  "founded_year": null,
+  "founders": [
+    {
+      "name": "Yingjun Wu",
+      "role": "Founder & CEO"
+    }
+  ],
+  "ownership": "private",
+  "products": [
+    "risingwave"
+  ],
+  "funding_total_usd": 36000000,
+  "funding_notes": "Computed from the only disclosed round amount (the $36M Series A of October 2022). Coverage at the time said this brought total funding to more than $40M, which implies earlier undisclosed seed funding. No later rounds were found.",
+  "funding_rounds": [
+    {
+      "date": "2022-10-18",
+      "round": "Series A",
+      "amount_usd": 36000000,
+      "lead_investors": [
+        "Yunqi Partners"
+      ],
+      "source": "https://www.dbta.com/Editorial/News-Flashes/RisingWave-Labs-Secures-36-Million-in-Funding-Round-to-Deliver-a-Simple-Affordable-Cloud-Native-Streaming-Database-155476.aspx"
+    }
+  ],
+  "sources": [
+    "https://risingwave.com",
+    "https://www.dbta.com/Editorial/News-Flashes/RisingWave-Labs-Secures-36-Million-in-Funding-Round-to-Deliver-a-Simple-Affordable-Cloud-Native-Streaming-Database-155476.aspx",
+    "https://techtarget.com/searchdatamanagement/news/252526292/RisingWave-Labs-raises-36M-for-stream-processing-database",
+    "https://venturebeat.com/data-infrastructure/want-a-streaming-database-without-hiring-a-data-engineer-risingwave-raises-36m-bring-it-to-you"
+  ],
+  "last_verified": "2026-12-03",
+  "profile_url": "https://databaseradar.com/companies/risingwave-labs/"
+}

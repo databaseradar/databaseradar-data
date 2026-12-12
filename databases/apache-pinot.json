@@ -1,0 +1,74 @@
+{
+  "slug": "apache-pinot",
+  "name": "Apache Pinot",
+  "aliases": [
+    "Pinot"
+  ],
+  "company_slug": "apache-software-foundation",
+  "categories": [
+    "real-time-olap"
+  ],
+  "status": "active",
+  "license": "Apache-2.0",
+  "license_notes": "Apache License 2.0 under the Apache Software Foundation. StarTree sells a managed service and commercial extensions.",
+  "open_source": true,
+  "first_release_year": 2015,
+  "latest_version": "1.6.0",
+  "latest_release_date": "2026-10-28",
+  "deployment": [
+    "self-hosted",
+    "managed"
+  ],
+  "wire_compatibility": [
+    "http-rest"
+  ],
+  "query_languages": [
+    "SQL"
+  ],
+  "written_in": [
+    "Java"
+  ],
+  "website": "https://pinot.apache.org",
+  "github_repo": "https://github.com/apache/pinot",
+  "docs_url": "https://docs.pinot.apache.org",
+  "wikidata": "Q89693875",
+  "wikipedia": "https://en.wikipedia.org/wiki/Apache_Pinot",
+  "radar_ring": "trial",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "apache-druid",
+    "clickhouse",
+    "starrocks",
+    "singlestore"
+  ],
+  "sources": [
+    "https://pinot.apache.org/download/",
+    "https://pinot.apache.org/",
+    "https://github.com/apache/pinot/releases",
+    "https://raw.githubusercontent.com/apache/pinot/master/LICENSE",
+    "https://db-engines.com/en/system/Apache+Pinot",
+    "https://en.wikipedia.org/wiki/Apache_Pinot",
+    "https://pinot.apache.org/blog/2015/06/10/Open-Sourcing-Pinot",
+    "https://blogsarchive.apache.org/foundation/entry/the-apache-software-foundation-announces76",
+    "https://release-catalog.apache.org/pinot/1.6.0/index.html"
+  ],
+  "last_verified": "2026-12-03",
+  "free_access": {
+    "model": "fully-free-open-source",
+    "limits_summary": "Not applicable (Apache License 2.0 open-source project).",
+    "sources": [
+      {
+        "title": "Apache Pinot homepage",
+        "url": "https://pinot.apache.org/",
+        "checked": "2026-12-09"
+      },
+      {
+        "title": "Apache Pinot LICENSE (GitHub)",
+        "url": "https://github.com/apache/pinot/blob/master/LICENSE",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The homepage does not name the license; the software license is confirmed from the repository LICENSE file."
+  },
+  "profile_url": "https://databaseradar.com/databases/apache-pinot/"
+}

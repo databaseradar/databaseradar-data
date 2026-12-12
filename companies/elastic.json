@@ -1,0 +1,65 @@
+{
+  "slug": "elastic",
+  "name": "Elastic N.V.",
+  "org_type": "company",
+  "website": "https://www.elastic.co",
+  "hq": {
+    "city": "Amsterdam",
+    "region": null,
+    "country": "NL"
+  },
+  "offices": [
+    "San Francisco, CA, US"
+  ],
+  "founded_year": 2012,
+  "project_origin_year": 2010,
+  "founders": [
+    {
+      "name": "Shay Banon",
+      "role": "Co-founder"
+    },
+    {
+      "name": "Simon Willnauer",
+      "role": "Co-founder"
+    },
+    {
+      "name": "Steven Schuurman",
+      "role": "Co-founder"
+    },
+    {
+      "name": "Uri Boness",
+      "role": "Co-founder"
+    }
+  ],
+  "ownership": "public",
+  "ticker": "NYSE:ESTC",
+  "products": [
+    "elasticsearch"
+  ],
+  "acquisitions": [
+    {
+      "date": "2026-08-24",
+      "target_name": "Deductive AI",
+      "summary": "Adds an AI site-reliability agent that investigates production incidents across code and telemetry; this is the completion date, and the deal was first reported in June 2026.",
+      "amount_usd": null,
+      "source": "https://www.financialcontent.com/article/bizwire-2026-8-24-elastic-completes-acquisition-of-deductive-ai"
+    },
+    {
+      "date": "2025-10-09",
+      "target_name": "Jina AI",
+      "summary": "Adds open-source multimodal and multilingual embedding and reranking models for Elasticsearch; this is the completion date.",
+      "amount_usd": null,
+      "source": "https://www.businesswire.com/news/home/20251009619654/en/Elastic-Completes-Acquisition-of-Jina-AI-a-Leader-in-Frontier-Models-for-Multimodal-and-Multilingual-Search"
+    }
+  ],
+  "employees_range": "1001-5000",
+  "sources": [
+    "https://s206.q4cdn.com/471820867/files/doc_events/2026/Oct/15/Elastic-N-V-Annual-Report-2026.pdf",
+    "https://en.wikipedia.org/wiki/Elastic_NV",
+    "https://www.financialcontent.com/article/bizwire-2026-8-24-elastic-completes-acquisition-of-deductive-ai",
+    "https://siliconangle.com/2026/06/19/elastic-reportedly-acquires-site-reliability-engineering-startup-deductive-ai/",
+    "https://www.businesswire.com/news/home/20251009619654/en/Elastic-Completes-Acquisition-of-Jina-AI-a-Leader-in-Frontier-Models-for-Multimodal-and-Multilingual-Search"
+  ],
+  "last_verified": "2026-12-03",
+  "profile_url": "https://databaseradar.com/companies/elastic/"
+}

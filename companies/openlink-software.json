@@ -1,0 +1,33 @@
+{
+  "slug": "openlink-software",
+  "name": "OpenLink Software, Inc.",
+  "org_type": "company",
+  "website": "https://www.openlinksw.com/",
+  "hq": {
+    "city": "Needham Heights",
+    "region": "MA",
+    "country": "US"
+  },
+  "offices": [
+    "Croydon, GB"
+  ],
+  "founded_year": 1992,
+  "founders": [
+    {
+      "name": "Kingsley Idehen",
+      "role": "Founder, President & CEO"
+    }
+  ],
+  "ownership": "private",
+  "products": [
+    "virtuoso"
+  ],
+  "funding_notes": "No external funding rounds have been disclosed. The company started in 1992 as PAL Consulting and took the OpenLink Software name in 1993. In 1998 it acquired full rights to the Kubl database engine, which became Virtuoso.",
+  "sources": [
+    "https://www.openlinksw.com/company/",
+    "https://virtuoso.openlinksw.com/DAV/virtuoso2.openlinksw.com/content/history.html",
+    "https://www.openlinksw.com/virtuoso/"
+  ],
+  "last_verified": "2026-12-07",
+  "profile_url": "https://databaseradar.com/companies/openlink-software/"
+}

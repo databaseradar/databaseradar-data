@@ -1,0 +1,75 @@
+{
+  "slug": "mariadb",
+  "name": "MariaDB",
+  "aliases": [
+    "MariaDB Server",
+    "MariaDB Community Server"
+  ],
+  "company_slug": "mariadb-plc",
+  "categories": [
+    "relational-oltp"
+  ],
+  "status": "active",
+  "license": "GPL-2.0-only",
+  "license_notes": "The server is GPLv2; connectors are generally LGPL. Some MariaDB plc products, such as MaxScale and enterprise tooling, use the Business Source License or commercial terms. MariaDB plc was taken private by K1 Investment Management in September 2024.",
+  "open_source": true,
+  "first_release_year": 2009,
+  "latest_version": "13.1.2",
+  "latest_release_date": "2026-11-23",
+  "deployment": [
+    "self-hosted",
+    "managed"
+  ],
+  "wire_compatibility": [
+    "mysql"
+  ],
+  "query_languages": [
+    "SQL",
+    "PL/SQL"
+  ],
+  "written_in": [
+    "C",
+    "C++"
+  ],
+  "website": "https://mariadb.org",
+  "github_repo": "https://github.com/MariaDB/server",
+  "docs_url": "https://mariadb.com/docs/",
+  "wikidata": "Q787177",
+  "wikipedia": "https://en.wikipedia.org/wiki/MariaDB",
+  "radar_ring": "adopt",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "mysql",
+    "postgresql",
+    "microsoft-sql-server",
+    "oracle-database",
+    "tidb",
+    "firebird"
+  ],
+  "sources": [
+    "https://mariadb.org/about/",
+    "https://mariadb.com/docs/release-notes/community-server/13.1/13.1.2",
+    "https://mariadb.com/docs/release-notes/community-server/13.0/13.0.2",
+    "https://mariadb.com/resources/blog/mariadb-community-server-q4-2026-maintenance-releases.md",
+    "https://mariadb.com/newsroom/press-releases/k1-acquires-a-leading-database-software-company-mariadb-and-appoints-new-ceo/",
+    "https://www.infoq.com/news/2026/09/mariadb-13-released/",
+    "https://en.wikipedia.org/wiki/MariaDB"
+  ],
+  "last_verified": "2026-12-03",
+  "tags": [
+    "vector-search"
+  ],
+  "free_access": {
+    "model": "fully-free-open-source",
+    "limits_summary": "Not applicable (GPLv2 open-source server).",
+    "sources": [
+      {
+        "title": "MariaDB about",
+        "url": "https://mariadb.org/about/",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The page states MariaDB Server will remain Free and Open Source Software under GPLv2. Managed MariaDB offerings are not covered here."
+  },
+  "profile_url": "https://databaseradar.com/databases/mariadb/"
+}

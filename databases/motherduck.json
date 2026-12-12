@@ -1,0 +1,67 @@
+{
+  "slug": "motherduck",
+  "name": "MotherDuck",
+  "aliases": [
+    "MotherDuck DuckDB cloud"
+  ],
+  "company_slug": "motherduck",
+  "categories": [
+    "cloud-data-warehouse",
+    "embedded-olap"
+  ],
+  "tags": [
+    "serverless",
+    "lakehouse"
+  ],
+  "status": "active",
+  "license": "LicenseRef-Proprietary",
+  "license_notes": "MotherDuck is a proprietary managed service. It runs DuckDB, which is MIT-licensed, and clients connect with the open-source DuckDB libraries.",
+  "open_source": false,
+  "first_release_year": 2023,
+  "latest_version": "rolling",
+  "latest_release_date": null,
+  "deployment": [
+    "managed",
+    "serverless"
+  ],
+  "wire_compatibility": [
+    "postgres"
+  ],
+  "query_languages": [
+    "SQL"
+  ],
+  "written_in": [
+    "C++"
+  ],
+  "website": "https://motherduck.com",
+  "docs_url": "https://motherduck.com/docs/",
+  "alternatives": [
+    "snowflake",
+    "google-bigquery",
+    "duckdb",
+    "clickhouse",
+    "databricks"
+  ],
+  "sources": [
+    "https://motherduck.com/docs/getting-started/",
+    "https://motherduck.com/pricing/",
+    "https://motherduck.com/blog/announcing-motherduck-general-availability-data-warehousing-with-duckdb/",
+    "https://www.geekwire.com/2023/seattle-startup-motherduck-raises-52-5m-at-a-400m-valuation-to-fuel-duckdb-analytics-platform/",
+    "https://en.wikipedia.org/wiki/MotherDuck",
+    "https://motherduck.com/docs/key-tasks/authenticating-and-connecting-to-motherduck/postgres-endpoint/"
+  ],
+  "last_verified": "2026-12-11",
+  "free_access": {
+    "model": "free-tier-permanent",
+    "limits_summary": "Lite plan at $0: up to 3 internal users and 2 service accounts, 10 GB storage and 10 compute hours per month on Pulse instances; community support.",
+    "sources": [
+      {
+        "title": "MotherDuck pricing",
+        "url": "https://motherduck.com/pricing/",
+        "checked": "2026-12-11"
+      }
+    ],
+    "notes": "A 7-day Business trial is also offered without a credit card."
+  },
+  "profile_url": "https://databaseradar.com/databases/motherduck/"
+}

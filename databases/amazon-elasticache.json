@@ -1,0 +1,76 @@
+{
+  "slug": "amazon-elasticache",
+  "name": "Amazon ElastiCache",
+  "aliases": [
+    "ElastiCache",
+    "ElastiCache Serverless",
+    "AWS ElastiCache"
+  ],
+  "company_slug": "amazon-web-services",
+  "categories": [
+    "in-memory-kv"
+  ],
+  "tags": [
+    "serverless",
+    "cloud-native",
+    "vector-search"
+  ],
+  "status": "active",
+  "license": "LicenseRef-Proprietary",
+  "license_notes": "The managed service is proprietary AWS software. The engines it runs keep their own licenses: Valkey is BSD-3-Clause and Memcached is BSD-3-Clause. The Redis OSS engine is offered only up to version 7.1, which predates the 2024 move of Redis 7.4+ to RSALv2/SSPLv1 (and the later AGPLv3 option in Redis 8).",
+  "open_source": false,
+  "first_release_year": 2011,
+  "latest_version": "rolling",
+  "latest_release_date": null,
+  "deployment": [
+    "managed",
+    "serverless"
+  ],
+  "wire_compatibility": [
+    "redis",
+    "memcached"
+  ],
+  "query_languages": [
+    "Redis commands",
+    "Lua",
+    "Memcached commands"
+  ],
+  "written_in": [],
+  "website": "https://aws.amazon.com/elasticache/",
+  "docs_url": "https://docs.aws.amazon.com/AmazonElastiCache/latest/dg/WhatIs.html",
+  "wikidata": "Q28035268",
+  "wikipedia": "https://en.wikipedia.org/wiki/Amazon_ElastiCache",
+  "alternatives": [
+    "valkey",
+    "redis",
+    "memcached",
+    "upstash-redis",
+    "dragonfly",
+    "hazelcast"
+  ],
+  "sources": [
+    "https://aws.amazon.com/elasticache/pricing/",
+    "https://docs.aws.amazon.com/AmazonElastiCache/latest/dg/WhatIs.html",
+    "https://docs.aws.amazon.com/AmazonElastiCache/latest/dg/WhatIs.corecomponents.html",
+    "https://docs.aws.amazon.com/AmazonElastiCache/latest/dg/engine-versions.html",
+    "https://docs.aws.amazon.com/AmazonElastiCache/latest/dg/quota-limits.md",
+    "https://aws.amazon.com/about-aws/whats-new/2011/08/22/announcing-amazon-elasticache",
+    "https://aws.amazon.com/blogs/aws/amazon-elasticache-now-with-a-dash-of-redis/",
+    "https://aws.amazon.com/about-aws/whats-new/2023/11/amazon-elasticache-serverless",
+    "https://aws.amazon.com/about-aws/whats-new/2024/10/amazon-elasticache-valkey"
+  ],
+  "last_verified": "2026-12-07",
+  "free_access": {
+    "model": "free-credits",
+    "limits_summary": "Accounts created before July 15, 2025: 750 hours of cache.t3.micro free for up to 12 months and 15 GiB data transfer out per month for one year. Accounts created after: $100 in credits plus up to an additional $100 for activating foundational services; then a paid plan is needed. No data transfer charge for traffic in or out of the node itself.",
+    "sources": [
+      {
+        "title": "Amazon ElastiCache pricing",
+        "url": "https://aws.amazon.com/elasticache/pricing/",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "Free usage does not accumulate month to month. The older Free Tier excludes ElastiCache Serverless."
+  },
+  "profile_url": "https://databaseradar.com/databases/amazon-elasticache/"
+}

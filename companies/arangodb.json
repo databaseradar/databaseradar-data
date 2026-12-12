@@ -1,0 +1,67 @@
+{
+  "slug": "arangodb",
+  "name": "Arango (ArangoDB Inc.)",
+  "org_type": "company",
+  "website": "https://arango.ai",
+  "hq": {
+    "city": "San Francisco",
+    "region": "CA",
+    "country": "US"
+  },
+  "offices": [
+    "Cologne, DE"
+  ],
+  "founded_year": 2014,
+  "project_origin_year": 2011,
+  "founders": [
+    {
+      "name": "Claudius Weinberger",
+      "role": "Co-founder"
+    },
+    {
+      "name": "Frank Celler",
+      "role": "Co-founder"
+    }
+  ],
+  "ownership": "private",
+  "products": [
+    "arangodb"
+  ],
+  "funding_total_usd": 47000000,
+  "funding_notes": "The company reported $47M raised in total at the October 2021 Series B, which includes a January 2017 seed round of about EUR 4.2M led by Target Partners (exact date not verified, so it is not listed as a separate round). ORIX USA later announced a strategic investment in the company. Its date and amount could not be verified because the announcement page was not accessible, so it is excluded.",
+  "funding_rounds": [
+    {
+      "date": "2021-10-06",
+      "round": "Series B",
+      "amount_usd": 27800000,
+      "lead_investors": [
+        "Iris Capital"
+      ],
+      "investors": [
+        "Bow Capital",
+        "Target Partners",
+        "New Forge"
+      ],
+      "source": "https://arango.ai/news/arangodb-announces-27-8-million-series-b-investment-to-accelerate-development-of-next-generation-graph-ml-providing-advanced-analytics-and-ai-capabilities-at-enterprise-scale/"
+    },
+    {
+      "date": "2019-03-14",
+      "round": "Series A",
+      "amount_usd": 10000000,
+      "lead_investors": [
+        "Bow Capital"
+      ],
+      "source": "https://www.prweb.com/releases/arangodb-secures-10-million-series-a-investment-as-global-demand-for-its-native-multi-model-database-accelerates-868856690.html"
+    }
+  ],
+  "sources": [
+    "https://arango.ai/news/arangodb-announces-27-8-million-series-b-investment-to-accelerate-development-of-next-generation-graph-ml-providing-advanced-analytics-and-ai-capabilities-at-enterprise-scale/",
+    "https://www.prweb.com/releases/arangodb-secures-10-million-series-a-investment-as-global-demand-for-its-native-multi-model-database-accelerates-868856690.html",
+    "https://venturebeat.com/2021/10/06/open-source-graph-database-company-arangodb-raises-27-8m/",
+    "https://www.businesswire.com/news/home/20251028548303/en/Arango-Launches-AI-Data-Platform-at-NVIDIA-GTC-Introducing-Contextual-AI-Enterprise-AI-Powered-by-Business-Context",
+    "https://en.wikipedia.org/wiki/ArangoDB",
+    "https://docs.arango.ai/arangodb/stable/release-notes/"
+  ],
+  "last_verified": "2026-12-03",
+  "profile_url": "https://databaseradar.com/companies/arangodb/"
+}

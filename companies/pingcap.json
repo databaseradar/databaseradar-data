@@ -1,0 +1,85 @@
+{
+  "slug": "pingcap",
+  "name": "PingCAP",
+  "org_type": "company",
+  "website": "https://www.pingcap.com",
+  "hq": {
+    "city": "Sunnyvale",
+    "region": "CA",
+    "country": "US"
+  },
+  "offices": [
+    "Beijing, CN",
+    "Singapore, SG",
+    "Kuala Lumpur, MY",
+    "Tokyo, JP"
+  ],
+  "founded_year": 2015,
+  "founders": [
+    {
+      "name": "Max Liu",
+      "role": "Co-founder & CEO"
+    },
+    {
+      "name": "Ed Huang",
+      "role": "Co-founder & CTO"
+    },
+    {
+      "name": "Dylan Cui",
+      "role": "Co-founder"
+    }
+  ],
+  "ownership": "private",
+  "products": [
+    "tidb"
+  ],
+  "funding_total_usd": 341600000,
+  "funding_notes": "Reported total as of the November 2020 Series D. Rounds before Series C are not itemized. No later rounds were found.",
+  "funding_rounds": [
+    {
+      "date": "2020-11-16",
+      "round": "Series D",
+      "amount_usd": 270000000,
+      "lead_investors": [
+        "GGV Capital",
+        "Access Technology Ventures",
+        "Anatole Investment",
+        "Jeneration Capital",
+        "5Y Capital"
+      ],
+      "investors": [
+        "Coatue",
+        "Bertelsmann Asia Investment Fund",
+        "FutureX Capital",
+        "Kunlun Capital",
+        "Trustbridge Partners",
+        "Matrix Partners China",
+        "Yunqi Partners"
+      ],
+      "source": "https://techcrunch.com/2020/11/16/pingcap-the-open-source-developer-behind-tidb-closes-270-million-series-d"
+    },
+    {
+      "date": "2018-09-11",
+      "round": "Series C",
+      "amount_usd": 50000000,
+      "lead_investors": [
+        "Fosun",
+        "Morningside Venture Capital"
+      ],
+      "investors": [
+        "China Growth Capital",
+        "Yunqi Partners",
+        "Matrix Partners China"
+      ],
+      "source": "https://techcrunch.com/2018/09/11/tidb-developer-pingcap-wants-to-expand-in-north-america-after-raising-50m-series-c/"
+    }
+  ],
+  "sources": [
+    "https://www.pingcap.com/about-us/",
+    "https://pingcap.com/press-release/pingcap-the-company-behind-tidb-raises-270-million-in-series-d-funding/",
+    "https://techcrunch.com/2020/11/16/pingcap-the-open-source-developer-behind-tidb-closes-270-million-series-d",
+    "https://techcrunch.com/2018/09/11/tidb-developer-pingcap-wants-to-expand-in-north-america-after-raising-50m-series-c/"
+  ],
+  "last_verified": "2026-12-03",
+  "profile_url": "https://databaseradar.com/companies/pingcap/"
+}

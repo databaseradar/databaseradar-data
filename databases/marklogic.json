@@ -1,0 +1,72 @@
+{
+  "slug": "marklogic",
+  "name": "MarkLogic",
+  "aliases": [
+    "MarkLogic Server",
+    "Progress MarkLogic"
+  ],
+  "company_slug": "progress-software",
+  "categories": [
+    "native-multi-model",
+    "json-document",
+    "rdf-triple-store"
+  ],
+  "status": "active",
+  "license": "LicenseRef-Proprietary",
+  "license_notes": "Commercial license; a free developer license is available. Progress Software completed its acquisition of MarkLogic in February 2023.",
+  "open_source": false,
+  "first_release_year": 2001,
+  "latest_version": "12.1.0",
+  "latest_release_date": "2026-09-10",
+  "deployment": [
+    "self-hosted",
+    "managed"
+  ],
+  "wire_compatibility": [
+    "http-rest"
+  ],
+  "query_languages": [
+    "XQuery",
+    "JavaScript",
+    "SPARQL",
+    "SQL",
+    "Optic API"
+  ],
+  "written_in": [
+    "C++"
+  ],
+  "website": "https://www.progress.com/marklogic",
+  "docs_url": "https://docs.progress.com/bundle/marklogic-server-whats-new-12/page/topics/release-notes.html",
+  "radar_ring": "hold",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "mongodb",
+    "couchbase",
+    "arangodb",
+    "graphdb",
+    "azure-cosmos-db"
+  ],
+  "sources": [
+    "https://docs.progress.com/bundle/marklogic-server-whats-new-12/page/topics/release-notes.html",
+    "https://www.progress.com/blogs/marklogic-server-12.1--agent-ready--engineered-for-greater-efficiency",
+    "https://www.nasdaq.com/press-release/progress-completes-acquisition-of-marklogic-2023-02-07",
+    "https://en.wikipedia.org/wiki/MarkLogic_Server"
+  ],
+  "last_verified": "2026-12-03",
+  "tags": [
+    "xml"
+  ],
+  "free_access": {
+    "model": "free-tier-permanent",
+    "limits_summary": "Developer Edition: up to 1 TB of data, noncommercial use only; described as best for evaluation in development environments.",
+    "sources": [
+      {
+        "title": "MarkLogic pricing",
+        "url": "https://www.progress.com/marklogic/pricing",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The page does not say whether the free access is ongoing or time-limited."
+  },
+  "profile_url": "https://databaseradar.com/databases/marklogic/"
+}

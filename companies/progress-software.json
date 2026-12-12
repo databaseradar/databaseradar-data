@@ -1,0 +1,59 @@
+{
+  "slug": "progress-software",
+  "name": "Progress Software Corporation",
+  "org_type": "company",
+  "website": "https://www.progress.com",
+  "hq": {
+    "city": "Burlington",
+    "region": "MA",
+    "country": "US"
+  },
+  "founded_year": null,
+  "ownership": "public",
+  "ticker": "NASDAQ:PRGS",
+  "products": [
+    "marklogic"
+  ],
+  "acquisitions": [
+    {
+      "date": "2026-07-23",
+      "target_name": "Domo (AI and data platform business)",
+      "summary": "Asset purchase of Domo's cloud data integration and analytics platform, closed 2026-09-22, to extend the Progress Data Platform for AI use cases.",
+      "amount_usd": 400000000,
+      "source": "https://www.domo.com/news/press/progress-software-completes-acquisition-of-domos-ai-and-data-platform-business"
+    },
+    {
+      "date": "2025-06-30",
+      "target_name": "Nuclia",
+      "summary": "Adds an agentic retrieval-augmented generation service that extends the Progress Data Platform toward generative AI search.",
+      "amount_usd": null,
+      "source": "https://www.nasdaq.com/press-release/progress-software-acquires-nuclia-innovator-agentic-rag-ai-technology-2025-06-30"
+    },
+    {
+      "date": "2023-02-07",
+      "target_name": "MarkLogic",
+      "summary": "Bought the MarkLogic NoSQL multi-model database and semantic data platform to build out its data management portfolio. The date shown is the completion date.",
+      "amount_usd": 355000000,
+      "source": "https://www.sec.gov/Archives/edgar/data/876167/000087616723000056/pressrelease-marklogicxclo.htm"
+    },
+    {
+      "date": "2023-02-07",
+      "target_name": "MarkLogic",
+      "summary": "Bought MarkLogic, a NoSQL database for complex data and semantic metadata management. The date shown is the completion date.",
+      "amount_usd": 355000000,
+      "source": "https://www.sec.gov/Archives/edgar/data/876167/000087616723000056/pressrelease-marklogicxclo.htm"
+    }
+  ],
+  "employees_range": "1001-5000",
+  "sources": [
+    "https://www.progress.com/company",
+    "https://stockanalysis.com/stocks/prgs/company",
+    "https://www.sec.gov/Archives/edgar/data/876167/000087616723000056/pressrelease-marklogicxclo.htm",
+    "https://www.nasdaq.com/press-release/progress-completes-acquisition-of-marklogic-2023-02-07",
+    "https://www.nasdaq.com/press-release/progress-software-acquires-nuclia-innovator-agentic-rag-ai-technology-2025-06-30",
+    "https://www.progress.com/blogs/progress-software-to-acquire-domo-to-strengthen-its-ai-data-platform",
+    "https://www.domo.com/news/press/progress-software-completes-acquisition-of-domos-ai-and-data-platform-business"
+  ],
+  "last_verified": "2026-12-03",
+  "profile_url": "https://databaseradar.com/companies/progress-software/"
+}

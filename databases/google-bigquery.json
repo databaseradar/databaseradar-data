@@ -1,0 +1,61 @@
+{
+  "slug": "google-bigquery",
+  "name": "Google BigQuery",
+  "aliases": [
+    "BigQuery",
+    "BQ"
+  ],
+  "company_slug": "google",
+  "categories": [
+    "cloud-data-warehouse"
+  ],
+  "status": "active",
+  "license": "LicenseRef-Proprietary",
+  "license_notes": "Google Cloud service billed on demand by data scanned or by reserved slot capacity, plus storage.",
+  "open_source": false,
+  "first_release_year": 2010,
+  "latest_version": "rolling",
+  "latest_release_date": null,
+  "deployment": [
+    "managed",
+    "serverless"
+  ],
+  "wire_compatibility": [
+    "http-rest",
+    "grpc",
+    "odbc-jdbc-only"
+  ],
+  "query_languages": [
+    "SQL"
+  ],
+  "written_in": [],
+  "website": "https://cloud.google.com/bigquery",
+  "docs_url": "https://cloud.google.com/bigquery/docs",
+  "radar_ring": "adopt",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "snowflake",
+    "amazon-redshift",
+    "databricks",
+    "azure-synapse-analytics"
+  ],
+  "sources": [
+    "https://docs.cloud.google.com/bigquery/docs/introduction",
+    "https://cloud.googleblog.com/2011/11/google-bigquery-service-big-data.html",
+    "https://cloud.google.com/bigquery/docs/release-notes"
+  ],
+  "last_verified": "2026-12-04",
+  "free_access": {
+    "model": "free-tier-permanent",
+    "limits_summary": "Monthly free usage: first 10 GiB storage, first 1 TiB of query data processed; Storage Read API up to 300 TiB/month; Storage Write API first 2 TiB/month; batch exports up to 50 TiB/day using the shared slot pool.",
+    "sources": [
+      {
+        "title": "BigQuery pricing",
+        "url": "https://cloud.google.com/bigquery/pricing",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The page says these allowances apply during and after the free trial. Trial credit amounts are only in site-wide navigation text and not on the BigQuery page."
+  },
+  "profile_url": "https://databaseradar.com/databases/google-bigquery/"
+}

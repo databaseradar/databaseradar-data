@@ -1,0 +1,59 @@
+{
+  "slug": "apache-iceberg",
+  "name": "Apache Iceberg",
+  "aliases": [
+    "Iceberg"
+  ],
+  "company_slug": "apache-software-foundation",
+  "categories": [
+    "open-table-formats"
+  ],
+  "status": "active",
+  "license": "Apache-2.0",
+  "open_source": true,
+  "first_release_year": 2017,
+  "latest_version": "1.12.0",
+  "latest_release_date": "2026-09-29",
+  "deployment": [
+    "embedded",
+    "managed"
+  ],
+  "wire_compatibility": [
+    "http-rest"
+  ],
+  "query_languages": [],
+  "written_in": [
+    "Java",
+    "Python"
+  ],
+  "website": "https://iceberg.apache.org",
+  "github_repo": "https://github.com/apache/iceberg",
+  "docs_url": "https://iceberg.apache.org/docs/latest/",
+  "wikidata": "Q89693825",
+  "wikipedia": "https://en.wikipedia.org/wiki/Apache_Iceberg",
+  "radar_ring": "adopt",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "delta-lake"
+  ],
+  "sources": [
+    "https://iceberg.apache.org/releases/",
+    "https://github.com/apache/iceberg",
+    "https://en.wikipedia.org/wiki/Apache_Iceberg",
+    "https://incubator.apache.org/projects/iceberg.html"
+  ],
+  "last_verified": "2026-12-03",
+  "free_access": {
+    "model": "fully-free-open-source",
+    "limits_summary": "Not applicable (Apache License 2.0 open-source table format).",
+    "sources": [
+      {
+        "title": "Apache Iceberg LICENSE (GitHub)",
+        "url": "https://github.com/apache/iceberg/blob/main/LICENSE",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The homepage text fetched was cut off before any license statement, so the license is taken from the repository LICENSE file only."
+  },
+  "profile_url": "https://databaseradar.com/databases/apache-iceberg/"
+}

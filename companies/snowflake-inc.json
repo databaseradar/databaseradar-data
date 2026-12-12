@@ -1,0 +1,66 @@
+{
+  "slug": "snowflake-inc",
+  "name": "Snowflake Inc.",
+  "org_type": "company",
+  "website": "https://www.snowflake.com",
+  "hq": {
+    "city": "Menlo Park",
+    "region": "CA",
+    "country": "US"
+  },
+  "founded_year": 2012,
+  "founders": [
+    {
+      "name": "Benoit Dageville",
+      "role": "Co-founder"
+    },
+    {
+      "name": "Thierry Cruanes",
+      "role": "Co-founder"
+    },
+    {
+      "name": "Marcin Zukowski",
+      "role": "Co-founder"
+    }
+  ],
+  "ownership": "public",
+  "ticker": "NYSE:SNOW",
+  "products": [
+    "snowflake"
+  ],
+  "acquisitions": [
+    {
+      "date": "2026-01-08",
+      "target_name": "Observe",
+      "summary": "Brings in an observability platform for logs, metrics and traces that was built on Snowflake from the start; the deal closed in February 2026 and was reported at about $1 billion, which Snowflake did not confirm.",
+      "amount_usd": null,
+      "source": "https://techcrunch.com/2026/01/08/snowflake-announces-its-intent-to-buy-observability-platform-observe"
+    },
+    {
+      "date": "2025-06-02",
+      "target_name": "Crunchy Data",
+      "summary": "Adds a PostgreSQL vendor whose technology underpins the Snowflake Postgres offering; the price was reported at about $250 million but not officially disclosed.",
+      "amount_usd": null,
+      "source": "https://www.techcrunch.com/2025/06/02/snowflake-to-acquire-database-startup-crunchy-data/"
+    },
+    {
+      "date": "2024-11-20",
+      "target_name": "Datavolo",
+      "summary": "Adds an Apache NiFi-based data integration platform for moving structured and unstructured data into Snowflake.",
+      "amount_usd": null,
+      "source": "https://snowflake.com/en/news/press-releases/snowflake-agrees-to-acquire-open-data-integration-platform-datavolo"
+    }
+  ],
+  "employees_range": "5001+",
+  "sources": [
+    "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000008/snow-20260131.htm",
+    "https://www.snowflake.com/en/company/overview/about-snowflake/",
+    "https://www.cnbc.com/2020/06/16/snowflake-disruptor-50.html",
+    "https://techcrunch.com/2026/01/08/snowflake-announces-its-intent-to-buy-observability-platform-observe",
+    "https://www.techcrunch.com/2025/06/02/snowflake-to-acquire-database-startup-crunchy-data/",
+    "https://snowflake.com/en/news/press-releases/snowflake-agrees-to-acquire-open-data-integration-platform-datavolo",
+    "https://investors.snowflake.com/news/news-details/2026/Snowflake-Announces-Intent-to-Acquire-Natoma-Providing-Secure-Connectivity-For-The-Agentic-Enterprise/default.aspx"
+  ],
+  "last_verified": "2026-12-03",
+  "profile_url": "https://databaseradar.com/companies/snowflake-inc/"
+}

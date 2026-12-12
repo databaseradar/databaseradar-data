@@ -1,0 +1,35 @@
+{
+  "slug": "apache-software-foundation",
+  "name": "The Apache Software Foundation",
+  "org_type": "foundation",
+  "website": "https://www.apache.org",
+  "hq": {
+    "city": null,
+    "region": null,
+    "country": "US"
+  },
+  "founded_year": 1999,
+  "ownership": "non-profit",
+  "products": [
+    "apache-cassandra",
+    "apache-hive",
+    "apache-iceberg",
+    "apache-kafka",
+    "apache-solr",
+    "apache-spark-sql",
+    "apache-hbase",
+    "apache-impala",
+    "apache-couchdb",
+    "apache-druid",
+    "apache-pinot",
+    "apache-pulsar",
+    "apache-zookeeper",
+    "apache-doris"
+  ],
+  "sources": [
+    "https://www.apache.org/foundation/",
+    "https://www.apache.org/foundation/how-it-works/"
+  ],
+  "last_verified": "2026-12-03",
+  "profile_url": "https://databaseradar.com/companies/apache-software-foundation/"
+}

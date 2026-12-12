@@ -1,0 +1,66 @@
+{
+  "slug": "immudb",
+  "name": "immudb",
+  "company_slug": "codenotary",
+  "categories": [
+    "ledger-databases"
+  ],
+  "tags": [
+    "immutable",
+    "tamper-evident",
+    "embedded"
+  ],
+  "status": "active",
+  "license": "BUSL-1.1",
+  "license_notes": "Releases from 1.9DOM.2 (December 2023) onward are under Business Source License 1.1, which allows production use except offering immudb to third parties in competition with Codenotary's paid versions; each version converts to Apache-2.0 four years after publication. Earlier versions were Apache-2.0, and some documentation pages still say Apache 2.0.",
+  "open_source": false,
+  "first_release_year": 2020,
+  "latest_version": "1.12.2",
+  "latest_release_date": "2026-12-01",
+  "deployment": [
+    "self-hosted",
+    "embedded"
+  ],
+  "wire_compatibility": [
+    "postgres",
+    "grpc"
+  ],
+  "query_languages": [
+    "SQL"
+  ],
+  "written_in": [
+    "Go"
+  ],
+  "website": "https://immudb.io/",
+  "github_repo": "https://github.com/codenotary/immudb",
+  "docs_url": "https://docs.immudb.io/",
+  "radar_ring": "assess",
+  "radar_updated": "2026-12-07",
+  "alternatives": [
+    "tigerbeetle"
+  ],
+  "sources": [
+    "https://github.com/codenotary/immudb",
+    "https://raw.githubusercontent.com/codenotary/immudb/master/LICENSE",
+    "https://raw.githubusercontent.com/codenotary/immudb/master/README.md",
+    "https://raw.githubusercontent.com/codenotary/immudb/master/CHANGELOG.md",
+    "https://proxy.golang.org/github.com/codenotary/immudb/@v/v1.12.2.info",
+    "https://hub.docker.com/r/codenotary/immudb/tags",
+    "https://docs.immudb.io/master/",
+    "https://www.businesswire.com/news/home/20260505298955/en/"
+  ],
+  "last_verified": "2026-12-11",
+  "free_access": {
+    "model": "unknown",
+    "limits_summary": "",
+    "sources": [
+      {
+        "title": "immudb homepage",
+        "url": "https://immudb.io/",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The page states the code is source available under the Business Source License 1.1 but does not say whether it permits free use and names no Community edition. No free cloud tier or trial stated."
+  },
+  "profile_url": "https://databaseradar.com/databases/immudb/"
+}

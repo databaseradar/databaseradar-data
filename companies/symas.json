@@ -1,0 +1,40 @@
+{
+  "slug": "symas",
+  "name": "Symas Corporation",
+  "org_type": "company",
+  "website": "https://www.symas.com",
+  "hq": {
+    "city": "Grand Junction",
+    "region": "CO",
+    "country": "US"
+  },
+  "founded_year": 1999,
+  "founders": [
+    {
+      "name": "Matthew Hardin",
+      "role": "CEO"
+    },
+    {
+      "name": "Marty Heyman",
+      "role": "President"
+    },
+    {
+      "name": "Howard Chu",
+      "role": "CTO and Chief Architect"
+    }
+  ],
+  "ownership": "private",
+  "products": [
+    "lmdb"
+  ],
+  "funding_total_usd": null,
+  "funding_notes": "No outside funding disclosed. The company describes itself as profitable since 2007 and debt-free; its listed Grand Junction address is a mailing address, as staff work remotely.",
+  "employees_range": "11-50",
+  "sources": [
+    "https://www.symas.com/about-symas",
+    "https://www.symas.com/lmdb",
+    "https://www.symas.com/symas-lmdb-tech-info"
+  ],
+  "last_verified": "2026-12-07",
+  "profile_url": "https://databaseradar.com/companies/symas/"
+}

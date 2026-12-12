@@ -1,0 +1,64 @@
+{
+  "slug": "delta-lake",
+  "name": "Delta Lake",
+  "aliases": [
+    "Delta",
+    "Delta tables"
+  ],
+  "company_slug": "linux-foundation",
+  "categories": [
+    "open-table-formats"
+  ],
+  "status": "active",
+  "license": "Apache-2.0",
+  "license_notes": "Apache-2.0; the project is hosted by the Linux Foundation.",
+  "open_source": true,
+  "first_release_year": 2019,
+  "latest_version": "4.4.1",
+  "latest_release_date": "2026-10-05",
+  "deployment": [
+    "embedded",
+    "managed"
+  ],
+  "wire_compatibility": [],
+  "query_languages": [
+    "SQL"
+  ],
+  "written_in": [
+    "Scala",
+    "Java",
+    "Rust"
+  ],
+  "website": "https://delta.io",
+  "github_repo": "https://github.com/delta-io/delta",
+  "docs_url": "https://docs.delta.io/",
+  "radar_ring": "adopt",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "apache-iceberg"
+  ],
+  "sources": [
+    "https://github.com/delta-io/delta",
+    "https://github.com/delta-io/delta/releases",
+    "https://delta.io"
+  ],
+  "last_verified": "2026-12-03",
+  "free_access": {
+    "model": "fully-free-open-source",
+    "limits_summary": "Not applicable (open-source storage framework).",
+    "sources": [
+      {
+        "title": "Delta Lake homepage",
+        "url": "https://delta.io/",
+        "checked": "2026-12-09"
+      },
+      {
+        "title": "Delta Lake source license",
+        "url": "https://github.com/delta-io/delta/blob/master/LICENSE.txt",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The homepage calls Delta Lake open source but does not name a license; the license is taken from the repository LICENSE file linked as a second source."
+  },
+  "profile_url": "https://databaseradar.com/databases/delta-lake/"
+}

@@ -1,0 +1,65 @@
+{
+  "slug": "apache-kafka",
+  "name": "Apache Kafka",
+  "aliases": [
+    "Kafka"
+  ],
+  "company_slug": "apache-software-foundation",
+  "categories": [
+    "stream-storage"
+  ],
+  "status": "active",
+  "license": "Apache-2.0",
+  "license_notes": "Apache License 2.0. Commercial distributions such as Confluent Platform add proprietary or community-licensed components on top.",
+  "open_source": true,
+  "first_release_year": 2011,
+  "latest_version": "4.4.0",
+  "latest_release_date": "2026-10-22",
+  "deployment": [
+    "self-hosted",
+    "managed"
+  ],
+  "wire_compatibility": [
+    "kafka"
+  ],
+  "query_languages": [],
+  "written_in": [
+    "Java",
+    "Scala"
+  ],
+  "website": "https://kafka.apache.org",
+  "github_repo": "https://github.com/apache/kafka",
+  "docs_url": "https://kafka.apache.org/documentation/",
+  "wikidata": "Q16235208",
+  "wikipedia": "https://en.wikipedia.org/wiki/Apache_Kafka",
+  "radar_ring": "adopt",
+  "radar_updated": "2026-12-03",
+  "sources": [
+    "https://kafka.apache.org/community/downloads/",
+    "https://kafka.apache.org/blog",
+    "https://kafka.apache.org/blog/2025/03/18/apache-kafka-4.0.0-release-announcement/",
+    "https://en.wikipedia.org/wiki/Apache_Kafka",
+    "https://archive.apache.org/dist/kafka/0.11.0.0/RELEASE_NOTES.html",
+    "https://incubator.apache.org/projects/kafka.html",
+    "https://cwiki.apache.org/confluence/spaces/INCUBATOR/pages/110694180/KafkaProposal"
+  ],
+  "last_verified": "2026-12-03",
+  "free_access": {
+    "model": "fully-free-open-source",
+    "limits_summary": "Not applicable (Apache License 2.0 open-source project).",
+    "sources": [
+      {
+        "title": "Apache Kafka homepage",
+        "url": "https://kafka.apache.org/",
+        "checked": "2026-12-09"
+      },
+      {
+        "title": "Apache Kafka LICENSE (GitHub)",
+        "url": "https://github.com/apache/kafka/blob/trunk/LICENSE",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The homepage names the Apache License v2 only for site content; the software license is confirmed from the repository LICENSE file. Confluent Cloud or other managed Kafka offerings are not covered here."
+  },
+  "profile_url": "https://databaseradar.com/databases/apache-kafka/"
+}

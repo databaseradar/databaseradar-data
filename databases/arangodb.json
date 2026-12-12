@@ -1,0 +1,75 @@
+{
+  "slug": "arangodb",
+  "name": "ArangoDB",
+  "aliases": [
+    "Arango"
+  ],
+  "company_slug": "arangodb",
+  "categories": [
+    "native-multi-model",
+    "property-graph",
+    "json-document"
+  ],
+  "status": "active",
+  "license": "BUSL-1.1",
+  "license_notes": "Since version 3.12 the source code is under Business Source License 1.1 (converting to Apache-2.0 four years after each release) instead of Apache-2.0. Prebuilt Community Edition binaries use the ArangoDB Community License, which forbids commercial use; from 3.12.5 only builds produced from the Enterprise code base are distributed, and an unlicensed Community Edition has a 100 GiB disk usage limit. Enterprise Edition is commercial.",
+  "open_source": false,
+  "first_release_year": 2012,
+  "latest_version": "3.12.14",
+  "latest_release_date": "2026-11-19",
+  "deployment": [
+    "self-hosted",
+    "managed"
+  ],
+  "wire_compatibility": [
+    "http-rest"
+  ],
+  "query_languages": [
+    "AQL"
+  ],
+  "written_in": [
+    "C++",
+    "JavaScript"
+  ],
+  "website": "https://arango.ai",
+  "github_repo": "https://github.com/arangodb/arangodb",
+  "docs_url": "https://docs.arango.ai",
+  "wikidata": "Q20072115",
+  "wikipedia": "https://en.wikipedia.org/wiki/ArangoDB",
+  "radar_ring": "assess",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "neo4j",
+    "azure-cosmos-db",
+    "couchbase",
+    "marklogic",
+    "mongodb",
+    "amazon-neptune"
+  ],
+  "sources": [
+    "https://raw.githubusercontent.com/arangodb/arangodb/devel/CHANGELOG",
+    "https://raw.githubusercontent.com/arangodb/arangodb/devel/LICENSE",
+    "https://docs.arango.ai/arangodb/stable/release-notes/",
+    "https://arango.ai/?p=2755",
+    "https://arango.ai/downloads",
+    "https://github.com/arangodb/arangodb",
+    "https://db-engines.com/en/system/ArangoDB",
+    "https://groups.google.com/g/arangodb-announce/c/WAdWWb7SpGI",
+    "https://en.wikipedia.org/wiki/ArangoDB",
+    "https://adtmag.com/Articles/2019/11/14/ArangoDB-Managed-Service-Launch.aspx"
+  ],
+  "last_verified": "2026-12-07",
+  "free_access": {
+    "model": "free-tier-permanent",
+    "limits_summary": "Community Edition: open source, free for evaluation and non-commercial use. No numeric limits stated. Managed cloud has no published free plan on the page; 'Try Free' link has no stated terms.",
+    "sources": [
+      {
+        "title": "ArangoDB pricing",
+        "url": "https://arango.ai/pricing",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The restriction is use case (evaluation and non-commercial), so it is not fully free for commercial production use."
+  },
+  "profile_url": "https://databaseradar.com/databases/arangodb/"
+}

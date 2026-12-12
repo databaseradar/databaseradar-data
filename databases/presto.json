@@ -1,0 +1,63 @@
+{
+  "slug": "presto",
+  "name": "Presto",
+  "aliases": [
+    "PrestoDB"
+  ],
+  "company_slug": "presto-foundation",
+  "categories": [
+    "lakehouse-query-engines"
+  ],
+  "status": "active",
+  "license": "Apache-2.0",
+  "open_source": true,
+  "first_release_year": 2013,
+  "latest_version": "0.300",
+  "latest_release_date": "2026-11-04",
+  "deployment": [
+    "self-hosted",
+    "managed"
+  ],
+  "wire_compatibility": [
+    "http-rest"
+  ],
+  "query_languages": [
+    "SQL"
+  ],
+  "written_in": [
+    "Java",
+    "C++"
+  ],
+  "website": "https://prestodb.io",
+  "github_repo": "https://github.com/prestodb/presto",
+  "docs_url": "https://prestodb.io/docs/current/",
+  "radar_ring": "assess",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "trino",
+    "apache-spark-sql",
+    "apache-impala",
+    "apache-hive"
+  ],
+  "sources": [
+    "https://prestodb.io/",
+    "https://github.com/prestodb/presto",
+    "https://github.com/prestodb/presto/releases/tag/0.300",
+    "https://prestodb.github.io/docs/current/release.html",
+    "https://en.wikipedia.org/wiki/Presto_(SQL_query_engine)"
+  ],
+  "last_verified": "2026-12-03",
+  "free_access": {
+    "model": "fully-free-open-source",
+    "limits_summary": "Not applicable (open-source SQL query engine, a Linux Foundation project).",
+    "sources": [
+      {
+        "title": "Presto homepage",
+        "url": "https://prestodb.io/",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The page calls Presto open source and a Linux Foundation project but does not name the software license."
+  },
+  "profile_url": "https://databaseradar.com/databases/presto/"
+}

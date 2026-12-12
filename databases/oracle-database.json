@@ -1,0 +1,81 @@
+{
+  "slug": "oracle-database",
+  "name": "Oracle AI Database",
+  "aliases": [
+    "Oracle Database",
+    "Oracle",
+    "Oracle Database 26ai",
+    "Oracle Database 23ai",
+    "Oracle RDBMS"
+  ],
+  "company_slug": "oracle",
+  "categories": [
+    "relational-oltp",
+    "enterprise-legacy-rdbms",
+    "geospatial"
+  ],
+  "status": "active",
+  "license": "LicenseRef-Proprietary",
+  "license_notes": "Commercial license (Enterprise and Standard Edition 2). A no-cost Free edition with resource limits is available for development and small deployments.",
+  "open_source": false,
+  "first_release_year": 1979,
+  "latest_version": "23.26.4",
+  "latest_release_date": "2026-10-20",
+  "deployment": [
+    "self-hosted",
+    "managed",
+    "serverless"
+  ],
+  "wire_compatibility": [
+    "mongodb",
+    "http-rest"
+  ],
+  "query_languages": [
+    "SQL",
+    "PL/SQL"
+  ],
+  "written_in": [
+    "C",
+    "C++"
+  ],
+  "website": "https://www.oracle.com/database/",
+  "docs_url": "https://docs.oracle.com/en/database/oracle/oracle-database/26/",
+  "wikidata": "Q185524",
+  "wikipedia": "https://en.wikipedia.org/wiki/Oracle_Database",
+  "radar_ring": "trial",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "microsoft-sql-server",
+    "ibm-db2",
+    "postgresql",
+    "mysql",
+    "mariadb"
+  ],
+  "sources": [
+    "https://blogs.oracle.com/database/post/oracle-announces-oracle-ai-database-26ai",
+    "https://blogs.oracle.com/database/ga-of-oracle-ai-database-26ai-for-linux-x86-64-on-premises-platforms",
+    "https://docs.oracle.com/en/database/oracle/oracle-database/26/upgrd/oracle-database-release-numbers.html",
+    "https://docs.oracle.com/en/database/oracle/oracle-database/26/nfcoa/ru23_26_4.html",
+    "https://www.oracle.com/security-alerts/cpuoct2026.html",
+    "https://blogs.oracle.com/ebsandoraclecloud/ebs-12-2-certified-with-23-26-4-october-2026-database-release-update-for-exadata-database-services-commercial-cloud",
+    "https://docs.oracle.com/en/database/oracle/mongodb-api/mgapi/index.html",
+    "https://en.wikipedia.org/wiki/Oracle_Database"
+  ],
+  "last_verified": "2026-12-03",
+  "tags": [
+    "vector-search"
+  ],
+  "free_access": {
+    "model": "free-tier-permanent",
+    "limits_summary": "Oracle AI Database 26ai Free: up to 12 GB of user data, up to 2 GB database RAM, up to 2 CPU threads; free to use under free-use terms, including for ISV embedding and distribution per the page.",
+    "sources": [
+      {
+        "title": "Oracle Database Free",
+        "url": "https://www.oracle.com/database/free/",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "Whether the free offering is ongoing or time-limited is not stated; the page's 'free use terms' link was not fetched, so production-use scope is unclear."
+  },
+  "profile_url": "https://databaseradar.com/databases/oracle-database/"
+}

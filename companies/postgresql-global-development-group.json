@@ -1,0 +1,29 @@
+{
+  "slug": "postgresql-global-development-group",
+  "name": "PostgreSQL Global Development Group",
+  "org_type": "community",
+  "website": "https://www.postgresql.org",
+  "hq": {
+    "city": null,
+    "region": null,
+    "country": "US"
+  },
+  "founded_year": 1996,
+  "project_origin_year": 1986,
+  "founders": [
+    {
+      "name": "Michael Stonebraker",
+      "role": "Led the original POSTGRES project at UC Berkeley"
+    }
+  ],
+  "ownership": "non-profit",
+  "products": [
+    "postgresql"
+  ],
+  "sources": [
+    "https://www.postgresql.org/about/history/",
+    "https://www.postgresql.org/developer/core/"
+  ],
+  "last_verified": "2026-12-03",
+  "profile_url": "https://databaseradar.com/companies/postgresql-global-development-group/"
+}

@@ -1,0 +1,76 @@
+{
+  "slug": "azure-cosmos-db",
+  "name": "Azure Cosmos DB",
+  "aliases": [
+    "Cosmos DB",
+    "CosmosDB",
+    "Azure DocumentDB (former name)"
+  ],
+  "company_slug": "microsoft",
+  "categories": [
+    "native-multi-model",
+    "json-document"
+  ],
+  "status": "active",
+  "license": "LicenseRef-Proprietary",
+  "license_notes": "Closed-source cloud service. The separate Azure Cosmos DB for PostgreSQL offering is on a retirement path and no longer recommended for new projects; Microsoft points users to Elastic Clusters in Azure Database for PostgreSQL. The vCore-based MongoDB-compatible service is now marketed as Azure DocumentDB and runs on the open-source DocumentDB engine.",
+  "open_source": false,
+  "first_release_year": 2017,
+  "latest_version": "rolling",
+  "latest_release_date": null,
+  "deployment": [
+    "managed",
+    "serverless"
+  ],
+  "wire_compatibility": [
+    "mongodb",
+    "cassandra-cql",
+    "gremlin",
+    "http-rest"
+  ],
+  "query_languages": [
+    "SQL (NoSQL API)",
+    "MQL",
+    "CQL",
+    "Gremlin"
+  ],
+  "written_in": [
+    "C++"
+  ],
+  "website": "https://azure.microsoft.com/en-us/products/cosmos-db",
+  "docs_url": "https://learn.microsoft.com/en-us/azure/cosmos-db/",
+  "wikidata": "Q20707889",
+  "wikipedia": "https://en.wikipedia.org/wiki/Cosmos_DB",
+  "radar_ring": "adopt",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "amazon-dynamodb",
+    "mongodb",
+    "google-cloud-firestore",
+    "couchbase",
+    "apache-cassandra"
+  ],
+  "sources": [
+    "https://learn.microsoft.com/en-us/azure/cosmos-db/introduction",
+    "https://learn.microsoft.com/azure/cosmos-db/postgresql/product-updates",
+    "https://azure.microsoft.com/blog/dear-documentdb-customers-welcome-to-azure-cosmos-db/",
+    "https://azure.microsoft.com/en-us/products/cosmos-db"
+  ],
+  "last_verified": "2026-12-03",
+  "tags": [
+    "vector-search"
+  ],
+  "free_access": {
+    "model": "free-tier-permanent",
+    "limits_summary": "Free tier (once per subscription/account): 1,000 RU/s provisioned throughput and 25 GB storage, stated as free for the account lifetime. One FAQ answer on the same page says 400 RU/s and 5 GB per month, which conflicts. Egress: first 5 GB/month free. Also a 30-day free trial (renewable) and a free local emulator.",
+    "sources": [
+      {
+        "title": "Azure Cosmos DB pricing",
+        "url": "https://azure.microsoft.com/en-us/pricing/details/cosmos-db/",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The page contradicts itself on the free-tier amounts (1,000 RU/s and 25 GB versus 400 RU/s and 5 GB). Both are recorded; verify before publishing."
+  },
+  "profile_url": "https://databaseradar.com/databases/azure-cosmos-db/"
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "cloud-native-computing-foundation",
+  "name": "Cloud Native Computing Foundation (CNCF)",
+  "org_type": "foundation",
+  "website": "https://www.cncf.io",
+  "hq": {
+    "city": null,
+    "region": null,
+    "country": "US"
+  },
+  "founded_year": 2015,
+  "ownership": "non-profit",
+  "parent_company_slug": "linux-foundation",
+  "products": [
+    "prometheus",
+    "etcd",
+    "vitess"
+  ],
+  "sources": [
+    "https://www.cncf.io/about/who-we-are/",
+    "https://www.cncf.io/announcements/2015/06/21/new-cloud-native-computing-foundation-to-drive-alignment-among-container-technologies/",
+    "https://www.cncf.io/announcements/2018/08/09/prometheus-graduates/",
+    "https://www.cncf.io/announcements/2019/11/05/cloud-native-computing-foundation-announces-vitess-graduation/",
+    "https://cncf.io/announcements/2020/11/24/cloud-native-computing-foundation-announces-etcd-graduation"
+  ],
+  "last_verified": "2026-12-03",
+  "profile_url": "https://databaseradar.com/companies/cloud-native-computing-foundation/"
+}

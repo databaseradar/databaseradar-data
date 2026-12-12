@@ -1,0 +1,53 @@
+{
+  "slug": "memgraph",
+  "name": "Memgraph Ltd",
+  "org_type": "company",
+  "website": "https://memgraph.com",
+  "hq": {
+    "city": "London",
+    "region": null,
+    "country": "GB"
+  },
+  "founded_year": 2016,
+  "founders": [
+    {
+      "name": "Dominik Tomicevic",
+      "role": "Co-founder & CEO"
+    },
+    {
+      "name": "Marko Budiselic",
+      "role": "Co-founder & CTO"
+    }
+  ],
+  "ownership": "private",
+  "products": [
+    "memgraph"
+  ],
+  "funding_total_usd": 9340000,
+  "funding_notes": "Computed from the only disclosed round, the October 2021 seed of $9.34M. Founding year inferred from the company page, which says it marked its 6th year in 2022. No later rounds were found as of December 2026.",
+  "funding_rounds": [
+    {
+      "date": "2021-10-05",
+      "round": "Seed",
+      "amount_usd": 9340000,
+      "lead_investors": [
+        "M12 (Microsoft)"
+      ],
+      "investors": [
+        "Heavybit Industries",
+        "In-Q-Tel",
+        "Counterview Capital",
+        "ID4 Ventures",
+        "Mundi Ventures"
+      ],
+      "source": "https://www.businesswire.com/news/home/20211005006099/en"
+    }
+  ],
+  "sources": [
+    "https://memgraph.com/company",
+    "https://www.businesswire.com/news/home/20211005006099/en",
+    "https://www.businesswire.com/news/home/20251111832729/en"
+  ],
+  "last_verified": "2026-12-03",
+  "profile_url": "https://databaseradar.com/companies/memgraph/"
+}

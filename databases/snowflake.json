@@ -1,0 +1,69 @@
+{
+  "slug": "snowflake",
+  "name": "Snowflake",
+  "aliases": [
+    "Snowflake Data Cloud",
+    "Snowflake AI Data Cloud"
+  ],
+  "company_slug": "snowflake-inc",
+  "categories": [
+    "cloud-data-warehouse"
+  ],
+  "status": "active",
+  "license": "LicenseRef-Proprietary",
+  "open_source": false,
+  "first_release_year": 2015,
+  "latest_version": "rolling",
+  "latest_release_date": null,
+  "deployment": [
+    "managed",
+    "serverless"
+  ],
+  "wire_compatibility": [
+    "http-rest"
+  ],
+  "query_languages": [
+    "SQL"
+  ],
+  "written_in": [
+    "C++",
+    "Java"
+  ],
+  "website": "https://www.snowflake.com",
+  "docs_url": "https://docs.snowflake.com/",
+  "radar_ring": "adopt",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "google-bigquery",
+    "amazon-redshift",
+    "databricks",
+    "azure-synapse-analytics",
+    "teradata",
+    "vertica"
+  ],
+  "sources": [
+    "https://www.snowflake.com/en/company/overview/about-snowflake/",
+    "https://www.globenewswire.com/news-release/2015/06/23/1186853/0/en/Snowflake-Redefines-the-Data-Warehouse-for-the-Cloud-Era.html",
+    "https://www.snowflake.com/en/engineering-blog/fast-reliable-builds-snowflake-bazel/",
+    "https://www.cs.purdue.edu/homes/csjgwang/CloudNativeDB/SnowflakeSIGMOD16.pdf",
+    "https://docs.snowflake.com/",
+    "https://siliconangle.com/2015/06/23/snowflake-launches-its-cloud-based-data-warehouse-into-general-availability"
+  ],
+  "last_verified": "2026-12-07",
+  "tags": [
+    "lakehouse-platform"
+  ],
+  "free_access": {
+    "model": "unknown",
+    "limits_summary": "",
+    "sources": [
+      {
+        "title": "Snowflake pricing options",
+        "url": "https://www.snowflake.com/en/pricing-options/",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The fetched page shows start buttons but states no trial credit amount, expiry or free allowance. Not confirmed; needs a re-check."
+  },
+  "profile_url": "https://databaseradar.com/databases/snowflake/"
+}

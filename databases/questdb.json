@@ -1,0 +1,69 @@
+{
+  "slug": "questdb",
+  "name": "QuestDB",
+  "company_slug": "questdb",
+  "categories": [
+    "general-tsdb",
+    "sql-time-series"
+  ],
+  "status": "active",
+  "license": "Apache-2.0",
+  "license_notes": "The open-source engine is Apache-2.0. QuestDB Enterprise, built on the same core, is proprietary and adds high availability, RBAC, automated backups and tiered object storage.",
+  "open_source": true,
+  "first_release_year": 2019,
+  "latest_version": "10.2.0",
+  "latest_release_date": "2026-11-10",
+  "deployment": [
+    "self-hosted",
+    "managed"
+  ],
+  "wire_compatibility": [
+    "postgres",
+    "influxdb-line",
+    "http-rest"
+  ],
+  "query_languages": [
+    "SQL"
+  ],
+  "written_in": [
+    "Java",
+    "C++",
+    "Rust"
+  ],
+  "website": "https://questdb.com",
+  "github_repo": "https://github.com/questdb/questdb",
+  "docs_url": "https://questdb.com/docs/",
+  "wikidata": "Q141274128",
+  "wikipedia": "https://en.wikipedia.org/wiki/QuestDB",
+  "radar_ring": "trial",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "timescaledb",
+    "influxdb",
+    "kdb",
+    "clickhouse",
+    "apache-druid"
+  ],
+  "sources": [
+    "https://questdb.com/release-notes/",
+    "https://questdb.com/docs/",
+    "https://questdb.com/about-us/",
+    "https://github.com/questdb/questdb/releases",
+    "https://raw.githubusercontent.com/questdb/questdb/master/LICENSE.txt",
+    "https://dbdb.io/db/questdb"
+  ],
+  "last_verified": "2026-12-03",
+  "free_access": {
+    "model": "free-tier-permanent",
+    "limits_summary": "Open Source edition: binaries, containers and source available; the page states its primary use as evaluation, prototyping and pilots. Enterprise is for production deployments. Free Enterprise trial with no length stated.",
+    "sources": [
+      {
+        "title": "QuestDB pricing",
+        "url": "https://questdb.com/pricing/",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The open-source license is not named on the page. The production-use restriction is a stated use case, not a quantity limit."
+  },
+  "profile_url": "https://databaseradar.com/databases/questdb/"
+}

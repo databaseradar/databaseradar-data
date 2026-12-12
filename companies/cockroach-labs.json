@@ -1,0 +1,105 @@
+{
+  "slug": "cockroach-labs",
+  "name": "Cockroach Labs",
+  "org_type": "company",
+  "website": "https://www.cockroachlabs.com",
+  "hq": {
+    "city": "New York",
+    "region": "NY",
+    "country": "US"
+  },
+  "offices": [
+    "Austin, US",
+    "Bangalore, IN",
+    "London, GB",
+    "Toronto, CA"
+  ],
+  "founded_year": 2015,
+  "founders": [
+    {
+      "name": "Spencer Kimball",
+      "role": "Co-founder & CEO"
+    },
+    {
+      "name": "Peter Mattis",
+      "role": "Co-founder"
+    },
+    {
+      "name": "Ben Darnell",
+      "role": "Co-founder"
+    }
+  ],
+  "ownership": "private",
+  "products": [
+    "cockroachdb"
+  ],
+  "funding_total_usd": 633000000,
+  "funding_notes": "Reported by the company in December 2021 as total funding to date including the Series F. Seed through Series C rounds (2015-2019) are not itemized here. No later priced rounds were found.",
+  "funding_rounds": [
+    {
+      "date": "2021-12-16",
+      "round": "Series F",
+      "amount_usd": 278000000,
+      "valuation_usd": 5000000000,
+      "lead_investors": [
+        "Greenoaks"
+      ],
+      "investors": [
+        "Altimeter",
+        "BOND",
+        "Benchmark",
+        "Coatue",
+        "FirstMark",
+        "GV",
+        "Index Ventures",
+        "J.P. Morgan",
+        "Lone Pine Capital",
+        "Redpoint Ventures",
+        "Tiger Global"
+      ],
+      "source": "https://cockroachlabs.com/news/press-release-series-f-funding"
+    },
+    {
+      "date": "2021-01-12",
+      "round": "Series E",
+      "amount_usd": 160000000,
+      "valuation_usd": 2000000000,
+      "lead_investors": [
+        "Altimeter Capital"
+      ],
+      "investors": [
+        "Greenoaks",
+        "Lone Pine Capital"
+      ],
+      "source": "https://techcrunch.com/2021/01/12/cockroach-labs-scores-160m-series-e-on-2b-valuation/"
+    },
+    {
+      "date": "2020-05-05",
+      "round": "Series D",
+      "amount_usd": 86600000,
+      "lead_investors": [
+        "Altimeter Capital",
+        "BOND"
+      ],
+      "investors": [
+        "Benchmark",
+        "GV",
+        "Index Ventures",
+        "Redpoint Ventures",
+        "Sequoia Capital",
+        "Tiger Global"
+      ],
+      "source": "https://prnewswire.com/news-releases/cockroach-labs-caps-two-years-of-exceptional-growth-by-raising-86-6m-of-new-investment-301052418.html"
+    }
+  ],
+  "sources": [
+    "https://www.cockroachlabs.com/about",
+    "https://cockroachlabs.com/news/press-release-series-f-funding",
+    "https://techcrunch.com/2021/12/16/cockroach-rolls-on-with-278m-series-f-on-5b-valuation/",
+    "https://techcrunch.com/2021/01/12/cockroach-labs-scores-160m-series-e-on-2b-valuation/",
+    "https://www.cnbc.com/id/106873412",
+    "https://prnewswire.com/news-releases/cockroach-labs-caps-two-years-of-exceptional-growth-by-raising-86-6m-of-new-investment-301052418.html"
+  ],
+  "last_verified": "2026-12-03",
+  "profile_url": "https://databaseradar.com/companies/cockroach-labs/"
+}

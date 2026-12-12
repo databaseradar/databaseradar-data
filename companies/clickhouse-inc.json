@@ -1,0 +1,177 @@
+{
+  "slug": "clickhouse-inc",
+  "name": "ClickHouse, Inc.",
+  "org_type": "company",
+  "website": "https://clickhouse.com",
+  "hq": {
+    "city": "San Francisco Bay Area",
+    "region": "CA",
+    "country": "US"
+  },
+  "offices": [
+    "Amsterdam, NL"
+  ],
+  "founded_year": 2021,
+  "project_origin_year": 2009,
+  "founders": [
+    {
+      "name": "Aaron Katz",
+      "role": "Co-founder & CEO"
+    },
+    {
+      "name": "Alexey Milovidov",
+      "role": "Co-founder & CTO"
+    },
+    {
+      "name": "Yury Izrailevsky",
+      "role": "Co-founder & President"
+    }
+  ],
+  "ownership": "private",
+  "products": [
+    "clickhouse",
+    "chdb"
+  ],
+  "funding_total_usd": 1050000000,
+  "funding_notes": "Computed as the sum of disclosed rounds (Series A $50M, Series B $250M, Series C $350M, Series D $400M). The Dec 2022 Series B extension was not disclosed and is excluded. The company spun out of Yandex in 2021.",
+  "funding_rounds": [
+    {
+      "date": "2026-01-16",
+      "round": "Series D",
+      "amount_usd": 400000000,
+      "valuation_usd": 15000000000,
+      "lead_investors": [
+        "Dragoneer Investment Group"
+      ],
+      "investors": [
+        "Bessemer Venture Partners",
+        "GIC",
+        "Index Ventures",
+        "Khosla Ventures",
+        "Lightspeed Venture Partners",
+        "T. Rowe Price Associates (advised accounts)",
+        "WCM Investment Management"
+      ],
+      "source": "https://clickhouse.com/blog/clickhouse-raises-400-million-series-d-acquires-langfuse-launches-postgres"
+    },
+    {
+      "date": "2025-05-29",
+      "round": "Series C",
+      "amount_usd": 350000000,
+      "valuation_usd": 6350000000,
+      "lead_investors": [
+        "Khosla Ventures"
+      ],
+      "investors": [
+        "BOND",
+        "IVP",
+        "Battery Ventures",
+        "Bessemer Venture Partners",
+        "Index Ventures",
+        "Lightspeed",
+        "GIC",
+        "Benchmark",
+        "Coatue",
+        "FirstMark",
+        "Nebius"
+      ],
+      "source": "https://clickhouse.com/blog/clickhouse-raises-350-million-series-c-to-power-analytics-for-ai-era"
+    },
+    {
+      "date": "2022-12-06",
+      "round": "Series B",
+      "amount_usd": null,
+      "lead_investors": [
+        "Thrive Capital"
+      ],
+      "source": "https://techcrunch.com/2022/12/06/clickhouse-launches-clickhouse-cloud-extends-its-series-b/"
+    },
+    {
+      "date": "2021-10-28",
+      "round": "Series B",
+      "amount_usd": 250000000,
+      "valuation_usd": 2000000000,
+      "lead_investors": [
+        "Coatue",
+        "Altimeter"
+      ],
+      "investors": [
+        "Index Ventures",
+        "Benchmark",
+        "Lightspeed",
+        "Redpoint",
+        "Almaz",
+        "Yandex N.V.",
+        "FirstMark",
+        "Lead Edge"
+      ],
+      "source": "https://www.businesswire.com/news/home/20211028005287/en"
+    },
+    {
+      "date": "2021-09-20",
+      "round": "Series A",
+      "amount_usd": 50000000,
+      "lead_investors": [
+        "Index Ventures",
+        "Benchmark"
+      ],
+      "investors": [
+        "Yandex N.V."
+      ],
+      "source": "https://www.businesswire.com/news/home/20210920005219/en/ClickHouse-Inc.-Announces-Incorporation-Along-With-$50M-In-Series-A-Funding"
+    }
+  ],
+  "acquisitions": [
+    {
+      "date": "2026-11-10",
+      "target_name": "Xata",
+      "summary": "Adds instant branching, cloning and scale-to-zero capabilities to ClickHouse's managed Postgres offering, aimed at development environments and AI agents.",
+      "amount_usd": null,
+      "source": "https://itbrief.com.au/story/clickhouse-expands-with-xata-deal-into-postgres-ai"
+    },
+    {
+      "date": "2026-09-02",
+      "target_name": "RunReveal",
+      "summary": "Brings in a security data platform that already ran on ClickHouse, which strengthens the company's position in security analytics.",
+      "amount_usd": null,
+      "source": "https://securitybrief.com.au/story/clickhouse-buys-runreveal-to-boost-security-analytics"
+    },
+    {
+      "date": "2026-01-16",
+      "target_name": "Langfuse",
+      "summary": "Adds an open-source LLM observability and evaluation platform alongside the Series D announcement.",
+      "amount_usd": null,
+      "source": "https://clickhouse.com/blog/clickhouse-raises-400-million-series-d-acquires-langfuse-launches-postgres"
+    },
+    {
+      "date": "2025-03-13",
+      "target_name": "HyperDX",
+      "summary": "Adds an open-source observability UI for logs, traces and metrics stored in ClickHouse.",
+      "amount_usd": null,
+      "source": "https://www.businesswire.com/news/home/20250313954782/en/ClickHouse-Acquires-HyperDX-to-Accelerate-the-Future-of-Observability"
+    },
+    {
+      "date": "2024-07-30",
+      "target_name": "PeerDB",
+      "summary": "Adds Postgres change-data-capture replication into ClickHouse.",
+      "amount_usd": null,
+      "source": "https://www.businesswire.com/news/home/20240730221289/en/ClickHouse-Acquires-PeerDB-to-Boost-Real-time-Analytics-with-Postgres-CDC-Integration"
+    }
+  ],
+  "sources": [
+    "https://clickhouse.com/company/our-story",
+    "https://clickhouse.com/blog/clickhouse-raises-400-million-series-d-acquires-langfuse-launches-postgres",
+    "https://clickhouse.com/blog/clickhouse-raises-350-million-series-c-to-power-analytics-for-ai-era",
+    "https://www.businesswire.com/news/home/20211028005287/en",
+    "https://www.businesswire.com/news/home/20210920005219/en/ClickHouse-Inc.-Announces-Incorporation-Along-With-$50M-In-Series-A-Funding",
+    "https://techcrunch.com/2026/01/16/snowflake-databricks-challenger-clickhouse-hits-15b-valuation/",
+    "https://www.bloomberg.com/news/articles/2025-05-29/khosla-led-deal-values-data-startup-clickhouse-at-6-35-billion",
+    "https://techcrunch.com/2022/12/06/clickhouse-launches-clickhouse-cloud-extends-its-series-b/",
+    "https://www.itpro.com/business/acquisition/clickhouse-expands-enterprise-platform-with-xata-acquisition",
+    "https://businesswire.com/news/home/20260116008883/en/ClickHouse-Raises-$400M-Series-D-Led-by-Dragoneer-to-Accelerate-Expansion-Across-Analytics-and-AI-Infrastructure",
+    "https://dealroom.co/news/148259-clickhouse-acquires-runreveal-to-deepen-its-push-into-security-analytics/",
+    "https://en.wikipedia.org/wiki/ClickHouse"
+  ],
+  "last_verified": "2026-12-03",
+  "profile_url": "https://databaseradar.com/companies/clickhouse-inc/"
+}

@@ -1,0 +1,72 @@
+{
+  "slug": "google-cloud-spanner",
+  "name": "Google Cloud Spanner",
+  "aliases": [
+    "Spanner",
+    "Cloud Spanner",
+    "Spanner Omni"
+  ],
+  "company_slug": "google",
+  "categories": [
+    "distributed-oltp",
+    "property-graph"
+  ],
+  "status": "active",
+  "license": "LicenseRef-Proprietary",
+  "license_notes": "Managed service billed by compute and storage under Standard, Enterprise and Enterprise Plus editions. Spanner Omni (GA September 2026) has a free non-production Developer Edition and a paid vCPU-based Commercial Edition.",
+  "open_source": false,
+  "first_release_year": 2017,
+  "latest_version": "rolling",
+  "latest_release_date": null,
+  "deployment": [
+    "managed",
+    "self-hosted"
+  ],
+  "wire_compatibility": [
+    "postgres",
+    "grpc",
+    "http-rest"
+  ],
+  "query_languages": [
+    "SQL",
+    "GQL"
+  ],
+  "written_in": [],
+  "website": "https://cloud.google.com/spanner",
+  "docs_url": "https://cloud.google.com/spanner/docs",
+  "wikidata": "Q4049850",
+  "wikipedia": "https://en.wikipedia.org/wiki/Spanner_%28database%29",
+  "radar_ring": "trial",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "cockroachdb",
+    "yugabytedb",
+    "amazon-aurora-dsql",
+    "tidb",
+    "oceanbase"
+  ],
+  "sources": [
+    "https://cloud.google.com/spanner/docs/overview",
+    "https://cloud.google.com/blog/products/databases/spanner-omni-deploy-anywhere-version-of-spanner-is-now-ga",
+    "https://cloud.google.com/blog/products/databases/introducing-spanner-omni",
+    "https://cloud.google.com/blog/products/gcp/introducing-cloud-spanner-a-global-database-service-for-mission-critical-applications",
+    "https://cloud.google.com/blog/products/gcp/cloud-spanner-is-now-production-ready-let-the-migrations-begin"
+  ],
+  "last_verified": "2026-12-03",
+  "tags": [
+    "geo-distributed"
+  ],
+  "free_access": {
+    "model": "free-trial-time-limited",
+    "limits_summary": "Free trial instance: 90 days at no cost, up to 10 GiB of data, Standard edition features and Spanner Graph. Upgrading to a paid instance continues use after the trial.",
+    "sources": [
+      {
+        "title": "Cloud Spanner pricing",
+        "url": "https://cloud.google.com/spanner/pricing",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "No ongoing Spanner free-tier amounts stated. The separate 90-day Google Cloud $300 credit is general and stated elsewhere on the page."
+  },
+  "profile_url": "https://databaseradar.com/databases/google-cloud-spanner/"
+}

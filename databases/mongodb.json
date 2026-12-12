@@ -1,0 +1,73 @@
+{
+  "slug": "mongodb",
+  "name": "MongoDB",
+  "aliases": [
+    "Mongo",
+    "MongoDB Community Server",
+    "MongoDB Atlas",
+    "MongoDB Enterprise Advanced"
+  ],
+  "company_slug": "mongodb-inc",
+  "categories": [
+    "json-document"
+  ],
+  "status": "active",
+  "license": "SSPL-1.0",
+  "license_notes": "Community Server has been under the Server Side Public License since October 16, 2018 (earlier versions were AGPL-3.0). SSPL is not OSI-approved. Enterprise Advanced and Atlas are commercial.",
+  "open_source": false,
+  "first_release_year": 2009,
+  "latest_version": "9.0.8",
+  "latest_release_date": "2026-11-10",
+  "deployment": [
+    "self-hosted",
+    "managed"
+  ],
+  "wire_compatibility": [
+    "mongodb"
+  ],
+  "query_languages": [
+    "MQL"
+  ],
+  "written_in": [
+    "C++"
+  ],
+  "website": "https://www.mongodb.com",
+  "github_repo": "https://github.com/mongodb/mongo",
+  "docs_url": "https://www.mongodb.com/docs/manual/",
+  "wikidata": "Q1165204",
+  "wikipedia": "https://en.wikipedia.org/wiki/MongoDB",
+  "radar_ring": "adopt",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "couchbase",
+    "azure-cosmos-db",
+    "amazon-dynamodb",
+    "google-cloud-firestore",
+    "apache-couchdb"
+  ],
+  "sources": [
+    "https://www.mongodb.com/docs/manual/release-notes/9.0/",
+    "https://mongodb.com/company/newsroom/press-releases/mongodb-launches-mongodb-9-0-the-best-version-ever-built-and-atlas-infinite-for-ai-scale-demand",
+    "https://www.mongodb.com/docs/manual/release-notes/",
+    "https://www.mongodb.com/legal/licensing/community-edition",
+    "https://www.mongodb.com/docs/search/self-managed/current/",
+    "https://en.wikipedia.org/wiki/MongoDB"
+  ],
+  "last_verified": "2026-12-03",
+  "tags": [
+    "vector-search"
+  ],
+  "free_access": {
+    "model": "free-tier-permanent",
+    "limits_summary": "Atlas M0 free forever cluster: 512 MB storage, shared RAM and vCPU, 32 MB sort memory, up to 100 operations per second; charts refresh once every 4 hours; weekly email reports only.",
+    "sources": [
+      {
+        "title": "MongoDB pricing",
+        "url": "https://www.mongodb.com/pricing",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "No trial expiry stated for M0. Program credits (educators, students, startups) are separate and not part of the standing free tier."
+  },
+  "profile_url": "https://databaseradar.com/databases/mongodb/"
+}

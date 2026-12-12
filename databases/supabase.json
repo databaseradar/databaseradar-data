@@ -1,0 +1,70 @@
+{
+  "slug": "supabase",
+  "name": "Supabase",
+  "aliases": [],
+  "company_slug": "supabase-inc",
+  "categories": [
+    "relational-oltp"
+  ],
+  "status": "active",
+  "license": "Apache-2.0",
+  "license_notes": "The platform repository is Apache-2.0; individual components carry their own open-source licenses (for example PostgreSQL under the PostgreSQL License and PostgREST under MIT).",
+  "open_source": true,
+  "first_release_year": 2020,
+  "latest_version": "rolling",
+  "latest_release_date": null,
+  "deployment": [
+    "self-hosted",
+    "managed"
+  ],
+  "wire_compatibility": [
+    "postgres",
+    "http-rest"
+  ],
+  "query_languages": [
+    "SQL",
+    "PL/pgSQL",
+    "GraphQL"
+  ],
+  "written_in": [
+    "TypeScript",
+    "Elixir",
+    "Go"
+  ],
+  "website": "https://supabase.com",
+  "github_repo": "https://github.com/supabase/supabase",
+  "docs_url": "https://supabase.com/docs",
+  "wikidata": "Q136776342",
+  "radar_ring": "adopt",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "firebase-realtime-database",
+    "google-cloud-firestore",
+    "neon",
+    "planetscale",
+    "turso"
+  ],
+  "sources": [
+    "https://github.com/supabase/supabase",
+    "https://github.com/supabase/supabase/releases",
+    "https://supabase.com/docs"
+  ],
+  "last_verified": "2026-12-03",
+  "tags": [
+    "baas",
+    "serverless"
+  ],
+  "free_access": {
+    "model": "free-tier-permanent",
+    "limits_summary": "Free plan at $0/month: 2 active projects; 500 MB database per project; 50,000 monthly active users; 5 GB egress plus 5 GB cached egress; 1 GB file storage; shared CPU and 500 MB RAM.",
+    "sources": [
+      {
+        "title": "Supabase pricing",
+        "url": "https://supabase.com/pricing",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "Free projects pause after one week of inactivity. Community support only; no automatic backups or point-in-time recovery on Free."
+  },
+  "profile_url": "https://databaseradar.com/databases/supabase/"
+}

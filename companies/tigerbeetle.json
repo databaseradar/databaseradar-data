@@ -1,0 +1,73 @@
+{
+  "slug": "tigerbeetle",
+  "name": "TigerBeetle, Inc.",
+  "org_type": "company",
+  "website": "https://tigerbeetle.com",
+  "hq": {
+    "city": null,
+    "region": null,
+    "country": null
+  },
+  "founded_year": 2022,
+  "project_origin_year": 2020,
+  "founders": [
+    {
+      "name": "Joran Dirk Greef",
+      "role": "Founder & CEO"
+    }
+  ],
+  "ownership": "private",
+  "products": [
+    "tigerbeetle"
+  ],
+  "funding_total_usd": 30400000,
+  "funding_notes": "Computed as the sum of disclosed rounds ($6.4M seed and $24M Series A). The company itself reports over $30M raised. Coil, where the project began, is an investor. Headquarters location not publicly stated.",
+  "funding_rounds": [
+    {
+      "date": "2024-05-30",
+      "round": "Series A",
+      "amount_usd": 24000000,
+      "lead_investors": [
+        "Spark Capital"
+      ],
+      "investors": [
+        "Amplify Partners",
+        "Coil"
+      ],
+      "source": "https://www.tigerbeetle.com/company"
+    },
+    {
+      "date": "2023-01-30",
+      "round": "Seed",
+      "amount_usd": 6400000,
+      "lead_investors": [
+        "Amplify Partners"
+      ],
+      "investors": [
+        "Coil"
+      ],
+      "source": "https://tigerbeetle.com/blog/2023-01-30-series-seed-announcement/"
+    },
+    {
+      "date": "2023-01-25",
+      "round": "Seed",
+      "amount_usd": 6400000,
+      "lead_investors": [
+        "Amplify Partners"
+      ],
+      "investors": [
+        "Coil"
+      ],
+      "source": "https://tigerbeetle.com/blog/2023-01-30-series-seed-announcement/"
+    }
+  ],
+  "sources": [
+    "https://www.tigerbeetle.com/company",
+    "https://tigerbeetle.com/blog/2023-01-30-series-seed-announcement/",
+    "https://techcrunch.com/2024/07/23/tigerbeetle-is-building-database-software-optimized-for-financial-transactions",
+    "https://www.finextra.com/newsarticle/44507/transactions-database-tigerbeetle-raises-24m"
+  ],
+  "last_verified": "2026-12-03",
+  "employees_range": "11-50",
+  "profile_url": "https://databaseradar.com/companies/tigerbeetle/"
+}

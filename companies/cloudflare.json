@@ -1,0 +1,61 @@
+{
+  "slug": "cloudflare",
+  "name": "Cloudflare, Inc.",
+  "org_type": "company",
+  "website": "https://www.cloudflare.com",
+  "hq": {
+    "city": "San Francisco",
+    "region": "CA",
+    "country": "US"
+  },
+  "founded_year": 2009,
+  "founders": [
+    {
+      "name": "Matthew Prince",
+      "role": "Co-founder"
+    },
+    {
+      "name": "Michelle Zatlyn",
+      "role": "Co-founder"
+    },
+    {
+      "name": "Lee Holloway",
+      "role": "Co-founder"
+    }
+  ],
+  "ownership": "public",
+  "ticker": "NYSE:NET",
+  "products": [
+    "cloudflare-d1",
+    "cloudflare-workers-kv"
+  ],
+  "acquisitions": [
+    {
+      "date": "2025-04-07",
+      "target_name": "Outerbase",
+      "summary": "Brings in a database management and query interface team to improve the developer experience of D1, Durable Objects and other Cloudflare data products.",
+      "amount_usd": null,
+      "source": "https://www.cloudflare.com/press-releases/2025/cloudflare-acquires-outerbase-to-expand-developer-experience"
+    }
+  ],
+  "sources": [
+    "https://www.cloudflare.com/our-story",
+    "https://www.cloudflare.com/about-overview/",
+    "https://www.cloudflare.com/press-releases/2025/cloudflare-acquires-outerbase-to-expand-developer-experience",
+    "https://www.businesswire.com/news/home/20250407816327/en/Cloudflare-Acquires-Outerbase-to-Expand-Capabilities-for-Database-and-Agent-Developer-Experience"
+  ],
+  "last_verified": "2026-12-03",
+  "offices": [
+    "Austin, US",
+    "London, GB",
+    "Lisbon, PT",
+    "Singapore, SG",
+    "Sydney, AU",
+    "Tokyo, JP",
+    "Bengaluru, IN",
+    "Munich, DE",
+    "New York, US",
+    "Washington DC, US"
+  ],
+  "profile_url": "https://databaseradar.com/companies/cloudflare/"
+}

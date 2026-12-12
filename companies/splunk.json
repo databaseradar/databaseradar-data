@@ -1,0 +1,56 @@
+{
+  "slug": "splunk",
+  "name": "Splunk LLC",
+  "org_type": "company",
+  "website": "https://www.splunk.com",
+  "hq": {
+    "city": "San Francisco",
+    "region": "CA",
+    "country": "US"
+  },
+  "founded_year": 2003,
+  "founders": [
+    {
+      "name": "Michael Baum",
+      "role": "Co-founder"
+    },
+    {
+      "name": "Rob Das",
+      "role": "Co-founder"
+    },
+    {
+      "name": "Erik Swan",
+      "role": "Co-founder"
+    }
+  ],
+  "ownership": "acquired",
+  "products": [
+    "splunk"
+  ],
+  "funding_notes": "Former NASDAQ:SPLK. Cisco, which has no record yet, announced the purchase on 2023-09-21 at $157 per share and completed it on 2024-03-18.",
+  "acquired_by": {
+    "company_name": "Cisco Systems",
+    "date": "2023-09-21",
+    "amount_usd": 28000000000,
+    "source": "https://investor.cisco.com/news/news-details/2024/Cisco-Completes-Acquisition-of-Splunk/default.aspx"
+  },
+  "acquisitions": [
+    {
+      "date": "2019-08-21",
+      "target_name": "SignalFx",
+      "summary": "Added a cloud metrics and monitoring service to move Splunk into observability.",
+      "amount_usd": 1050000000,
+      "source": "https://www.splunk.com/en_us/newsroom/press-releases/2019/splunk-to-acquire-cloud-monitoring-leader-signalfx.html"
+    }
+  ],
+  "employees_range": "5001+",
+  "sources": [
+    "https://www.splunk.com",
+    "https://investor.cisco.com/news/news-details/2024/Cisco-Completes-Acquisition-of-Splunk/default.aspx",
+    "https://en.wikipedia.org/wiki/Splunk",
+    "https://www.splunk.com/en_us/newsroom/press-releases/2019/splunk-to-acquire-cloud-monitoring-leader-signalfx.html",
+    "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m09/cisco-delivers-trusted-ai-at-scale-through-new-splunk-advancements.html"
+  ],
+  "last_verified": "2026-12-03",
+  "profile_url": "https://databaseradar.com/companies/splunk/"
+}

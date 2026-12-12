@@ -1,0 +1,71 @@
+{
+  "slug": "google-cloud-firestore",
+  "name": "Google Cloud Firestore",
+  "aliases": [
+    "Firestore",
+    "Cloud Firestore",
+    "Firebase Firestore"
+  ],
+  "company_slug": "google",
+  "categories": [
+    "json-document",
+    "mobile-sync-document"
+  ],
+  "status": "active",
+  "license": "LicenseRef-Proprietary",
+  "open_source": false,
+  "first_release_year": 2017,
+  "latest_version": "rolling",
+  "latest_release_date": null,
+  "deployment": [
+    "managed",
+    "serverless"
+  ],
+  "wire_compatibility": [
+    "grpc",
+    "http-rest",
+    "mongodb"
+  ],
+  "query_languages": [
+    "MQL"
+  ],
+  "written_in": [],
+  "website": "https://cloud.google.com/firestore",
+  "docs_url": "https://cloud.google.com/firestore/docs",
+  "wikidata": "Q59908994",
+  "radar_ring": "adopt",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "firebase-realtime-database",
+    "mongodb",
+    "amazon-dynamodb",
+    "azure-cosmos-db",
+    "couchbase",
+    "supabase"
+  ],
+  "sources": [
+    "https://docs.cloud.google.com/firestore/docs/editions-overview",
+    "https://firebase.blog/posts/2025/08/firestore-mongodb-general-availability",
+    "https://developers.googleblog.com/en/introducing-cloud-firestore-our-new-document-database-for-apps/",
+    "https://cloud.google.com/blog/products/databases/announcing-cloud-firestore-general-availability-and-updates",
+    "https://docs.cloud.google.com/firestore/quotas",
+    "https://docs.cloud.google.com/firestore/docs/best-practices"
+  ],
+  "last_verified": "2026-12-03",
+  "tags": [
+    "serverless"
+  ],
+  "free_access": {
+    "model": "free-tier-permanent",
+    "limits_summary": "Standard edition daily free quota: 1 GiB stored, 50,000 document reads/day, 20,000 writes/day, 20,000 deletes/day; 10 GiB outbound data transfer per month. Quotas reset around midnight Pacific.",
+    "sources": [
+      {
+        "title": "Cloud Firestore pricing",
+        "url": "https://cloud.google.com/firestore/pricing",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "Firestore allows exactly one free database per project. Usage beyond the quota requires billing to be enabled."
+  },
+  "profile_url": "https://databaseradar.com/databases/google-cloud-firestore/"
+}

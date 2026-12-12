@@ -1,0 +1,64 @@
+{
+  "slug": "pgvector",
+  "name": "pgvector",
+  "aliases": [
+    "pg_vector",
+    "vector extension"
+  ],
+  "company_slug": null,
+  "categories": [
+    "vector-extensions"
+  ],
+  "status": "active",
+  "license": "PostgreSQL",
+  "license_notes": "PostgreSQL License, a permissive OSI-approved license.",
+  "open_source": true,
+  "first_release_year": 2021,
+  "latest_version": "1.0.0",
+  "latest_release_date": "2026-12-08",
+  "deployment": [
+    "self-hosted",
+    "managed"
+  ],
+  "wire_compatibility": [
+    "postgres"
+  ],
+  "query_languages": [
+    "SQL"
+  ],
+  "written_in": [
+    "C"
+  ],
+  "website": "https://github.com/pgvector/pgvector",
+  "github_repo": "https://github.com/pgvector/pgvector",
+  "docs_url": "https://github.com/pgvector/pgvector#readme",
+  "radar_ring": "adopt",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "milvus",
+    "qdrant",
+    "weaviate",
+    "pinecone",
+    "chroma"
+  ],
+  "sources": [
+    "https://github.com/pgvector/pgvector/blob/master/CHANGELOG.md",
+    "https://github.com/pgvector/pgvector",
+    "https://pgxn.org/dist/vector/",
+    "https://api.pgxn.org/src/vector/vector-0.8.7/CHANGELOG.md"
+  ],
+  "last_verified": "2026-12-09",
+  "free_access": {
+    "model": "fully-free-open-source",
+    "limits_summary": "Not applicable (PostgreSQL License, per the GitHub LICENSE file).",
+    "sources": [
+      {
+        "title": "pgvector LICENSE (GitHub)",
+        "url": "https://github.com/pgvector/pgvector/blob/master/LICENSE",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The LICENSE file is the PostgreSQL License, a permissive open-source license."
+  },
+  "profile_url": "https://databaseradar.com/databases/pgvector/"
+}

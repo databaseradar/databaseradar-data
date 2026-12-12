@@ -1,0 +1,25 @@
+{
+  "slug": "firebird-foundation",
+  "name": "Firebird Foundation",
+  "org_type": "foundation",
+  "website": "https://firebirdsql.org/en/firebird-foundation/",
+  "hq": {
+    "city": "Prague",
+    "region": null,
+    "country": "CZ"
+  },
+  "founded_year": 2002,
+  "project_origin_year": 2000,
+  "ownership": "non-profit",
+  "products": [
+    "firebird"
+  ],
+  "sources": [
+    "https://firebirdsql.org/en/firebird-foundation/",
+    "https://firebirdsql.org/en/firebird-foundation-retrospective/",
+    "https://firebirdsql.org/en/about-firebird/",
+    "https://en.wikipedia.org/wiki/Firebird_Foundation"
+  ],
+  "last_verified": "2026-12-03",
+  "profile_url": "https://databaseradar.com/companies/firebird-foundation/"
+}

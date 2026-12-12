@@ -1,0 +1,63 @@
+{
+  "slug": "victoriametrics",
+  "name": "VictoriaMetrics",
+  "company_slug": "victoriametrics",
+  "categories": [
+    "metrics-monitoring",
+    "general-tsdb"
+  ],
+  "status": "active",
+  "license": "Apache-2.0",
+  "license_notes": "Core single-node and cluster versions are Apache-2.0. Enterprise features and binaries are proprietary. The project maintains long-term-support release lines with at least 12 months of fixes.",
+  "open_source": true,
+  "first_release_year": 2018,
+  "latest_version": "1.157.0",
+  "latest_release_date": "2026-11-23",
+  "deployment": [
+    "self-hosted",
+    "managed"
+  ],
+  "wire_compatibility": [
+    "prometheus-remote-write",
+    "influxdb-line",
+    "http-rest"
+  ],
+  "query_languages": [
+    "MetricsQL",
+    "PromQL"
+  ],
+  "written_in": [
+    "Go"
+  ],
+  "website": "https://victoriametrics.com",
+  "github_repo": "https://github.com/VictoriaMetrics/VictoriaMetrics",
+  "docs_url": "https://docs.victoriametrics.com",
+  "radar_ring": "trial",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "prometheus",
+    "influxdb",
+    "timescaledb",
+    "questdb"
+  ],
+  "sources": [
+    "https://docs.victoriametrics.com/victoriametrics/changelog/",
+    "https://github.com/VictoriaMetrics/VictoriaMetrics/releases",
+    "https://raw.githubusercontent.com/VictoriaMetrics/VictoriaMetrics/master/LICENSE",
+    "https://db-engines.com/en/system/VictoriaMetrics"
+  ],
+  "last_verified": "2026-12-03",
+  "free_access": {
+    "model": "fully-free-open-source",
+    "limits_summary": "Not applicable (product listed under Open Source with a GitHub link).",
+    "sources": [
+      {
+        "title": "VictoriaMetrics homepage",
+        "url": "https://victoriametrics.com/",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The page does not name the license (Apache 2.0 not stated there). The cloud product has no free-tier or trial terms on the page."
+  },
+  "profile_url": "https://databaseradar.com/databases/victoriametrics/"
+}

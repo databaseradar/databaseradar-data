@@ -1,0 +1,63 @@
+{
+  "slug": "teradata",
+  "name": "Teradata Vantage",
+  "aliases": [
+    "Teradata",
+    "Teradata Database",
+    "VantageCloud"
+  ],
+  "company_slug": "teradata",
+  "categories": [
+    "mpp-warehouse",
+    "cloud-data-warehouse"
+  ],
+  "status": "active",
+  "license": "LicenseRef-Proprietary",
+  "open_source": false,
+  "first_release_year": 1984,
+  "latest_version": "20",
+  "latest_release_date": null,
+  "deployment": [
+    "self-hosted",
+    "managed"
+  ],
+  "wire_compatibility": [
+    "odbc-jdbc-only"
+  ],
+  "query_languages": [
+    "SQL"
+  ],
+  "written_in": [],
+  "website": "https://www.teradata.com",
+  "docs_url": "https://docs.teradata.com/",
+  "radar_ring": "hold",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "snowflake",
+    "google-bigquery",
+    "amazon-redshift",
+    "netezza",
+    "vertica",
+    "greenplum"
+  ],
+  "sources": [
+    "https://docs.teradata.com/r/Teradata-VantageCloud-Enterprise/Database-Engine-20",
+    "https://docs.teradata.com/r/Lake-Database-Reference/Database-Design/Database-Design-for-Vantage/Database-Engine-20",
+    "https://www.teradata.com/press-releases/2026/introducing-the-autonomous-knowledge-platform",
+    "https://en.wikipedia.org/wiki/Teradata"
+  ],
+  "last_verified": "2026-12-03",
+  "free_access": {
+    "model": "unknown",
+    "limits_summary": "",
+    "sources": [
+      {
+        "title": "Teradata pricing",
+        "url": "https://www.teradata.com/pricing",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The fetched page has only 'Try for free' navigation links with no terms and describes paid models. Not confirmed."
+  },
+  "profile_url": "https://databaseradar.com/databases/teradata/"
+}

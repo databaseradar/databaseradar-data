@@ -1,0 +1,69 @@
+{
+  "slug": "databricks",
+  "name": "Databricks",
+  "aliases": [
+    "Databricks Data Intelligence Platform",
+    "Databricks SQL",
+    "Databricks Lakehouse"
+  ],
+  "company_slug": "databricks",
+  "categories": [
+    "cloud-data-warehouse",
+    "lakehouse-query-engines"
+  ],
+  "status": "active",
+  "license": "LicenseRef-Proprietary",
+  "license_notes": "The platform is commercial; core components it builds on (Apache Spark, Delta Lake, MLflow, Unity Catalog OSS) are open source under Apache-2.0.",
+  "open_source": false,
+  "first_release_year": 2015,
+  "latest_version": "rolling",
+  "latest_release_date": null,
+  "deployment": [
+    "managed",
+    "serverless"
+  ],
+  "wire_compatibility": [
+    "http-rest"
+  ],
+  "query_languages": [
+    "SQL",
+    "Python"
+  ],
+  "written_in": [
+    "Scala",
+    "C++"
+  ],
+  "website": "https://www.databricks.com",
+  "docs_url": "https://docs.databricks.com/",
+  "radar_ring": "adopt",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "snowflake",
+    "google-bigquery",
+    "azure-synapse-analytics",
+    "amazon-redshift"
+  ],
+  "sources": [
+    "https://www.databricks.com/company/newsroom/press-releases/databricks-announces-general-availability-cloud-platform-dramatically-simplifies-big-data-processing",
+    "https://databricks.com/blog/2015/06/15/databricks-is-now-generally-available.html",
+    "https://docs.databricks.com/compute/photon",
+    "https://docs.databricks.com/"
+  ],
+  "last_verified": "2026-12-03",
+  "tags": [
+    "lakehouse-platform"
+  ],
+  "free_access": {
+    "model": "free-tier-permanent",
+    "limits_summary": "Free Edition for learning, with limits not stated on the page. Community Edition described as a free, limited-functionality platform for learning Spark, with limits not specified. Trials end when credits are exhausted; trial length not stated.",
+    "sources": [
+      {
+        "title": "Databricks pricing",
+        "url": "https://www.databricks.com/product/pricing",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "Quantities for Free Edition and Community Edition are not published on the fetched page, so no limit numbers are recorded."
+  },
+  "profile_url": "https://databaseradar.com/databases/databricks/"
+}

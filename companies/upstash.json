@@ -1,0 +1,58 @@
+{
+  "slug": "upstash",
+  "name": "Upstash",
+  "org_type": "company",
+  "website": "https://upstash.com",
+  "hq": {
+    "city": null,
+    "region": "CA",
+    "country": "US"
+  },
+  "founded_year": 2020,
+  "founders": [
+    {
+      "name": "Enes Akar",
+      "role": "Founder & CEO"
+    }
+  ],
+  "ownership": "private",
+  "products": [
+    "upstash-redis",
+    "upstash-vector",
+    "upstash-kafka"
+  ],
+  "funding_total_usd": 11900000,
+  "funding_notes": "Computed as the sum of the two disclosed rounds ($1.9M seed in 2022 and $10M Series A in 2024). No later round has been publicly announced as of December 2026. TechCrunch reported in 2022 that the company launched at the end of 2020 and in 2024 that its founders were based in Silicon Valley with many employees in Turkey; Upstash's site says it is based in California. Non-database products (QStash, Upstash Workflow, and Upstash Search, whose new-database creation is no longer supported) are not cataloged as database records.",
+  "funding_rounds": [
+    {
+      "date": "2024-02-08",
+      "round": "Series A",
+      "amount_usd": 10000000,
+      "lead_investors": [
+        "Andreessen Horowitz"
+      ],
+      "source": "https://techcrunch.com/2024/02/08/upstashs-serverless-data-platform-hits-arr-of-1m-just-two-years-after-seed-funding"
+    },
+    {
+      "date": "2022-03-17",
+      "round": "Seed",
+      "amount_usd": 1900000,
+      "investors": [
+        "Mango Capital",
+        "AngelList",
+        "ScaleX Ventures"
+      ],
+      "source": "https://techcrunch.com/2022/03/17/upstash-snags-1-9m-seed-to-build-serverless-data-platform-for-redis-and-kafka"
+    }
+  ],
+  "sources": [
+    "https://upstash.com/blog/story-of-upstash",
+    "https://techcrunch.com/2024/02/08/upstashs-serverless-data-platform-hits-arr-of-1m-just-two-years-after-seed-funding",
+    "https://techcrunch.com/2022/03/17/upstash-snags-1-9m-seed-to-build-serverless-data-platform-for-redis-and-kafka",
+    "https://webrazzi.com/2024/02/09/upstash-andreessen-horowitz-liderliginde-10-milyon-dolar-yatirim-aldi/",
+    "https://upstash.com/blog/workflow-kafka",
+    "https://upstash.com/docs/search/overall/getstarted"
+  ],
+  "last_verified": "2026-12-07",
+  "profile_url": "https://databaseradar.com/companies/upstash/"
+}

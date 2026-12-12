@@ -1,0 +1,66 @@
+{
+  "slug": "surrealdb",
+  "name": "SurrealDB",
+  "aliases": [
+    "Surreal DB",
+    "SurrealQL"
+  ],
+  "company_slug": "surrealdb-ltd",
+  "categories": [
+    "native-multi-model",
+    "json-document",
+    "property-graph"
+  ],
+  "tags": [
+    "vector-search",
+    "embedded"
+  ],
+  "status": "active",
+  "license": "BUSL-1.1",
+  "license_notes": "The database engine is under the Business Source License 1.1, which allows use except as a Database Service offered to third parties; each version converts to Apache 2.0 on its change date (2030-01-01 for the 3.0 code). SDKs and tools are Apache 2.0 or MIT. Distributed storage (SurrealDS) is available in SurrealDB Cloud and the self-hosted Enterprise Edition.",
+  "open_source": false,
+  "first_release_year": 2022,
+  "latest_version": "4.0.2",
+  "latest_release_date": "2026-12-02",
+  "deployment": [
+    "self-hosted",
+    "managed",
+    "serverless",
+    "embedded"
+  ],
+  "wire_compatibility": [
+    "http-rest",
+    "postgres",
+    "mysql"
+  ],
+  "query_languages": [
+    "SurrealQL",
+    "GraphQL",
+    "GQL",
+    "SQL"
+  ],
+  "written_in": [
+    "Rust"
+  ],
+  "website": "https://surrealdb.com",
+  "github_repo": "https://github.com/surrealdb/surrealdb",
+  "docs_url": "https://surrealdb.com/docs",
+  "alternatives": [
+    "arangodb",
+    "mongodb",
+    "neo4j",
+    "couchbase",
+    "azure-cosmos-db"
+  ],
+  "sources": [
+    "https://github.com/surrealdb/surrealdb",
+    "https://github.com/surrealdb/surrealdb/blob/main/LICENSE",
+    "https://surrealdb.com/releases",
+    "https://surrealdb.com/docs/surrealdb/introduction/architecture",
+    "https://www.blocksandfiles.com/architecture/2026/11/05/surrealdb-supplies-faster-performance-and-more-scalbility-with-major-v40-update/5307871",
+    "https://surrealdb.com/blog/announcing-surrealdb-1-0.md",
+    "https://techcrunch.com/2023/01/04/surrealdb-raises-6m-startup-funding-database-as-a-service"
+  ],
+  "last_verified": "2026-12-11",
+  "profile_url": "https://databaseradar.com/databases/surrealdb/"
+}

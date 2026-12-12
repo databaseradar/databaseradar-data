@@ -1,0 +1,69 @@
+{
+  "slug": "graphdb",
+  "name": "GraphDB",
+  "aliases": [
+    "Ontotext GraphDB",
+    "Graphwise GraphDB",
+    "OWLIM"
+  ],
+  "company_slug": "ontotext",
+  "categories": [
+    "rdf-triple-store"
+  ],
+  "status": "active",
+  "license": "LicenseRef-Proprietary",
+  "license_notes": "Closed source. The Free edition costs nothing but is limited to a single parallel query; the Enterprise edition adds high-availability clustering and Elasticsearch, OpenSearch, Solr and Kafka connectors under a commercial license. Since 2024 the product is marketed by Graphwise, formed by the merger of Ontotext and Semantic Web Company.",
+  "open_source": false,
+  "first_release_year": 2014,
+  "latest_version": "11.5.3",
+  "latest_release_date": null,
+  "deployment": [
+    "self-hosted"
+  ],
+  "wire_compatibility": [
+    "sparql",
+    "http-rest"
+  ],
+  "query_languages": [
+    "SPARQL",
+    "GraphQL"
+  ],
+  "written_in": [
+    "Java"
+  ],
+  "website": "https://graphdb.ontotext.com/",
+  "docs_url": "https://graphdb.ontotext.com/documentation/",
+  "wikidata": "Q58425577",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ontotext_GraphDB",
+  "radar_ring": "trial",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "amazon-neptune",
+    "marklogic",
+    "neo4j"
+  ],
+  "sources": [
+    "https://graphdb.ontotext.com/",
+    "https://graphdb.ontotext.com/documentation/master/release-notes.html",
+    "https://help.graphwise.ai/en/graphdb/graphdb-release-notes/graphdb-11-5-0-release-notes.html",
+    "https://www.prnewswire.com/news-releases/graphwise-launches-graphdb-11-enables-organizations-to-create-an-enterprise-wide-data-fabric-for-reliable-ai-302497224.html",
+    "https://www.prweb.com/releases/ontotext_improves_its_rdf_triplestore_graphdb_6_0_enterprise_resilience_faster_loading_speeds_and_connectors_to_full_text_search_engines_top_the_list_of_enhancements/prweb12092869.htm",
+    "https://dbdb.io/db/graphdb",
+    "https://db-engines.com/en/system/GraphDB",
+    "https://help.graphwise.ai/en/graphdb/graphdb-release-notes.html"
+  ],
+  "last_verified": "2026-12-07",
+  "free_access": {
+    "model": "free-tier-permanent",
+    "limits_summary": "GraphDB Free: free to use; concurrency limited to a single query in parallel; no data-size or query-volume limits stated. Enterprise adds unlimited parallel queries and extra connectors.",
+    "sources": [
+      {
+        "title": "GraphDB homepage",
+        "url": "https://graphdb.ontotext.com/",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "No free trial or expiry stated for the free edition."
+  },
+  "profile_url": "https://databaseradar.com/databases/graphdb/"
+}

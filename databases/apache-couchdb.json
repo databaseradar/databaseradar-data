@@ -1,0 +1,70 @@
+{
+  "slug": "apache-couchdb",
+  "name": "Apache CouchDB",
+  "aliases": [
+    "CouchDB"
+  ],
+  "company_slug": "apache-software-foundation",
+  "categories": [
+    "json-document",
+    "mobile-sync-document"
+  ],
+  "status": "active",
+  "license": "Apache-2.0",
+  "open_source": true,
+  "first_release_year": 2005,
+  "latest_version": "3.5.4",
+  "latest_release_date": "2026-12-08",
+  "deployment": [
+    "self-hosted",
+    "managed"
+  ],
+  "wire_compatibility": [
+    "http-rest"
+  ],
+  "query_languages": [
+    "Mango",
+    "JavaScript MapReduce"
+  ],
+  "written_in": [
+    "Erlang",
+    "JavaScript",
+    "C++"
+  ],
+  "website": "https://couchdb.apache.org",
+  "github_repo": "https://github.com/apache/couchdb",
+  "docs_url": "https://docs.couchdb.org/en/stable/",
+  "wikidata": "Q1136882",
+  "wikipedia": "https://en.wikipedia.org/wiki/Apache_CouchDB",
+  "radar_ring": "assess",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "couchbase",
+    "mongodb",
+    "google-cloud-firestore",
+    "firebase-realtime-database",
+    "azure-cosmos-db"
+  ],
+  "sources": [
+    "https://github.com/apache/couchdb/releases/tag/3.5.4",
+    "https://couchdb.apache.org/",
+    "https://blog.couchdb.org/2026/10/12/3-5-3/",
+    "https://docs.couchdb.org/en/latest/whatsnew/3.5.html",
+    "https://github.com/apache/couchdb",
+    "https://en.wikipedia.org/wiki/Apache_CouchDB"
+  ],
+  "last_verified": "2026-12-09",
+  "free_access": {
+    "model": "fully-free-open-source",
+    "limits_summary": "Not applicable (Apache License 2.0 open-source project).",
+    "sources": [
+      {
+        "title": "Apache CouchDB homepage",
+        "url": "https://couchdb.apache.org/",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The homepage footer names the Apache License 2.0 and describes CouchDB as an open source project. Self-hosting is not stated explicitly but follows from the license."
+  },
+  "profile_url": "https://databaseradar.com/databases/apache-couchdb/"
+}

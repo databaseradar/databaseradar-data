@@ -1,0 +1,69 @@
+{
+  "slug": "sap-ase",
+  "name": "SAP Adaptive Server Enterprise",
+  "aliases": [
+    "SAP ASE",
+    "Sybase ASE",
+    "Sybase SQL Server",
+    "ASE"
+  ],
+  "company_slug": "sap",
+  "categories": [
+    "enterprise-legacy-rdbms"
+  ],
+  "status": "active",
+  "license": "LicenseRef-Proprietary",
+  "license_notes": "Commercial license. SAP's published maintenance for ASE 16.0 ends 31 Dec 2027 and for ASE 16.1 on 31 Dec 2030 (per SAP Note 1922006, as cited by third parties). The free Express Edition was discontinued.",
+  "open_source": false,
+  "first_release_year": 1996,
+  "latest_version": "16.1",
+  "latest_release_date": null,
+  "deployment": [
+    "self-hosted",
+    "managed"
+  ],
+  "wire_compatibility": [
+    "odbc-jdbc-only"
+  ],
+  "query_languages": [
+    "SQL",
+    "Transact-SQL"
+  ],
+  "written_in": [
+    "C",
+    "C++"
+  ],
+  "website": "https://www.sap.com/products/data-cloud/sybase-ase.html",
+  "docs_url": "https://help.sap.com/docs/SAP_ASE",
+  "wikidata": "Q2576415",
+  "wikipedia": "https://en.wikipedia.org/wiki/Adaptive_Server_Enterprise",
+  "radar_ring": "hold",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "microsoft-sql-server",
+    "oracle-database",
+    "ibm-db2",
+    "postgresql",
+    "informix"
+  ],
+  "sources": [
+    "https://www.sap.com/products/data-cloud/sybase-ase.html",
+    "https://userapps.support.sap.com/sap/support/knowledge/en/3516418",
+    "https://www.enterprisedb.com/sites/default/files/2026-10/Sybase_Compliance_Brief.pdf",
+    "https://en.wikipedia.org/wiki/Adaptive_Server_Enterprise"
+  ],
+  "last_verified": "2026-12-03",
+  "free_access": {
+    "model": "unknown",
+    "limits_summary": "",
+    "sources": [
+      {
+        "title": "SAP ASE",
+        "url": "https://www.sap.com/products/data-cloud/sybase-ase.html",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The page mentions a free trial with a 'Try now' button but states no trial length, expiry, developer edition or limits."
+  },
+  "profile_url": "https://databaseradar.com/databases/sap-ase/"
+}

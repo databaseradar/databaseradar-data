@@ -1,0 +1,51 @@
+{
+  "slug": "convex-inc",
+  "name": "Convex, Inc.",
+  "org_type": "company",
+  "website": "https://www.convex.dev",
+  "hq": {
+    "city": "San Francisco",
+    "region": "CA",
+    "country": "US"
+  },
+  "founded_year": 2021,
+  "founders": [
+    {
+      "name": "Jamie Turner",
+      "role": "Co-founder & CEO"
+    },
+    {
+      "name": "James Cowling",
+      "role": "Co-founder & CTO"
+    }
+  ],
+  "ownership": "private",
+  "products": [
+    "convex"
+  ],
+  "funding_total_usd": 110500000,
+  "funding_notes": "Reported total after the August 2026 Series B. Earlier investors include Andreessen Horowitz and Spark Capital; earlier round amounts are not broken out in the sources used.",
+  "funding_rounds": [
+    {
+      "date": "2026-08-04",
+      "round": "Series B",
+      "amount_usd": 57000000,
+      "lead_investors": [
+        "Insight Partners"
+      ],
+      "investors": [
+        "Etna Labs",
+        "Spark Capital",
+        "Andreessen Horowitz",
+        "Justin Kan"
+      ],
+      "source": "https://news.convex.dev/convex-raises-57m/"
+    }
+  ],
+  "sources": [
+    "https://news.convex.dev/convex-raises-57m/",
+    "https://pulse2.com/convex-raises-57-million-series-b-bringing-total-funding-to-110-5-million/"
+  ],
+  "last_verified": "2026-12-11",
+  "profile_url": "https://databaseradar.com/companies/convex-inc/"
+}

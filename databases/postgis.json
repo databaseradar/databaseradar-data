@@ -1,0 +1,62 @@
+{
+  "slug": "postgis",
+  "name": "PostGIS",
+  "aliases": [],
+  "company_slug": "osgeo",
+  "categories": [
+    "geospatial"
+  ],
+  "status": "active",
+  "license": "GPL-2.0-or-later",
+  "license_notes": "PostGIS is licensed under the GNU GPL version 2 or later; it is an OSGeo project.",
+  "open_source": true,
+  "first_release_year": 2001,
+  "latest_version": "3.7.0",
+  "latest_release_date": "2026-10-30",
+  "deployment": [
+    "self-hosted",
+    "managed"
+  ],
+  "wire_compatibility": [
+    "postgres"
+  ],
+  "query_languages": [
+    "SQL"
+  ],
+  "written_in": [
+    "C"
+  ],
+  "website": "https://postgis.net",
+  "github_repo": "https://github.com/postgis/postgis",
+  "docs_url": "https://postgis.net/documentation/",
+  "wikidata": "Q1569955",
+  "wikipedia": "https://en.wikipedia.org/wiki/PostGIS",
+  "radar_ring": "adopt",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "oracle-database",
+    "microsoft-sql-server",
+    "mongodb",
+    "elasticsearch"
+  ],
+  "sources": [
+    "https://postgis.net/news/",
+    "https://postgis.net/docs/postgis_introduction.html",
+    "https://postgis.net/documentation/faq/",
+    "https://github.com/postgis/postgis"
+  ],
+  "last_verified": "2026-12-03",
+  "free_access": {
+    "model": "fully-free-open-source",
+    "limits_summary": "Not applicable (open-source spatial extension for PostgreSQL).",
+    "sources": [
+      {
+        "title": "PostGIS homepage",
+        "url": "https://postgis.net/",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The page calls PostGIS open source but does not name its software license (GPL is not stated on this page). The CC BY-SA 4.0 footer covers site content only."
+  },
+  "profile_url": "https://databaseradar.com/databases/postgis/"
+}

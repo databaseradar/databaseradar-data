@@ -1,0 +1,73 @@
+{
+  "slug": "apache-cassandra",
+  "name": "Apache Cassandra",
+  "aliases": [
+    "Cassandra",
+    "C*"
+  ],
+  "company_slug": "apache-software-foundation",
+  "categories": [
+    "dynamo-style"
+  ],
+  "status": "active",
+  "license": "Apache-2.0",
+  "open_source": true,
+  "first_release_year": 2008,
+  "latest_version": "5.0.9",
+  "latest_release_date": "2026-08-07",
+  "deployment": [
+    "self-hosted",
+    "managed"
+  ],
+  "wire_compatibility": [
+    "cassandra-cql"
+  ],
+  "query_languages": [
+    "CQL"
+  ],
+  "written_in": [
+    "Java"
+  ],
+  "website": "https://cassandra.apache.org",
+  "github_repo": "https://github.com/apache/cassandra",
+  "docs_url": "https://cassandra.apache.org/doc/latest/",
+  "wikidata": "Q616639",
+  "wikipedia": "https://en.wikipedia.org/wiki/Apache_Cassandra",
+  "radar_ring": "adopt",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "scylladb",
+    "amazon-dynamodb",
+    "apache-hbase",
+    "google-cloud-bigtable",
+    "azure-cosmos-db"
+  ],
+  "sources": [
+    "https://cassandra.apache.org/_/download.html",
+    "https://cassandra.apache.org/_/blog/Apache-Cassandra-5.0-Announcement.html",
+    "https://endoflife.date/cassandra",
+    "https://en.wikipedia.org/wiki/Apache_Cassandra"
+  ],
+  "last_verified": "2026-12-03",
+  "tags": [
+    "vector-search"
+  ],
+  "free_access": {
+    "model": "fully-free-open-source",
+    "limits_summary": "Not applicable (Apache License 2.0 open-source database).",
+    "sources": [
+      {
+        "title": "Apache Cassandra download page",
+        "url": "https://cassandra.apache.org/_/download.html",
+        "checked": "2026-12-09"
+      },
+      {
+        "title": "Apache Cassandra LICENSE (GitHub)",
+        "url": "https://github.com/apache/cassandra/blob/trunk/LICENSE.txt",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The software license is confirmed as Apache License 2.0 from the repository LICENSE file. The download page itself names the license only for site content."
+  },
+  "profile_url": "https://databaseradar.com/databases/apache-cassandra/"
+}

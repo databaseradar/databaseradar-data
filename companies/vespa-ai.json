@@ -1,0 +1,38 @@
+{
+  "slug": "vespa-ai",
+  "name": "Vespa.ai AS",
+  "org_type": "company",
+  "website": "https://vespa.ai/",
+  "hq": {
+    "city": "Trondheim",
+    "region": null,
+    "country": "NO"
+  },
+  "founded_year": 2023,
+  "project_origin_year": 2001,
+  "ownership": "private",
+  "products": [
+    "vespa"
+  ],
+  "funding_total_usd": 31000000,
+  "funding_notes": "Computed as the sum of disclosed rounds (Series A of $31M). Yahoo retained an undisclosed stake after the spin-out.",
+  "funding_rounds": [
+    {
+      "date": "2023-11-01",
+      "round": "Series A",
+      "amount_usd": 31000000,
+      "lead_investors": [
+        "Blossom Capital"
+      ],
+      "source": "https://blog.vespa.ai/announcing-our-series-a-funding/"
+    }
+  ],
+  "sources": [
+    "https://vespa.ai/?p=1813",
+    "https://blog.vespa.ai/announcing-our-series-a-funding/",
+    "https://techcrunch.com/2023/11/01/yahoo-spin-out-vespa-lands-31m-investment-from-blossom",
+    "https://norway.dlapiper.com/no/node/4944"
+  ],
+  "last_verified": "2026-12-07",
+  "profile_url": "https://databaseradar.com/companies/vespa-ai/"
+}

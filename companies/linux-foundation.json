@@ -1,0 +1,30 @@
+{
+  "slug": "linux-foundation",
+  "name": "The Linux Foundation",
+  "org_type": "foundation",
+  "website": "https://www.linuxfoundation.org",
+  "hq": {
+    "city": null,
+    "region": null,
+    "country": "US"
+  },
+  "founded_year": 2007,
+  "project_origin_year": 2000,
+  "ownership": "non-profit",
+  "products": [
+    "valkey",
+    "delta-lake",
+    "starrocks",
+    "janusgraph"
+  ],
+  "funding_notes": "Governance: formed in 2007 by merging Open Source Development Labs and the Free Standards Group (both from 2000). Each hosted project has its own technical governance, typically a technical steering committee. Valkey was launched on 2024-03-28 with backing from AWS, Google Cloud, Oracle, Ericsson and Snap; Databricks moved Delta Lake to the foundation in October 2019; CelerData contributed StarRocks in February 2023.",
+  "sources": [
+    "https://www.linuxfoundation.org/about",
+    "https://www.linuxfoundation.org/press/linux-foundation-launches-open-source-valkey-community",
+    "https://www.linuxfoundation.org/press-release/the-delta-lake-project-turns-to-linux-foundation-to-become-the-open-standard-for-data-lakes/",
+    "https://www.hpcwire.com/bigdatawire/2023/02/14/celerdata-contributes-starrocks-to-the-linux-foundation/",
+    "https://en.wikipedia.org/wiki/Linux_Foundation"
+  ],
+  "last_verified": "2026-12-03",
+  "profile_url": "https://databaseradar.com/companies/linux-foundation/"
+}

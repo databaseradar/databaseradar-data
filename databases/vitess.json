@@ -1,0 +1,67 @@
+{
+  "slug": "vitess",
+  "name": "Vitess",
+  "company_slug": "cloud-native-computing-foundation",
+  "categories": [
+    "sharding-layers"
+  ],
+  "status": "active",
+  "license": "Apache-2.0",
+  "license_notes": "Apache License 2.0. Each major version receives about one year of support, with a new major roughly every four to six months.",
+  "open_source": true,
+  "first_release_year": 2013,
+  "latest_version": "24.0.6",
+  "latest_release_date": "2026-12-02",
+  "deployment": [
+    "self-hosted",
+    "managed"
+  ],
+  "wire_compatibility": [
+    "mysql",
+    "grpc"
+  ],
+  "query_languages": [
+    "SQL"
+  ],
+  "written_in": [
+    "Go"
+  ],
+  "website": "https://vitess.io",
+  "github_repo": "https://github.com/vitessio/vitess",
+  "docs_url": "https://vitess.io/docs/",
+  "radar_ring": "adopt",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "planetscale",
+    "tidb",
+    "cockroachdb",
+    "yugabytedb",
+    "oceanbase",
+    "google-cloud-spanner"
+  ],
+  "sources": [
+    "https://vitess.io/docs/releases/",
+    "https://raw.githubusercontent.com/vitessio/vitess/release-24.0/changelog/24.0/24.0.6/release_notes.md",
+    "https://vitess.io/blog/2026-04-30-announcing-vitess-24/",
+    "https://vitess.io/blog/",
+    "https://github.com/vitessio/vitess",
+    "https://vitess.io/docs/overview/history/",
+    "https://raw.githubusercontent.com/vitessio/vitess/main/LICENSE",
+    "https://endoflife.date/vitess",
+    "https://db-engines.com/en/system/Vitess"
+  ],
+  "last_verified": "2026-12-03",
+  "free_access": {
+    "model": "unknown",
+    "limits_summary": "",
+    "sources": [
+      {
+        "title": "Vitess homepage",
+        "url": "https://vitess.io/",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The homepage does not name the software license (the only license is CC-BY-4.0 for documentation) and does not state whether self-hosting is free. Apache 2.0 is widely known but not confirmed by this source."
+  },
+  "profile_url": "https://databaseradar.com/databases/vitess/"
+}

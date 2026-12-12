@@ -1,0 +1,66 @@
+{
+  "slug": "planetscale",
+  "name": "PlanetScale",
+  "aliases": [
+    "PlanetScale Postgres",
+    "Neki",
+    "PlanetScale Metal"
+  ],
+  "company_slug": "planetscale",
+  "categories": [
+    "relational-oltp"
+  ],
+  "status": "active",
+  "license": "LicenseRef-Proprietary",
+  "license_notes": "Proprietary managed service; its MySQL offering is built on the Apache-2.0 Vitess project, which PlanetScale co-maintains. There is no free tier; Postgres plans start at USD 5 per month.",
+  "open_source": false,
+  "first_release_year": 2021,
+  "latest_version": "rolling",
+  "latest_release_date": null,
+  "deployment": [
+    "managed"
+  ],
+  "wire_compatibility": [
+    "mysql",
+    "postgres"
+  ],
+  "query_languages": [
+    "SQL"
+  ],
+  "written_in": [
+    "Go"
+  ],
+  "website": "https://planetscale.com",
+  "docs_url": "https://planetscale.com/docs",
+  "radar_ring": "trial",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "vitess",
+    "amazon-aurora",
+    "neon",
+    "supabase",
+    "tidb"
+  ],
+  "sources": [
+    "https://planetscale.com/pricing",
+    "https://planetscale.com/changelog",
+    "https://planetscale.com/blog/planetscale-for-postgres"
+  ],
+  "last_verified": "2026-12-03",
+  "tags": [
+    "serverless"
+  ],
+  "free_access": {
+    "model": "paid-only",
+    "limits_summary": "",
+    "sources": [
+      {
+        "title": "PlanetScale pricing",
+        "url": "https://planetscale.com/pricing",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The fetched pricing page lists no free or hobby plan; the cheapest option shown is a single-node Postgres instance from $5/month. The page points to a separate plans document for detail that was not fetched, so this should be re-checked."
+  },
+  "profile_url": "https://databaseradar.com/databases/planetscale/"
+}

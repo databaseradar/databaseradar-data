@@ -1,0 +1,37 @@
+{
+  "slug": "typesense-inc",
+  "name": "Typesense, Inc.",
+  "org_type": "company",
+  "website": "https://typesense.org",
+  "hq": {
+    "city": "Houston",
+    "region": "TX",
+    "country": "US"
+  },
+  "founded_year": null,
+  "project_origin_year": 2015,
+  "founders": [
+    {
+      "name": "Jason Bosco",
+      "role": "Co-founder"
+    },
+    {
+      "name": "Kishore Nallan",
+      "role": "Co-founder"
+    }
+  ],
+  "ownership": "private",
+  "products": [
+    "typesense"
+  ],
+  "funding_total_usd": null,
+  "funding_notes": "No venture rounds disclosed; the company's about page describes it as customer-funded.",
+  "sources": [
+    "https://typesense.org/about/",
+    "https://console.dev/qa/typesense-jason-bosco/",
+    "https://github.com/typesense/typesense",
+    "https://dev.to/kishorenc/announcing-typesense-an-open-source-alternative-to-algolia-7h3"
+  ],
+  "last_verified": "2026-12-11",
+  "profile_url": "https://databaseradar.com/companies/typesense-inc/"
+}

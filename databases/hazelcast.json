@@ -1,0 +1,71 @@
+{
+  "slug": "hazelcast",
+  "name": "Hazelcast",
+  "aliases": [
+    "Hazelcast Platform",
+    "Hazelcast IMDG",
+    "Hazelcast Jet"
+  ],
+  "company_slug": "hazelcast",
+  "categories": [
+    "in-memory-kv",
+    "streaming-sql"
+  ],
+  "status": "active",
+  "license": "Apache-2.0",
+  "license_notes": "Community Edition is distributed under Apache 2.0 together with the Hazelcast Community License for some components; Enterprise Edition is proprietary. Since 5.4, CVE fixes reach Enterprise as soon as ready and Community only with minor or major releases; from 5.5 the CP Subsystem and Kubernetes Operator are Enterprise-only. The latest Community Edition release is 5.7.0; 5.7.2 is an Enterprise patch.",
+  "open_source": true,
+  "first_release_year": 2008,
+  "latest_version": "5.7.2",
+  "latest_release_date": "2026-10-09",
+  "deployment": [
+    "self-hosted",
+    "managed",
+    "embedded"
+  ],
+  "wire_compatibility": [],
+  "query_languages": [
+    "SQL"
+  ],
+  "written_in": [
+    "Java"
+  ],
+  "website": "https://hazelcast.com",
+  "github_repo": "https://github.com/hazelcast/hazelcast",
+  "docs_url": "https://docs.hazelcast.com/hazelcast/latest/",
+  "wikidata": "Q17021540",
+  "radar_ring": "trial",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "redis",
+    "valkey",
+    "aerospike",
+    "memcached"
+  ],
+  "sources": [
+    "https://docs.hazelcast.com/hazelcast/5.7/release-notes/enterprise",
+    "https://docs.hazelcast.com/hazelcast/5.7/release-notes/community",
+    "https://github.com/hazelcast/hazelcast/releases",
+    "https://docs.hazelcast.com/hazelcast/5.6/getting-started/editions",
+    "https://hazelcast.com/blog/changes-to-community-edition/",
+    "https://adtmag.com/articles/2026/06/02/hazelcast-platform-5,-d-,7,-d-,0-introduces-java-25-support-and-stream-processing-updates.aspx",
+    "https://startupbeat.com/?p=8199",
+    "https://hazelcast.com/company",
+    "https://dbdb.io/db/hazelcast",
+    "https://docs.hazelcast.com/hazelcast/5.7/release-notes/releases"
+  ],
+  "last_verified": "2026-12-07",
+  "free_access": {
+    "model": "unknown",
+    "limits_summary": "",
+    "sources": [
+      {
+        "title": "Hazelcast pricing",
+        "url": "https://hazelcast.com/pricing/",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The page names no license for the Community Edition, mentions no free cloud tier, and lists a trial-license request with no duration. Not confirmed."
+  },
+  "profile_url": "https://databaseradar.com/databases/hazelcast/"
+}

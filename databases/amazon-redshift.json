@@ -1,0 +1,66 @@
+{
+  "slug": "amazon-redshift",
+  "name": "Amazon Redshift",
+  "aliases": [
+    "Redshift",
+    "AWS Redshift",
+    "Redshift Serverless"
+  ],
+  "company_slug": "amazon-web-services",
+  "categories": [
+    "cloud-data-warehouse",
+    "mpp-warehouse"
+  ],
+  "status": "active",
+  "license": "LicenseRef-Proprietary",
+  "open_source": false,
+  "first_release_year": 2012,
+  "latest_version": "rolling",
+  "latest_release_date": null,
+  "deployment": [
+    "managed",
+    "serverless"
+  ],
+  "wire_compatibility": [
+    "postgres"
+  ],
+  "query_languages": [
+    "SQL"
+  ],
+  "written_in": [],
+  "website": "https://aws.amazon.com/redshift/",
+  "docs_url": "https://docs.aws.amazon.com/redshift/",
+  "wikidata": "Q17012109",
+  "wikipedia": "https://en.wikipedia.org/wiki/Amazon_Redshift",
+  "radar_ring": "trial",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "snowflake",
+    "google-bigquery",
+    "azure-synapse-analytics",
+    "databricks",
+    "teradata",
+    "vertica"
+  ],
+  "sources": [
+    "https://aws.amazon.com/redshift/",
+    "https://aws.amazon.com/about-aws/whats-new/2013/02/14/amazon-redshift-available-to-all-customers",
+    "https://docs.aws.amazon.com/whitepapers/latest/data-warehousing-on-aws/introducing-amazon-redshift.html",
+    "https://en.wikipedia.org/wiki/Amazon_Redshift",
+    "https://aws.amazon.com/redshift/pricing/"
+  ],
+  "last_verified": "2026-12-03",
+  "free_access": {
+    "model": "free-credits",
+    "limits_summary": "Redshift Serverless: $300 credit with 90-day expiry. Provisioned: two-month free trial, or usage above 750 hours/month triggers on-demand rates. Ongoing: up to one hour per day of Concurrency Scaling credits per cluster (accumulating to 30 hours, not expiring while the cluster exists). Redshift ML: two free CREATE MODEL requests per month for two months.",
+    "sources": [
+      {
+        "title": "Amazon Redshift pricing",
+        "url": "https://aws.amazon.com/redshift/pricing/",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The warehouse itself has no ongoing free tier; the ongoing item is a compute-credit allowance attached to clusters."
+  },
+  "profile_url": "https://databaseradar.com/databases/amazon-redshift/"
+}

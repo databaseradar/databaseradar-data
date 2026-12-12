@@ -1,0 +1,73 @@
+{
+  "slug": "ferretdb",
+  "name": "FerretDB",
+  "aliases": [
+    "MangoDB"
+  ],
+  "company_slug": "ferretdb-inc",
+  "categories": [
+    "json-document"
+  ],
+  "tags": [
+    "vector-search"
+  ],
+  "status": "active",
+  "license": "Apache-2.0",
+  "license_notes": "FerretDB is Apache 2.0. The DocumentDB PostgreSQL extension it depends on is MIT-licensed. FerretDB Cloud and enterprise support are commercial offerings.",
+  "open_source": true,
+  "first_release_year": 2021,
+  "latest_version": "2.7.0",
+  "latest_release_date": "2025-11-10",
+  "deployment": [
+    "self-hosted",
+    "managed"
+  ],
+  "wire_compatibility": [
+    "mongodb"
+  ],
+  "query_languages": [
+    "MQL"
+  ],
+  "written_in": [
+    "Go"
+  ],
+  "website": "https://www.ferretdb.com",
+  "github_repo": "https://github.com/FerretDB/FerretDB",
+  "docs_url": "https://docs.ferretdb.io/",
+  "wikidata": "Q124658065",
+  "radar_ring": "assess",
+  "radar_updated": "2026-12-07",
+  "alternatives": [
+    "mongodb",
+    "amazon-documentdb",
+    "azure-cosmos-db",
+    "couchbase",
+    "apache-couchdb"
+  ],
+  "sources": [
+    "https://github.com/FerretDB/FerretDB/releases",
+    "https://www.github.com/FerretDB/FerretDB/blob/main/CHANGELOG.md",
+    "https://github.com/FerretDB/documentdb/releases",
+    "https://docs.ferretdb.io/",
+    "https://www.ferretdb.com/about",
+    "https://www.infoq.com/news/2025/02/ferretdb-documentdb",
+    "https://alternativeto.net/news/2025/3/ferretdb-2-0-released-as-an-open-source-mongodb-alternative-with-postgresql-and-documentdb",
+    "https://www.theregister.com/2023/04/14/ferretdb_10_ga/",
+    "https://alternativeto.net/news/2025/8/ferretdb-cloud-launches-with-mongodb-compatibility-and-feature-parity",
+    "https://dbdb.io/db/ferretdb"
+  ],
+  "last_verified": "2026-12-11",
+  "free_access": {
+    "model": "unknown",
+    "limits_summary": "",
+    "sources": [
+      {
+        "title": "FerretDB pricing (blocked by robots.txt)",
+        "url": "https://www.ferretdb.com/pricing",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The pricing page could not be read because the site's robots rules block it. Not confirmed; the repository lists Apache-2.0 but no free-tier claim could be checked."
+  },
+  "profile_url": "https://databaseradar.com/databases/ferretdb/"
+}

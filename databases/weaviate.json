@@ -1,0 +1,72 @@
+{
+  "slug": "weaviate",
+  "name": "Weaviate",
+  "aliases": [
+    "Weaviate Vector Database"
+  ],
+  "company_slug": "weaviate",
+  "categories": [
+    "dedicated-vector"
+  ],
+  "status": "active",
+  "license": "BSD-3-Clause",
+  "license_notes": "Core database is BSD 3-Clause. Weaviate Cloud is a commercial managed service.",
+  "open_source": true,
+  "first_release_year": 2017,
+  "latest_version": "1.41.1",
+  "latest_release_date": "2026-12-04",
+  "deployment": [
+    "self-hosted",
+    "managed"
+  ],
+  "wire_compatibility": [
+    "http-rest",
+    "grpc"
+  ],
+  "query_languages": [
+    "GraphQL"
+  ],
+  "written_in": [
+    "Go"
+  ],
+  "website": "https://weaviate.io",
+  "github_repo": "https://github.com/weaviate/weaviate",
+  "docs_url": "https://docs.weaviate.io/",
+  "radar_ring": "adopt",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "milvus",
+    "qdrant",
+    "pinecone",
+    "chroma",
+    "elasticsearch",
+    "opensearch"
+  ],
+  "sources": [
+    "https://github.com/weaviate/weaviate",
+    "https://github.com/weaviate/weaviate/releases/tag/v1.41.1",
+    "https://github.com/weaviate/weaviate/releases/tag/v1.41.0",
+    "https://weaviate.io/blog/weaviate-1-40-release",
+    "https://weaviate.io/blog/archive",
+    "https://weaviate.io/blog/history-of-weaviate",
+    "https://github.com/weaviate/weaviate/releases/tag/v1.0.0",
+    "https://archive.fosdem.org/2021/schedule/event/weaviate/"
+  ],
+  "last_verified": "2026-12-07",
+  "tags": [
+    "hybrid-search"
+  ],
+  "free_access": {
+    "model": "free-tier-permanent",
+    "limits_summary": "Weaviate Cloud Free, always free: 1 database per user; 100,000 objects, 1 GB memory, 10 GB disk; 1 collection with up to 3 tenants; embeddings 2,000 requests/day; Query Agent 1,000 requests/month; basic support, best effort.",
+    "sources": [
+      {
+        "title": "Weaviate pricing",
+        "url": "https://weaviate.io/pricing",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The page links the managed service to the open-source project but does not explicitly say self-hosted Weaviate is free."
+  },
+  "profile_url": "https://databaseradar.com/databases/weaviate/"
+}

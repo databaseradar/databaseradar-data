@@ -1,0 +1,74 @@
+{
+  "slug": "tidb",
+  "name": "TiDB",
+  "aliases": [
+    "TiDB Cloud",
+    "PingCAP TiDB"
+  ],
+  "company_slug": "pingcap",
+  "categories": [
+    "distributed-oltp",
+    "htap"
+  ],
+  "status": "active",
+  "license": "Apache-2.0",
+  "license_notes": "TiDB, TiKV and TiFlash are Apache 2.0; PingCAP sells an Enterprise edition and the managed TiDB Cloud service.",
+  "open_source": true,
+  "first_release_year": 2017,
+  "latest_version": "8.5.8",
+  "latest_release_date": "2026-08-27",
+  "deployment": [
+    "self-hosted",
+    "managed",
+    "serverless"
+  ],
+  "wire_compatibility": [
+    "mysql"
+  ],
+  "query_languages": [
+    "SQL"
+  ],
+  "written_in": [
+    "Go",
+    "Rust",
+    "C++"
+  ],
+  "website": "https://www.pingcap.com/tidb/",
+  "github_repo": "https://github.com/pingcap/tidb",
+  "docs_url": "https://docs.pingcap.com/tidb/stable/",
+  "wikidata": "Q56375088",
+  "wikipedia": "https://en.wikipedia.org/wiki/TiDB",
+  "radar_ring": "trial",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "cockroachdb",
+    "yugabytedb",
+    "oceanbase",
+    "vitess",
+    "singlestore",
+    "mysql"
+  ],
+  "sources": [
+    "https://docs.pingcap.com/tidb/v8.5/release-8.5.8/",
+    "https://docs.pingcap.com/releases/tidb-self-managed/llms.txt",
+    "https://www.pingcap.com/tidb-release-support-policy/",
+    "https://github.com/pingcap/tidb/releases"
+  ],
+  "last_verified": "2026-12-03",
+  "tags": [
+    "serverless"
+  ],
+  "free_access": {
+    "model": "free-tier-permanent",
+    "limits_summary": "TiDB Cloud Starter ($0/month): 25 GiB row storage, 25 GiB columnar storage, 250 million Request Units per month per organization across up to five instances. Beyond allowance: from $0.10 per million RUs and from $0.20 per GiB-month row storage.",
+    "sources": [
+      {
+        "title": "TiDB Cloud pricing",
+        "url": "https://www.pingcap.com/pricing/",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The page links to a TiDB Community download but does not name a license, so the open-source license is not confirmed."
+  },
+  "profile_url": "https://databaseradar.com/databases/tidb/"
+}

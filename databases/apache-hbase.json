@@ -1,0 +1,67 @@
+{
+  "slug": "apache-hbase",
+  "name": "Apache HBase",
+  "aliases": [
+    "HBase"
+  ],
+  "company_slug": "apache-software-foundation",
+  "categories": [
+    "bigtable-style"
+  ],
+  "status": "active",
+  "license": "Apache-2.0",
+  "open_source": true,
+  "first_release_year": 2008,
+  "latest_version": "3.0.0",
+  "latest_release_date": "2026-08-05",
+  "deployment": [
+    "self-hosted",
+    "managed"
+  ],
+  "wire_compatibility": [
+    "http-rest"
+  ],
+  "query_languages": [],
+  "written_in": [
+    "Java"
+  ],
+  "website": "https://hbase.apache.org",
+  "github_repo": "https://github.com/apache/hbase",
+  "docs_url": "https://hbase.apache.org/book.html",
+  "wikidata": "Q2538066",
+  "wikipedia": "https://en.wikipedia.org/wiki/Apache_HBase",
+  "radar_ring": "hold",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "google-cloud-bigtable",
+    "apache-cassandra",
+    "scylladb",
+    "amazon-dynamodb"
+  ],
+  "sources": [
+    "https://hbase.apache.org/downloads.html",
+    "https://release-catalog.apache.org/hbase/3.0.0/index.html",
+    "https://release-catalog.apache.org/hbase/0.1.0/index.html",
+    "https://en.wikipedia.org/wiki/Apache_HBase",
+    "https://release-catalog.apache.org/hbase/index.html"
+  ],
+  "last_verified": "2026-12-07",
+  "free_access": {
+    "model": "fully-free-open-source",
+    "limits_summary": "Not applicable (Apache License 2.0 open-source project).",
+    "sources": [
+      {
+        "title": "Apache HBase homepage",
+        "url": "https://hbase.apache.org/",
+        "checked": "2026-12-09"
+      },
+      {
+        "title": "Apache HBase LICENSE (GitHub)",
+        "url": "https://github.com/apache/hbase/blob/master/LICENSE.txt",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The homepage does not name the license; the software license is confirmed from the repository LICENSE file."
+  },
+  "profile_url": "https://databaseradar.com/databases/apache-hbase/"
+}

@@ -1,0 +1,79 @@
+{
+  "slug": "weaviate",
+  "name": "Weaviate B.V.",
+  "org_type": "company",
+  "website": "https://weaviate.io",
+  "hq": {
+    "city": null,
+    "region": null,
+    "country": "NL"
+  },
+  "founded_year": 2019,
+  "founders": [
+    {
+      "name": "Bob van Luijt",
+      "role": "Co-founder & CEO"
+    },
+    {
+      "name": "Etienne Dilocker",
+      "role": "Co-founder & CTO"
+    },
+    {
+      "name": "Micha Verhagen",
+      "role": "Co-founder & COO"
+    }
+  ],
+  "ownership": "private",
+  "products": [
+    "weaviate"
+  ],
+  "funding_total_usd": 67700000,
+  "funding_notes": "SiliconANGLE reported $67.7M in total outside funding after the April 2023 Series B. That total covers the $1.6M seed of August 2020 (led by Zetta Venture Partners, with ING Ventures; exact date not published), the $16M Series A (2022) and the $50M Series B (2023). In March 2026 Ricoh made an undisclosed strategic investment through the RICOH Innovation Fund; it is not included in the total. No valuation has been disclosed.",
+  "funding_rounds": [
+    {
+      "date": "2026-03-13",
+      "round": "Undisclosed",
+      "amount_usd": null,
+      "lead_investors": [
+        "RICOH Innovation Fund"
+      ],
+      "source": "https://www.ricoh.com/release/2026/0616_1"
+    },
+    {
+      "date": "2023-04-21",
+      "round": "Series B",
+      "amount_usd": 50000000,
+      "lead_investors": [
+        "Index Ventures"
+      ],
+      "investors": [
+        "Battery Ventures",
+        "NEA",
+        "Cortical Ventures",
+        "Zetta Venture Partners",
+        "ING Ventures"
+      ],
+      "source": "https://siliconangle.com/2023/04/21/weaviate-reels-50m-ai-optimized-vector-database/"
+    },
+    {
+      "date": "2022-02-22",
+      "round": "Series A",
+      "amount_usd": 16000000,
+      "lead_investors": [
+        "New Enterprise Associates",
+        "Cortical Ventures"
+      ],
+      "source": "https://www.datanami.com/this-just-in/semi-technologies-announces-16m-series-a-round"
+    }
+  ],
+  "sources": [
+    "https://weaviate.io",
+    "https://siliconangle.com/2023/04/21/weaviate-reels-50m-ai-optimized-vector-database/",
+    "https://www.datanami.com/this-just-in/semi-technologies-announces-16m-series-a-round",
+    "https://www.ricoh.com/release/2026/0616_1",
+    "https://tech.eu/2023/04/21/weaviate-raises-50-million-for-its-ai-native-vector-database-and-cloud-service/"
+  ],
+  "last_verified": "2026-12-03",
+  "project_origin_year": 2017,
+  "profile_url": "https://databaseradar.com/companies/weaviate/"
+}

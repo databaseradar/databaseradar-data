@@ -1,0 +1,65 @@
+{
+  "slug": "objectbox",
+  "name": "ObjectBox",
+  "aliases": [],
+  "company_slug": "objectbox-ltd",
+  "categories": [
+    "embedded-vector",
+    "mobile-sync-document"
+  ],
+  "tags": [
+    "embedded",
+    "vector-search",
+    "offline-first"
+  ],
+  "status": "active",
+  "license": "LicenseRef-Proprietary",
+  "license_notes": "Language bindings on GitHub are Apache 2.0, and the vendor calls the database free and open source, but the native core library is downloaded as prebuilt binaries and its source is not in the public repositories. ObjectBox Sync is commercial, with a free trial.",
+  "open_source": false,
+  "first_release_year": 2017,
+  "latest_version": "5.4.2",
+  "latest_release_date": "2026-05-05",
+  "deployment": [
+    "embedded"
+  ],
+  "wire_compatibility": [],
+  "query_languages": [],
+  "written_in": [
+    "C++",
+    "C"
+  ],
+  "website": "https://objectbox.io",
+  "github_repo": "https://github.com/objectbox/objectbox-java",
+  "docs_url": "https://docs.objectbox.io",
+  "free_access": {
+    "model": "free-tier-permanent",
+    "limits_summary": "The on-device database is free to use. ObjectBox Sync needs a paid subscription after a free trial.",
+    "sources": [
+      {
+        "title": "ObjectBox Sync",
+        "url": "https://objectbox.io/sync/",
+        "checked": "2026-12-11"
+      }
+    ],
+    "notes": "Sync pricing depends on the deployment and is not published."
+  },
+  "alternatives": [
+    "realm",
+    "sqlite",
+    "couchbase",
+    "lancedb"
+  ],
+  "sources": [
+    "https://github.com/objectbox/objectbox-java",
+    "https://github.com/objectbox/objectbox-c",
+    "https://github.com/objectbox/objectbox-java/blob/main/CHANGELOG.md",
+    "https://github.com/objectbox/objectbox-c/blob/main/CHANGELOG.md",
+    "https://objectbox.io/sync/",
+    "https://docs.objectbox.io/faq",
+    "https://db-engines.com/en/system/ObjectBox",
+    "https://dbdb.io/db/objectbox/revisions/5",
+    "https://objectbox.io/about-us/"
+  ],
+  "last_verified": "2026-12-11",
+  "profile_url": "https://databaseradar.com/databases/objectbox/"
+}

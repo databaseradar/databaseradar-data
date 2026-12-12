@@ -1,0 +1,84 @@
+{
+  "slug": "neo4j-inc",
+  "name": "Neo4j, Inc.",
+  "org_type": "company",
+  "website": "https://neo4j.com",
+  "hq": {
+    "city": "San Mateo",
+    "region": "CA",
+    "country": "US"
+  },
+  "founded_year": 2007,
+  "founders": [
+    {
+      "name": "Emil Eifrem",
+      "role": "Co-founder & CEO"
+    },
+    {
+      "name": "Johan Svensson",
+      "role": "Co-founder"
+    },
+    {
+      "name": "Peter Neubauer",
+      "role": "Co-founder"
+    }
+  ],
+  "ownership": "private",
+  "products": [
+    "neo4j"
+  ],
+  "funding_total_usd": 485000000,
+  "funding_notes": "Computed: $160M raised through the 2018 Series E (as reported by TechCrunch) plus the $325M Series F. No priced round has been announced since June 2021. Founding year is reported inconsistently (2007 as an open-source project, 2010 for the company infobox).",
+  "funding_rounds": [
+    {
+      "date": "2021-06-17",
+      "round": "Series F",
+      "amount_usd": 325000000,
+      "valuation_usd": 2000000000,
+      "lead_investors": [
+        "Eurazeo"
+      ],
+      "investors": [
+        "GV",
+        "One Peak",
+        "Creandum",
+        "Greenbridge Partners",
+        "DTCP",
+        "Lightrock"
+      ],
+      "source": "https://neo4j.com/press-releases/neo4j-announces-seriesf-funding/"
+    },
+    {
+      "date": "2018-11-01",
+      "round": "Series E",
+      "amount_usd": 80000000,
+      "lead_investors": [
+        "One Peak Partners",
+        "Morgan Stanley Expansion Capital"
+      ],
+      "investors": [
+        "Creandum",
+        "Eight Roads",
+        "Greenbridge Partners"
+      ],
+      "source": "https://techcrunch.com/2018/11/01/neo4j-nabs-80m-series-e-as-graph-database-tech-matures/"
+    }
+  ],
+  "acquisitions": [
+    {
+      "date": "2026-06-03",
+      "target_name": "GraphAware",
+      "summary": "Adds the GraphAware Hume graph-based intelligence analysis platform used by government, law enforcement and security agencies, positioned as an alternative to Palantir Gotham.",
+      "amount_usd": null,
+      "source": "https://neo4j.com/press-releases/neo4j-acquires-graphaware/"
+    }
+  ],
+  "sources": [
+    "https://neo4j.com/press-releases/neo4j-announces-seriesf-funding/",
+    "https://techcrunch.com/2018/11/01/neo4j-nabs-80m-series-e-as-graph-database-tech-matures/",
+    "https://neo4j.com/press-releases/neo4j-acquires-graphaware/",
+    "https://en.wikipedia.org/wiki/Neo4j"
+  ],
+  "last_verified": "2026-12-03",
+  "profile_url": "https://databaseradar.com/companies/neo4j-inc/"
+}

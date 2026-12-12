@@ -1,0 +1,69 @@
+{
+  "slug": "apache-impala",
+  "name": "Apache Impala",
+  "aliases": [
+    "Impala",
+    "Cloudera Impala"
+  ],
+  "company_slug": "apache-software-foundation",
+  "categories": [
+    "lakehouse-query-engines"
+  ],
+  "status": "active",
+  "license": "Apache-2.0",
+  "open_source": true,
+  "first_release_year": 2013,
+  "latest_version": "4.5.3",
+  "latest_release_date": "2026-10-05",
+  "deployment": [
+    "self-hosted",
+    "managed"
+  ],
+  "wire_compatibility": [
+    "odbc-jdbc-only"
+  ],
+  "query_languages": [
+    "SQL"
+  ],
+  "written_in": [
+    "C++",
+    "Java"
+  ],
+  "website": "https://impala.apache.org",
+  "github_repo": "https://github.com/apache/impala",
+  "docs_url": "https://impala.apache.org/impala-docs.html",
+  "wikidata": "Q16043862",
+  "wikipedia": "https://en.wikipedia.org/wiki/Apache_Impala",
+  "radar_ring": "hold",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "trino",
+    "presto",
+    "apache-spark-sql",
+    "apache-hive",
+    "starrocks"
+  ],
+  "sources": [
+    "https://impala.apache.org/downloads.html",
+    "https://github.com/apache/impala/releases/tag/4.5.3",
+    "https://www.apache.org/foundation/board/minutes/Impala.html",
+    "https://www.openwall.com/lists/oss-security/2026/09/08/24",
+    "https://en.wikipedia.org/wiki/Apache_Impala",
+    "https://release-catalog.apache.org/impala/4.5.3/index.html",
+    "https://release-catalog.apache.org/impala/cle.json"
+  ],
+  "last_verified": "2026-12-07",
+  "free_access": {
+    "model": "fully-free-open-source",
+    "limits_summary": "Not applicable (Apache License 2.0 open-source project).",
+    "sources": [
+      {
+        "title": "Apache Impala homepage",
+        "url": "https://impala.apache.org/",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The homepage calls Impala open source under the Apache License and names Apache License, Version 2.0 in the footer."
+  },
+  "profile_url": "https://databaseradar.com/databases/apache-impala/"
+}

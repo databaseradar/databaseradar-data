@@ -1,0 +1,42 @@
+{
+  "slug": "amazon-web-services",
+  "name": "Amazon Web Services",
+  "org_type": "cloud-provider",
+  "website": "https://aws.amazon.com",
+  "founded_year": 2006,
+  "ownership": "subsidiary",
+  "products": [
+    "amazon-dynamodb",
+    "amazon-redshift",
+    "amazon-aurora",
+    "amazon-neptune",
+    "amazon-aurora-dsql",
+    "amazon-documentdb",
+    "amazon-elasticache"
+  ],
+  "funding_notes": "Wholly owned by Amazon.com, Inc. (NASDAQ:AMZN); no separate funding. AWS offered web services from July 2002 and launched its cloud infrastructure offering in March 2006.",
+  "acquisitions": [
+    {
+      "date": "2026-08-26",
+      "target_name": "DuckLabs",
+      "summary": "Brings in the Amsterdam team that created and leads development of the DuckDB in-process analytical database; the DuckDB project itself stays MIT-licensed under the independent DuckDB Foundation.",
+      "amount_usd": null,
+      "source": "https://www.aboutamazon.com/news/company-news/aws-ducklabs"
+    }
+  ],
+  "sources": [
+    "https://aws.amazon.com",
+    "https://www.aboutamazon.com/news/company-news/aws-ducklabs",
+    "https://www.theregister.com/databases/2026-08-26/aws-buys-ducklabs-the-people-behind-the-popular-in-process-olap-database/5292590",
+    "https://en.wikipedia.org/wiki/Amazon_Web_Services"
+  ],
+  "last_verified": "2026-12-03",
+  "hq": {
+    "city": "Seattle",
+    "region": "WA",
+    "country": "US"
+  },
+  "project_origin_year": 2002,
+  "employees_range": "5001+",
+  "profile_url": "https://databaseradar.com/companies/amazon-web-services/"
+}

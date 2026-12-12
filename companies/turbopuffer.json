@@ -1,0 +1,53 @@
+{
+  "slug": "turbopuffer",
+  "name": "turbopuffer",
+  "org_type": "company",
+  "website": "https://turbopuffer.com",
+  "hq": {
+    "city": "Ottawa",
+    "region": "ON",
+    "country": "CA"
+  },
+  "offices": [
+    "New York City, US",
+    "San Francisco, US",
+    "Vancouver, CA",
+    "Montreal, CA",
+    "Paris, FR"
+  ],
+  "founded_year": 2023,
+  "founders": [
+    {
+      "name": "Simon Hørup Eskildsen",
+      "role": "Co-founder & CEO"
+    },
+    {
+      "name": "Justine Li",
+      "role": "Co-founder"
+    }
+  ],
+  "ownership": "private",
+  "products": [
+    "turbopuffer"
+  ],
+  "funding_total_usd": null,
+  "funding_notes": "Funding amounts have not been disclosed. Lachy Groom was an early backer, and Thrive Capital joined in a December 2025 round of undisclosed size. In May 2026 the CEO said publicly that the company was profitable and had passed a $100M annual run rate. That statement is not independently verified.",
+  "funding_rounds": [
+    {
+      "date": "2025-12-19",
+      "round": "Undisclosed",
+      "amount_usd": null,
+      "investors": [
+        "Lachy Groom",
+        "Thrive Capital"
+      ],
+      "source": "https://betakit.com/ex-shopify-engineers-raise-fresh-financing-to-scale-turbopuffers-ai-search/"
+    }
+  ],
+  "sources": [
+    "https://turbopuffer.com/about",
+    "https://betakit.com/ex-shopify-engineers-raise-fresh-financing-to-scale-turbopuffers-ai-search/"
+  ],
+  "last_verified": "2026-12-03",
+  "profile_url": "https://databaseradar.com/companies/turbopuffer/"
+}

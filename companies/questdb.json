@@ -1,0 +1,72 @@
+{
+  "slug": "questdb",
+  "name": "QuestDB",
+  "org_type": "company",
+  "website": "https://questdb.com",
+  "hq": {
+    "city": "London",
+    "region": null,
+    "country": "GB"
+  },
+  "founded_year": 2019,
+  "project_origin_year": 2013,
+  "founders": [
+    {
+      "name": "Nicolas Hourcard",
+      "role": "Co-founder & CEO"
+    },
+    {
+      "name": "Vlad Ilyushchenko",
+      "role": "Founder & CTO"
+    },
+    {
+      "name": "Tancrede Collard",
+      "role": "Co-founder (former head of product)"
+    }
+  ],
+  "ownership": "private",
+  "products": [
+    "questdb"
+  ],
+  "funding_total_usd": 14300000,
+  "funding_notes": "Reported by TechCrunch as $14.3M total after the Series A ($2.3M seed plus $12M Series A). The company's own 2022 blog post rounds this to over $15M. Y Combinator Summer 2020 batch. No later rounds were found as of December 2026.",
+  "funding_rounds": [
+    {
+      "date": "2021-11-03",
+      "round": "Series A",
+      "amount_usd": 12000000,
+      "lead_investors": [
+        "468 Capital"
+      ],
+      "investors": [
+        "Uncorrelated Ventures",
+        "Alexis Ohanian (angel)"
+      ],
+      "source": "https://techcrunch.com/2021/11/03/questdb-snares-12m-series-a-with-hosted-version-on-the-horizon/"
+    },
+    {
+      "date": "2020-07-02",
+      "round": "Seed",
+      "amount_usd": 2300000,
+      "lead_investors": [
+        "Episode 1 Ventures"
+      ],
+      "investors": [
+        "Seedcamp",
+        "7percent Ventures",
+        "Y Combinator",
+        "Kima Ventures"
+      ],
+      "source": "https://techcrunch.com/2020/07/02/questdb-nabs-2-3m-seed-to-build-open-source-time-series-database"
+    }
+  ],
+  "sources": [
+    "https://questdb.com/blog/2022/01/03/two-year-journey-raising-15m-venture-capital/",
+    "https://www.ycombinator.com/companies/questdb",
+    "https://techcrunch.com/2021/11/03/questdb-snares-12m-series-a-with-hosted-version-on-the-horizon/",
+    "https://techcrunch.com/2020/07/02/questdb-nabs-2-3m-seed-to-build-open-source-time-series-database",
+    "https://www.globenewswire.com/de/news-release/2026/05/14/3294642/0/en/QuestDB-Named-Best-Trading-Analytics-Platform-at-TradingTech-Insight-Europe-2026-Awards.html"
+  ],
+  "last_verified": "2026-12-03",
+  "profile_url": "https://databaseradar.com/companies/questdb/"
+}

@@ -1,0 +1,58 @@
+{
+  "slug": "convex",
+  "name": "Convex",
+  "aliases": [
+    "Convex backend",
+    "Convex.dev"
+  ],
+  "company_slug": "convex-inc",
+  "categories": [
+    "json-document"
+  ],
+  "tags": [
+    "baas",
+    "serverless"
+  ],
+  "status": "active",
+  "license": "FSL-1.1-Apache-2.0",
+  "license_notes": "The convex-backend repository is under the Functional Source License 1.1, which converts each release to Apache 2.0 two years after it is published. Convex Cloud is a commercial managed service with a free tier.",
+  "open_source": false,
+  "first_release_year": 2023,
+  "latest_version": "rolling",
+  "latest_release_date": null,
+  "deployment": [
+    "managed",
+    "serverless",
+    "self-hosted"
+  ],
+  "wire_compatibility": [
+    "http-rest"
+  ],
+  "query_languages": [
+    "TypeScript"
+  ],
+  "written_in": [
+    "Rust",
+    "TypeScript"
+  ],
+  "website": "https://www.convex.dev",
+  "github_repo": "https://github.com/get-convex/convex-backend",
+  "docs_url": "https://docs.convex.dev/",
+  "alternatives": [
+    "supabase",
+    "google-cloud-firestore",
+    "firebase-realtime-database",
+    "mongodb"
+  ],
+  "sources": [
+    "https://github.com/get-convex/convex-backend",
+    "https://docs.convex.dev/understanding/",
+    "https://news.convex.dev/convex-goes-open-source/",
+    "https://news.convex.dev/self-hosting/",
+    "https://news.convex.dev/convex-raises-57m/",
+    "https://pulse2.com/convex-raises-57-million-series-b-bringing-total-funding-to-110-5-million/",
+    "https://news.convex.dev/announcing-convex-1-0/"
+  ],
+  "last_verified": "2026-12-11",
+  "profile_url": "https://databaseradar.com/databases/convex/"
+}

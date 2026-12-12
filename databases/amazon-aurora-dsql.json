@@ -1,0 +1,86 @@
+{
+  "slug": "amazon-aurora-dsql",
+  "name": "Amazon Aurora DSQL",
+  "aliases": [
+    "Aurora DSQL",
+    "DSQL"
+  ],
+  "company_slug": "amazon-web-services",
+  "categories": [
+    "distributed-oltp"
+  ],
+  "status": "active",
+  "license": "LicenseRef-Proprietary",
+  "open_source": false,
+  "first_release_year": 2025,
+  "latest_version": "rolling",
+  "latest_release_date": null,
+  "deployment": [
+    "managed",
+    "serverless"
+  ],
+  "wire_compatibility": [
+    "postgres"
+  ],
+  "query_languages": [
+    "SQL",
+    "PL/pgSQL"
+  ],
+  "written_in": [
+    "Rust",
+    "C"
+  ],
+  "website": "https://aws.amazon.com/rds/aurora/dsql/",
+  "docs_url": "https://docs.aws.amazon.com/aurora-dsql/",
+  "radar_ring": "assess",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "google-cloud-spanner",
+    "cockroachdb",
+    "yugabytedb",
+    "tidb",
+    "amazon-aurora"
+  ],
+  "sources": [
+    "https://aws.amazon.com/rds/aurora/dsql/features/",
+    "https://docs.aws.amazon.com/aurora-dsql/latest/userguide/release-notes.html",
+    "https://www.allthingsdistributed.com/2025/05/just-make-it-scale-an-aurora-dsql-story.html",
+    "https://aws.amazon.com/blogs/aws/amazon-aurora-dsql-is-now-generally-available"
+  ],
+  "last_verified": "2026-12-04",
+  "notable_users": [
+    {
+      "name": "Global Payments",
+      "source": "https://aws.amazon.com/rds/aurora/dsql/"
+    },
+    {
+      "name": "MIXI, Inc.",
+      "source": "https://aws.amazon.com/rds/aurora/dsql/"
+    },
+    {
+      "name": "every, Inc.",
+      "source": "https://aws.amazon.com/rds/aurora/dsql/"
+    },
+    {
+      "name": "Japan Digital Design, Inc.",
+      "source": "https://aws.amazon.com/rds/aurora/dsql/"
+    }
+  ],
+  "tags": [
+    "serverless",
+    "geo-distributed"
+  ],
+  "free_access": {
+    "model": "free-tier-permanent",
+    "limits_summary": "Each month, first 100,000 DPUs and 1 GB of storage free per management account, applied to the bill. Data transfer out: 100 GB/month across AWS services.",
+    "sources": [
+      {
+        "title": "Amazon Aurora DSQL pricing",
+        "url": "https://aws.amazon.com/rds/aurora/dsql/pricing/",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "Free amounts apply per AWS Organizations management account."
+  },
+  "profile_url": "https://databaseradar.com/databases/amazon-aurora-dsql/"
+}

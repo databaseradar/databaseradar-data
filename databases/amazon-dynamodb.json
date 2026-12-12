@@ -1,0 +1,65 @@
+{
+  "slug": "amazon-dynamodb",
+  "name": "Amazon DynamoDB",
+  "aliases": [
+    "DynamoDB",
+    "AWS DynamoDB"
+  ],
+  "company_slug": "amazon-web-services",
+  "categories": [
+    "dynamo-style"
+  ],
+  "status": "active",
+  "license": "LicenseRef-Proprietary",
+  "license_notes": "AWS cloud service billed by request or provisioned capacity and storage; a downloadable DynamoDB Local is provided for development only.",
+  "open_source": false,
+  "first_release_year": 2012,
+  "latest_version": "rolling",
+  "latest_release_date": null,
+  "deployment": [
+    "managed",
+    "serverless"
+  ],
+  "wire_compatibility": [
+    "dynamodb"
+  ],
+  "query_languages": [
+    "PartiQL"
+  ],
+  "written_in": [],
+  "website": "https://aws.amazon.com/dynamodb/",
+  "docs_url": "https://docs.aws.amazon.com/dynamodb/",
+  "wikidata": "Q15731832",
+  "wikipedia": "https://en.wikipedia.org/wiki/Amazon_DynamoDB",
+  "radar_ring": "adopt",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "azure-cosmos-db",
+    "google-cloud-bigtable",
+    "scylladb",
+    "apache-cassandra",
+    "aerospike"
+  ],
+  "sources": [
+    "https://aws.amazon.com/dynamodb/",
+    "https://aws.amazon.com/blogs/aws/amazon-dynamodb-internet-scale-data-storage-the-nosql-way/",
+    "https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/ql-reference.html"
+  ],
+  "last_verified": "2026-12-03",
+  "tags": [
+    "serverless"
+  ],
+  "free_access": {
+    "model": "free-tier-permanent",
+    "limits_summary": "Monthly AWS Free Tier per payer account: 25 WCUs and 25 RCUs (provisioned), 25 rWCUs for global tables, 25 GB storage, 2.5 million Streams read requests, 1 GB data transfer out. Separately, up to $200 in AWS credits for up to 6 months.",
+    "sources": [
+      {
+        "title": "Amazon DynamoDB pricing",
+        "url": "https://aws.amazon.com/dynamodb/pricing/",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "Ongoing monthly free amounts apply in addition to a time-limited credit offer. Limits are as stated on the AWS page."
+  },
+  "profile_url": "https://databaseradar.com/databases/amazon-dynamodb/"
+}

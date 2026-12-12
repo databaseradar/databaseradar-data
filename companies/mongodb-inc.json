@@ -1,0 +1,85 @@
+{
+  "slug": "mongodb-inc",
+  "name": "MongoDB, Inc.",
+  "org_type": "company",
+  "website": "https://www.mongodb.com",
+  "hq": {
+    "city": "New York",
+    "region": "NY",
+    "country": "US"
+  },
+  "offices": [
+    "Palo Alto, CA, US"
+  ],
+  "founded_year": 2007,
+  "founders": [
+    {
+      "name": "Dwight Merriman",
+      "role": "Co-founder"
+    },
+    {
+      "name": "Eliot Horowitz",
+      "role": "Co-founder"
+    },
+    {
+      "name": "Kevin Ryan",
+      "role": "Co-founder"
+    }
+  ],
+  "ownership": "public",
+  "ticker": "NASDAQ:MDB",
+  "products": [
+    "mongodb"
+  ],
+  "acquisitions": [
+    {
+      "date": "2026-11-17",
+      "target_name": "Firebolt",
+      "summary": "Adds a low-latency analytical engine that will run next to MongoDB and stay in sync, so customers can analyze operational data without copying it to a separate warehouse.",
+      "amount_usd": null,
+      "source": "https://mongodb.com/company/blog/news/mongodb-acquires-firebolt"
+    },
+    {
+      "date": "2025-02-24",
+      "target_name": "Voyage AI",
+      "summary": "Adds embedding and reranking models to improve vector search and retrieval in MongoDB.",
+      "amount_usd": 220000000,
+      "source": "https://mongodb.com/company/newsroom/press-releases/mongodb-announces-acquisition-of-voyage-ai"
+    },
+    {
+      "date": "2019-04-24",
+      "target_name": "Realm",
+      "summary": "Added an open-source mobile database and sync technology for mobile developers.",
+      "amount_usd": 39000000,
+      "source": "https://www.mongodb.com/press/mongodb-strengthens-mobile-offerings-with-acquisition-of-realm"
+    },
+    {
+      "date": "2018-10-09",
+      "target_name": "mLab",
+      "summary": "Bought a hosted MongoDB service provider to move its users onto MongoDB Atlas.",
+      "amount_usd": 68000000,
+      "source": "https://www.sec.gov/Archives/edgar/data/0001441816/000144181618000112/pressreleasemlab.htm"
+    },
+    {
+      "date": "2014-12-16",
+      "target_name": "WiredTiger",
+      "summary": "Acquired the team and storage engine that later became MongoDB's default storage engine.",
+      "amount_usd": null,
+      "source": "https://mongodb.com/press/wired-tiger"
+    }
+  ],
+  "employees_range": "5001+",
+  "sources": [
+    "https://www.mongodb.com/company",
+    "https://www.sec.gov/Archives/edgar/data/0001441816/000162828026036415/mdb-20260513.htm",
+    "https://mongodb.com/company/blog/news/mongodb-acquires-firebolt",
+    "https://dealroom.co/news/173595-mongodb-buys-firebolt-a-down-round-exit-from-a-1-4b-peak/",
+    "https://mongodb.com/company/newsroom/press-releases/mongodb-announces-acquisition-of-voyage-ai",
+    "https://news.bloombergtax.com/artificial-intelligence/mongodb-buys-voyage-ai-for-220-million-to-bolster-ai-search",
+    "https://www.mongodb.com/press/mongodb-strengthens-mobile-offerings-with-acquisition-of-realm",
+    "https://www.sec.gov/Archives/edgar/data/0001441816/000144181618000112/pressreleasemlab.htm",
+    "https://mongodb.com/press/wired-tiger"
+  ],
+  "last_verified": "2026-12-03",
+  "profile_url": "https://databaseradar.com/companies/mongodb-inc/"
+}

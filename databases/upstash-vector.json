@@ -1,0 +1,64 @@
+{
+  "slug": "upstash-vector",
+  "name": "Upstash Vector",
+  "company_slug": "upstash",
+  "categories": [
+    "dedicated-vector"
+  ],
+  "tags": [
+    "serverless",
+    "vector-search",
+    "hybrid-search",
+    "rest-api"
+  ],
+  "status": "active",
+  "license": "LicenseRef-Proprietary",
+  "license_notes": "The hosted index service is proprietary and has no self-hosted edition. Upstash publishes client SDKs for TypeScript, Python, Go, PHP and Laravel on GitHub; check each repository for its license.",
+  "open_source": false,
+  "first_release_year": 2024,
+  "latest_version": "rolling",
+  "latest_release_date": null,
+  "deployment": [
+    "managed",
+    "serverless"
+  ],
+  "wire_compatibility": [
+    "http-rest"
+  ],
+  "query_languages": [
+    "REST API",
+    "SQL-like metadata filter"
+  ],
+  "written_in": [],
+  "website": "https://upstash.com/vector",
+  "docs_url": "https://upstash.com/docs/vector/overall/getstarted",
+  "alternatives": [
+    "pinecone",
+    "turbopuffer",
+    "qdrant",
+    "weaviate",
+    "milvus",
+    "chroma"
+  ],
+  "sources": [
+    "https://upstash.com/pricing/vector",
+    "https://upstash.com/docs/vector/help/faq",
+    "https://upstash.com/docs/vector/features/algorithm",
+    "https://upstash.com/docs/vector/overall/changelog",
+    "https://upstash.com/blog/introducing-vector-database"
+  ],
+  "last_verified": "2026-12-07",
+  "free_access": {
+    "model": "free-tier-permanent",
+    "limits_summary": "Free plan ($0): 1 GB total data, 10,000 queries/updates per day, 100 namespaces, 1,536 max dimensions, 48 KB metadata and 1 MB data per vector; up to 10 indexes free per the FAQ.",
+    "sources": [
+      {
+        "title": "Upstash Vector pricing",
+        "url": "https://upstash.com/pricing/vector",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The comparison table says 1 free DB while the FAQ says up to 10 free indexes; both are recorded as stated. Free plan has no uptime SLA."
+  },
+  "profile_url": "https://databaseradar.com/databases/upstash-vector/"
+}

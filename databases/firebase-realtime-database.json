@@ -1,0 +1,60 @@
+{
+  "slug": "firebase-realtime-database",
+  "name": "Firebase Realtime Database",
+  "aliases": [
+    "Firebase RTDB",
+    "RTDB"
+  ],
+  "company_slug": "google",
+  "categories": [
+    "mobile-sync-document"
+  ],
+  "status": "active",
+  "license": "LicenseRef-Proprietary",
+  "open_source": false,
+  "first_release_year": 2012,
+  "latest_version": "rolling",
+  "latest_release_date": null,
+  "deployment": [
+    "managed",
+    "serverless"
+  ],
+  "wire_compatibility": [
+    "http-rest"
+  ],
+  "query_languages": [],
+  "written_in": [],
+  "website": "https://firebase.google.com/products/realtime-database",
+  "docs_url": "https://firebase.google.com/docs/database",
+  "wikidata": "Q59909615",
+  "radar_ring": "hold",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "google-cloud-firestore",
+    "supabase",
+    "apache-couchdb"
+  ],
+  "sources": [
+    "https://firebase.google.com/docs/database",
+    "https://en.wikipedia.org/wiki/Firebase",
+    "https://firebase.google.com/docs/database/usage/limits"
+  ],
+  "last_verified": "2026-12-04",
+  "tags": [
+    "baas",
+    "serverless"
+  ],
+  "free_access": {
+    "model": "free-tier-permanent",
+    "limits_summary": "Spark (no-cost) plan: 1 GB stored, 10 GB downloaded per month, 100 simultaneous connections; one database per project.",
+    "sources": [
+      {
+        "title": "Firebase pricing",
+        "url": "https://firebase.google.com/pricing",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "Blaze (pay-as-you-go) includes 1 GB stored and 360 MB/day downloaded at no cost before charges, per the same page."
+  },
+  "profile_url": "https://databaseradar.com/databases/firebase-realtime-database/"
+}

@@ -1,0 +1,299 @@
+[
+  {
+    "slug": "relational",
+    "name": "Relational Databases",
+    "short_description": "Table-based systems that use SQL, schemas and ACID transactions, typically running on a single primary node.",
+    "seo_title": "Relational Databases (RDBMS): Compare Every SQL Database",
+    "subcategories": [
+      {
+        "slug": "relational-oltp",
+        "name": "General-Purpose RDBMS",
+        "short_description": "Mainstream SQL databases built for transactional application workloads."
+      },
+      {
+        "slug": "embedded-relational",
+        "name": "Embedded SQL Databases",
+        "short_description": "SQL engines linked into the application process instead of running as a server."
+      },
+      {
+        "slug": "in-memory-relational",
+        "name": "In-Memory Relational",
+        "short_description": "SQL databases that keep the working set in RAM for very low latency."
+      },
+      {
+        "slug": "enterprise-legacy-rdbms",
+        "name": "Enterprise & Mainframe RDBMS",
+        "short_description": "Long-established commercial SQL platforms common in large enterprises and mainframes."
+      }
+    ]
+  },
+  {
+    "slug": "distributed-sql",
+    "name": "Distributed SQL & NewSQL",
+    "short_description": "SQL databases that shard and replicate data across many nodes while keeping strong consistency.",
+    "seo_title": "Distributed SQL & NewSQL Databases Compared",
+    "subcategories": [
+      {
+        "slug": "distributed-oltp",
+        "name": "Distributed OLTP",
+        "short_description": "Horizontally scalable transactional SQL with automatic sharding and consensus replication."
+      },
+      {
+        "slug": "htap",
+        "name": "HTAP Databases",
+        "short_description": "Systems that serve transactions and analytics on the same data without a separate pipeline."
+      },
+      {
+        "slug": "sharding-layers",
+        "name": "Sharding Layers & Extensions",
+        "short_description": "Middleware or extensions that distribute an existing single-node SQL database."
+      }
+    ]
+  },
+  {
+    "slug": "analytical",
+    "name": "Analytical (OLAP) Databases",
+    "short_description": "Column-oriented engines optimized for scanning and aggregating large datasets fast.",
+    "seo_title": "OLAP & Analytical Databases: Data Warehouses Compared",
+    "subcategories": [
+      {
+        "slug": "cloud-data-warehouse",
+        "name": "Cloud Data Warehouses",
+        "short_description": "Fully managed warehouses billed by storage and compute for BI and reporting."
+      },
+      {
+        "slug": "real-time-olap",
+        "name": "Real-Time OLAP",
+        "short_description": "Columnar databases built for sub-second queries on fresh, high-volume event data."
+      },
+      {
+        "slug": "embedded-olap",
+        "name": "Embedded & In-Process OLAP",
+        "short_description": "Analytical engines that run inside an application, notebook or browser."
+      },
+      {
+        "slug": "mpp-warehouse",
+        "name": "MPP Data Warehouses",
+        "short_description": "Massively parallel shared-nothing SQL warehouses, often self-hosted or appliance-based."
+      }
+    ]
+  },
+  {
+    "slug": "lakehouse",
+    "name": "Lakehouse & Open Table Formats",
+    "short_description": "Open formats, catalogs and query engines that turn object storage into a transactional analytics platform.",
+    "seo_title": "Lakehouse, Iceberg & Open Table Formats Compared",
+    "subcategories": [
+      {
+        "slug": "open-table-formats",
+        "name": "Open Table Formats",
+        "short_description": "Specifications that add ACID tables, schema evolution and time travel on top of files in object storage."
+      },
+      {
+        "slug": "lakehouse-query-engines",
+        "name": "Lakehouse Query Engines",
+        "short_description": "Distributed SQL engines that query data where it lives in the lake."
+      }
+    ]
+  },
+  {
+    "slug": "key-value",
+    "name": "Key-Value Stores",
+    "short_description": "Databases that map unique keys to values for simple, extremely fast lookups.",
+    "seo_title": "Key-Value Databases: Redis, Valkey & Alternatives Compared",
+    "subcategories": [
+      {
+        "slug": "in-memory-kv",
+        "name": "In-Memory Key-Value & Caches",
+        "short_description": "RAM-first stores used as caches, session stores and fast data structures."
+      },
+      {
+        "slug": "distributed-kv",
+        "name": "Distributed Key-Value",
+        "short_description": "Persistent key-value stores that partition and replicate data across a cluster."
+      },
+      {
+        "slug": "embedded-kv",
+        "name": "Embedded Storage Engines",
+        "short_description": "Libraries such as LSM or B-tree engines that other databases and apps build on."
+      }
+    ]
+  },
+  {
+    "slug": "document",
+    "name": "Document Databases",
+    "short_description": "Stores that keep data as flexible JSON-like documents rather than fixed rows.",
+    "seo_title": "Document Databases: MongoDB Alternatives Compared",
+    "subcategories": [
+      {
+        "slug": "json-document",
+        "name": "JSON Document Stores",
+        "short_description": "General-purpose databases that store, index and query JSON or BSON documents."
+      },
+      {
+        "slug": "mobile-sync-document",
+        "name": "Offline-First & Sync Databases",
+        "short_description": "Document stores that run on devices and synchronize with a server."
+      }
+    ]
+  },
+  {
+    "slug": "wide-column",
+    "name": "Wide-Column Stores",
+    "short_description": "Partitioned row stores with flexible columns, built for massive write volume and linear scaling.",
+    "seo_title": "Wide-Column Databases: Cassandra, ScyllaDB & HBase Compared",
+    "subcategories": [
+      {
+        "slug": "dynamo-style",
+        "name": "Dynamo-Style Wide-Column",
+        "short_description": "Leaderless, partitioned stores in the Cassandra lineage with tunable consistency."
+      },
+      {
+        "slug": "bigtable-style",
+        "name": "Bigtable-Style Wide-Column",
+        "short_description": "Sorted, range-partitioned column-family stores in the Bigtable and HBase lineage."
+      }
+    ]
+  },
+  {
+    "slug": "graph",
+    "name": "Graph Databases",
+    "short_description": "Databases that model nodes and relationships as first-class data for connected queries.",
+    "seo_title": "Graph Databases Compared: Property Graph & RDF",
+    "subcategories": [
+      {
+        "slug": "property-graph",
+        "name": "Property Graph Databases",
+        "short_description": "Graph stores with labeled nodes and edges, queried with Cypher, GQL or Gremlin."
+      },
+      {
+        "slug": "rdf-triple-store",
+        "name": "RDF & Triple Stores",
+        "short_description": "Semantic-web databases that store triples and answer SPARQL queries."
+      },
+      {
+        "slug": "distributed-graph",
+        "name": "Distributed & Analytical Graph",
+        "short_description": "Graph systems that scale out for deep traversals and graph analytics."
+      }
+    ]
+  },
+  {
+    "slug": "time-series",
+    "name": "Time-Series Databases",
+    "short_description": "Databases specialized for timestamped measurements, high ingest rates and time-window queries.",
+    "seo_title": "Time-Series Databases Compared: InfluxDB, TimescaleDB & More",
+    "subcategories": [
+      {
+        "slug": "general-tsdb",
+        "name": "General-Purpose TSDB",
+        "short_description": "Purpose-built stores for metrics, sensor and event data over time."
+      },
+      {
+        "slug": "metrics-monitoring",
+        "name": "Metrics & Monitoring Stores",
+        "short_description": "Backends for Prometheus-style monitoring metrics and alerting."
+      },
+      {
+        "slug": "sql-time-series",
+        "name": "SQL Time-Series",
+        "short_description": "Time-series engines that expose full SQL, often as a relational extension."
+      }
+    ]
+  },
+  {
+    "slug": "vector",
+    "name": "Vector Databases",
+    "short_description": "Databases that index embeddings for similarity search in AI, RAG and recommendation workloads.",
+    "seo_title": "Vector Databases Compared: Pinecone, Milvus, pgvector & More",
+    "subcategories": [
+      {
+        "slug": "dedicated-vector",
+        "name": "Dedicated Vector Databases",
+        "short_description": "Standalone servers or services built primarily around vector indexing and search."
+      },
+      {
+        "slug": "vector-extensions",
+        "name": "Vector Extensions & Plugins",
+        "short_description": "Add-ons that bring vector search to an existing general-purpose database."
+      },
+      {
+        "slug": "embedded-vector",
+        "name": "Embedded Vector Stores",
+        "short_description": "In-process vector stores that run locally inside an app or notebook."
+      }
+    ]
+  },
+  {
+    "slug": "search",
+    "name": "Search Engines",
+    "short_description": "Systems built around inverted indexes for full-text, relevance-ranked and log search.",
+    "seo_title": "Search Engine Databases: Elasticsearch Alternatives Compared",
+    "subcategories": [
+      {
+        "slug": "full-text-search",
+        "name": "Full-Text Search Engines",
+        "short_description": "Scalable engines for text search, relevance ranking and faceting."
+      },
+      {
+        "slug": "developer-search",
+        "name": "Developer-Friendly Search",
+        "short_description": "Lightweight search servers focused on simple setup and typo-tolerant site search."
+      },
+      {
+        "slug": "log-search",
+        "name": "Log & Observability Search",
+        "short_description": "Stores optimized for indexing and querying logs, traces and events cheaply."
+      }
+    ]
+  },
+  {
+    "slug": "streaming",
+    "name": "Streaming & Event Databases",
+    "short_description": "Systems that store event streams or keep query results continuously up to date as data arrives.",
+    "seo_title": "Streaming Databases & Event Stores Compared",
+    "subcategories": [
+      {
+        "slug": "streaming-sql",
+        "name": "Streaming SQL Databases",
+        "short_description": "Databases that maintain incrementally updated SQL views over streaming input."
+      },
+      {
+        "slug": "stream-storage",
+        "name": "Stream Storage Platforms",
+        "short_description": "Durable, replayable log platforms that act as the storage layer for event data."
+      }
+    ]
+  },
+  {
+    "slug": "multi-model",
+    "name": "Multi-Model Databases",
+    "short_description": "Single engines that natively support several data models such as document, graph and key-value.",
+    "seo_title": "Multi-Model Databases Compared",
+    "subcategories": [
+      {
+        "slug": "native-multi-model",
+        "name": "Native Multi-Model",
+        "short_description": "Databases designed from the start to serve multiple data models through one engine."
+      }
+    ]
+  },
+  {
+    "slug": "specialized",
+    "name": "Specialized Databases",
+    "short_description": "Databases built around a niche data model or domain that the mainstream categories do not cover.",
+    "seo_title": "Specialized Databases: Spatial, Ledger, Array & More",
+    "subcategories": [
+      {
+        "slug": "geospatial",
+        "name": "Geospatial Databases",
+        "short_description": "Systems with native spatial types, indexes and functions for location data."
+      },
+      {
+        "slug": "ledger-databases",
+        "name": "Ledger & Immutable Databases",
+        "short_description": "Databases with cryptographically verifiable, tamper-evident history."
+      }
+    ]
+  }
+]

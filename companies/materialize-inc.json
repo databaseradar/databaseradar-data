@@ -1,0 +1,62 @@
+{
+  "slug": "materialize-inc",
+  "name": "Materialize, Inc.",
+  "org_type": "company",
+  "website": "https://materialize.com",
+  "hq": {
+    "city": "New York",
+    "region": "NY",
+    "country": "US"
+  },
+  "founded_year": 2019,
+  "founders": [
+    {
+      "name": "Arjun Narayan",
+      "role": "Co-founder"
+    },
+    {
+      "name": "Frank McSherry",
+      "role": "Co-founder & Chief Scientist"
+    }
+  ],
+  "ownership": "private",
+  "products": [
+    "materialize"
+  ],
+  "funding_total_usd": 100000000,
+  "funding_notes": "Computed from reported figures: the company said it had raised $40M through its Series B (Nov 2020), and then raised a $60M Series C (Sep 2021); the company described the total as over $100M. The 2019 Series A was led by Ravi Mhatre of Lightspeed Venture Partners. Its amount and exact date were not disclosed separately, so it is not itemized. No later rounds were found.",
+  "funding_rounds": [
+    {
+      "date": "2021-09-30",
+      "round": "Series C",
+      "amount_usd": 60000000,
+      "lead_investors": [
+        "Redpoint Ventures"
+      ],
+      "investors": [
+        "Kleiner Perkins",
+        "Lightspeed Venture Partners"
+      ],
+      "source": "https://materialize.com/press-releases/materialize-funding-reaches-over-100m-as-demand-for-streaming-data-rises/"
+    },
+    {
+      "date": "2020-11-30",
+      "round": "Series B",
+      "amount_usd": 32000000,
+      "lead_investors": [
+        "Kleiner Perkins"
+      ],
+      "investors": [
+        "Lightspeed Venture Partners"
+      ],
+      "source": "https://www.prnewswire.com/news-releases/materialize-raises-40-million-to-simplify-streaming-data-with-sql-and-speed-up-real-time-analytics-301180777.html"
+    }
+  ],
+  "sources": [
+    "https://materialize.com/press-releases/materialize-funding-reaches-over-100m-as-demand-for-streaming-data-rises/",
+    "https://www.prnewswire.com/news-releases/materialize-raises-40-million-to-simplify-streaming-data-with-sql-and-speed-up-real-time-analytics-301180777.html",
+    "https://venturebeat.com/2021/09/30/streaming-database-platform-provider-materialize-lands-60m"
+  ],
+  "last_verified": "2026-12-03",
+  "profile_url": "https://databaseradar.com/companies/materialize-inc/"
+}

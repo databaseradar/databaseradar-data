@@ -1,0 +1,65 @@
+{
+  "slug": "nebulagraph",
+  "name": "NebulaGraph",
+  "aliases": [
+    "Nebula Graph"
+  ],
+  "company_slug": "vesoft",
+  "categories": [
+    "distributed-graph"
+  ],
+  "status": "active",
+  "license": "Apache-2.0",
+  "license_notes": "The open-source edition (3.x) is Apache 2.0 and has had no feature release since v3.8.0 in May 2024. NebulaGraph Enterprise v5.x (v5.3 announced July 2026) and NebulaGraph Cloud are commercial and closed source.",
+  "open_source": true,
+  "first_release_year": 2019,
+  "latest_version": "3.8.0",
+  "latest_release_date": "2024-05-17",
+  "deployment": [
+    "self-hosted",
+    "managed"
+  ],
+  "wire_compatibility": [],
+  "query_languages": [
+    "nGQL",
+    "openCypher",
+    "GQL"
+  ],
+  "written_in": [
+    "C++"
+  ],
+  "website": "https://www.nebula-graph.io",
+  "github_repo": "https://github.com/vesoft-inc/nebula",
+  "docs_url": "https://docs.nebula-graph.io/",
+  "wikidata": "Q115925815",
+  "radar_ring": "assess",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "neo4j",
+    "memgraph",
+    "amazon-neptune",
+    "arangodb"
+  ],
+  "sources": [
+    "https://github.com/vesoft-inc/nebula",
+    "https://www.github.com/vesoft-inc/nebula/releases",
+    "https://www.nebula-graph.io/comparison_of_editions",
+    "https://nebula-graph.io/posts/nebulagraph-enterprise-v5.3-graph-native-intelligence-for-the-ontology-driven-ai-era",
+    "https://db-engines.com/en/system/NebulaGraph",
+    "https://arxiv.org/abs/2206.07278v1"
+  ],
+  "last_verified": "2026-12-03",
+  "free_access": {
+    "model": "free-trial-time-limited",
+    "limits_summary": "NebulaGraph Cloud: 14-day free trial, no credit card required, cancel anytime; no ongoing free-tier limits stated. The open-source edition is a subset of core features with a GitHub link; its license is not named.",
+    "sources": [
+      {
+        "title": "NebulaGraph pricing",
+        "url": "https://www.nebula-graph.io/pricing",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The page does not say what happens when the trial expires."
+  },
+  "profile_url": "https://databaseradar.com/databases/nebulagraph/"
+}

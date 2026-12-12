@@ -1,0 +1,88 @@
+{
+  "slug": "planetscale",
+  "name": "PlanetScale, Inc.",
+  "org_type": "company",
+  "website": "https://planetscale.com",
+  "hq": {
+    "city": "San Francisco",
+    "region": "CA",
+    "country": "US"
+  },
+  "founded_year": 2018,
+  "founders": [
+    {
+      "name": "Jiten Vaidya",
+      "role": "Co-founder"
+    },
+    {
+      "name": "Sugu Sougoumarane",
+      "role": "Co-founder"
+    }
+  ],
+  "ownership": "private",
+  "products": [
+    "planetscale"
+  ],
+  "funding_total_usd": 105000000,
+  "funding_notes": "Reported by the company as total raised through the November 2021 Series C. This matches the sum of the $3M seed, $22M Series A, $30M Series B and $50M Series C. No later rounds were found.",
+  "funding_rounds": [
+    {
+      "date": "2021-11-16",
+      "round": "Series C",
+      "amount_usd": 50000000,
+      "lead_investors": [
+        "Kleiner Perkins"
+      ],
+      "investors": [
+        "Andreessen Horowitz",
+        "SignalFire",
+        "Insight Partners"
+      ],
+      "source": "https://www.businesswire.com/news/home/20211116005566/en"
+    },
+    {
+      "date": "2021-06-23",
+      "round": "Series B",
+      "amount_usd": 30000000,
+      "lead_investors": [
+        "Insight Partners"
+      ],
+      "investors": [
+        "Andreessen Horowitz",
+        "SignalFire"
+      ],
+      "source": "https://www.businesswire.com/news/home/20210623005261/en"
+    },
+    {
+      "date": "2019-05-23",
+      "round": "Series A",
+      "amount_usd": 22000000,
+      "lead_investors": [
+        "Andreessen Horowitz"
+      ],
+      "investors": [
+        "SignalFire"
+      ],
+      "source": "https://techcrunch.com/2019/05/23/planetscale-vitess/"
+    }
+  ],
+  "acquisitions": [
+    {
+      "date": "2026-03-03",
+      "target_name": "Drizzle (team)",
+      "summary": "The team behind the Drizzle TypeScript ORM joined PlanetScale, while Drizzle stays an independent open-source project; no deal terms were disclosed.",
+      "amount_usd": null,
+      "source": "https://planetscale.com/blog/drizzle-joins-planetscale"
+    }
+  ],
+  "sources": [
+    "https://planetscale.com/about",
+    "https://planetscale.com/legal/privacy",
+    "https://www.businesswire.com/news/home/20211116005566/en",
+    "https://www.businesswire.com/news/home/20210623005261/en",
+    "https://techcrunch.com/2019/05/23/planetscale-vitess/",
+    "https://planetscale.com/blog/drizzle-joins-planetscale"
+  ],
+  "last_verified": "2026-12-03",
+  "profile_url": "https://databaseradar.com/companies/planetscale/"
+}

@@ -1,0 +1,37 @@
+{
+  "slug": "opentext",
+  "name": "Open Text Corporation (OpenText)",
+  "org_type": "company",
+  "website": "https://www.opentext.com",
+  "hq": {
+    "city": "Waterloo",
+    "region": "ON",
+    "country": "CA"
+  },
+  "founded_year": 1991,
+  "ownership": "public",
+  "ticker": "NASDAQ:OTEX",
+  "products": [],
+  "funding_notes": "Public company, listed since 1996 on NASDAQ and TSX under OTEX. Vertica history: Vertica Systems (founded 2005) was bought by HP in 2011, merged into Micro Focus with HPE's software business in 2017, came to OpenText with Micro Focus in 2023, and went to Rocket Software in 2026. Vertica contributed about $80M of revenue in OpenText's fiscal year ended 2025-06-30.",
+  "acquisitions": [
+    {
+      "date": "2023-01-31",
+      "target_name": "Micro Focus",
+      "summary": "Large software acquisition, completed on this date, that brought the Vertica analytics database into OpenText along with Micro Focus's IT operations, security and application modernization products.",
+      "amount_usd": 5800000000,
+      "source": "https://www.opentext.com/about/press-releases/opentext-buys-micro-focus"
+    }
+  ],
+  "employees_range": "5001+",
+  "sources": [
+    "https://www.opentext.com/about",
+    "https://www.opentext.com/about/press-releases/opentext-to-divest-vertica-for-us150-million",
+    "https://www.opentext.com/about/press-releases/opentext-completes-us-150-million-divestiture-of-vertica-to-rocket-software",
+    "https://www.opentext.com/about/press-releases/opentext-buys-micro-focus",
+    "https://hpe.com/us/en/newsroom/press-release/2017/09/hewlett-packard-enterprise-completes-spin-off-and-merger-of-software-business-with-micro-focus.html",
+    "https://www.businesswire.com/news/home/20110214006220/en/HP-Acquire-Vertica-Customers-Analyze-Massive-Amounts",
+    "https://www.globenewswire.com/news-release/2026/05/11/3291915/0/en/Rocket-Software-Completes-Acquisition-of-Vertica-Expanding-High-Performance-Analytics-and-AI-for-Mission-Critical-Systems.html"
+  ],
+  "last_verified": "2026-12-03",
+  "profile_url": "https://databaseradar.com/companies/opentext/"
+}

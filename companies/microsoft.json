@@ -1,0 +1,65 @@
+{
+  "slug": "microsoft",
+  "name": "Microsoft Corporation",
+  "org_type": "cloud-provider",
+  "website": "https://www.microsoft.com",
+  "hq": {
+    "city": "Redmond",
+    "region": "WA",
+    "country": "US"
+  },
+  "founded_year": 1975,
+  "founders": [
+    {
+      "name": "Bill Gates",
+      "role": "Co-founder"
+    },
+    {
+      "name": "Paul Allen",
+      "role": "Co-founder"
+    }
+  ],
+  "ownership": "public",
+  "ticker": "NASDAQ:MSFT",
+  "products": [
+    "microsoft-sql-server",
+    "azure-sql-database",
+    "microsoft-access",
+    "azure-cosmos-db",
+    "azure-synapse-analytics",
+    "azure-ai-search",
+    "citus"
+  ],
+  "acquisitions": [
+    {
+      "date": "2019-01-24",
+      "target_name": "Citus Data",
+      "summary": "Brought the Citus distributed PostgreSQL extension and team in-house to scale Azure's managed Postgres service.",
+      "amount_usd": null,
+      "source": "https://blogs.microsoft.com/blog/2019/01/24/microsoft-acquires-citus-data-re-affirming-its-commitment-to-open-source-and-accelerating-azure-postgresql-performance-and-scale/"
+    },
+    {
+      "date": "2008-07-24",
+      "target_name": "DATAllegro",
+      "summary": "Added massively parallel data warehouse technology that fed into SQL Server Parallel Data Warehouse.",
+      "amount_usd": null,
+      "source": "https://news.microsoft.com/source/2008/07/24/microsoft-to-acquire-datallegro"
+    },
+    {
+      "date": "2008-07-24",
+      "target_name": "DATAllegro",
+      "summary": "Announced on 24 July 2008 and closed on 16 September 2008; the Microsoft Source pages checked do not describe what was added.",
+      "amount_usd": null,
+      "source": "https://news.microsoft.com/source/2008/07/24/microsoft-to-acquire-datallegro"
+    }
+  ],
+  "employees_range": "5001+",
+  "sources": [
+    "https://news.microsoft.com/facts-about-microsoft/",
+    "https://blogs.microsoft.com/blog/2019/01/24/microsoft-acquires-citus-data-re-affirming-its-commitment-to-open-source-and-accelerating-azure-postgresql-performance-and-scale/",
+    "https://news.microsoft.com/source/2008/07/24/microsoft-to-acquire-datallegro",
+    "https://news.microsoft.com/source/2008/09/16/microsoft-closes-acquisition-of-datallegro/"
+  ],
+  "last_verified": "2026-12-03",
+  "profile_url": "https://databaseradar.com/companies/microsoft/"
+}

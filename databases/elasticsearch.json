@@ -1,0 +1,83 @@
+{
+  "slug": "elasticsearch",
+  "name": "Elasticsearch",
+  "aliases": [
+    "Elastic",
+    "ES"
+  ],
+  "company_slug": "elastic",
+  "categories": [
+    "full-text-search",
+    "log-search"
+  ],
+  "status": "active",
+  "license": "AGPL-3.0-only OR SSPL-1.0 OR Elastic-2.0",
+  "license_notes": "Source is offered under a choice of AGPLv3, SSPL 1.0 or Elastic License 2.0; the AGPL option was added in 2024 (around version 8.16), after the 2021 move from Apache 2.0 to SSPL/ELv2. Default binary distributions ship under ELv2, and many features require paid subscriptions.",
+  "open_source": true,
+  "first_release_year": 2010,
+  "latest_version": "9.5.7",
+  "latest_release_date": null,
+  "deployment": [
+    "self-hosted",
+    "managed",
+    "serverless"
+  ],
+  "wire_compatibility": [
+    "elasticsearch",
+    "http-rest"
+  ],
+  "query_languages": [
+    "Query DSL",
+    "ES|QL",
+    "SQL",
+    "EQL"
+  ],
+  "written_in": [
+    "Java"
+  ],
+  "website": "https://www.elastic.co/elasticsearch",
+  "github_repo": "https://github.com/elastic/elasticsearch",
+  "docs_url": "https://www.elastic.co/docs",
+  "wikidata": "Q3050461",
+  "wikipedia": "https://en.wikipedia.org/wiki/Elasticsearch",
+  "radar_ring": "adopt",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "opensearch",
+    "apache-solr",
+    "meilisearch",
+    "algolia",
+    "azure-ai-search"
+  ],
+  "sources": [
+    "https://www.elastic.co/docs/release-notes/elasticsearch",
+    "https://www.elastic.co/blog/elastic-stack-9-5-7-released",
+    "https://www.elastic.co/blog/whats-new-elastic-9-5-0",
+    "https://www.elastic.co/pricing/faq/licensing",
+    "https://www.elastic.co/search-labs/blog/elasticsearch-history-15-years",
+    "https://www.elastic.co/jp/about/board",
+    "https://en.wikipedia.org/wiki/Elasticsearch"
+  ],
+  "last_verified": "2026-12-03",
+  "tags": [
+    "hybrid-search"
+  ],
+  "free_access": {
+    "model": "unknown",
+    "limits_summary": "",
+    "sources": [
+      {
+        "title": "Elastic pricing",
+        "url": "https://www.elastic.co/pricing",
+        "checked": "2026-12-09"
+      },
+      {
+        "title": "Elastic License 2.0",
+        "url": "https://www.elastic.co/licensing/elastic-license",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "Elastic License 2.0 is named on its license page, which says nothing about a free tier. The pricing page offers a download and a trial with no length, and does not state a free self-managed tier. Whether Basic features are free is not confirmed."
+  },
+  "profile_url": "https://databaseradar.com/databases/elasticsearch/"
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "qdrant",
+  "name": "Qdrant",
+  "company_slug": "qdrant",
+  "categories": [
+    "dedicated-vector"
+  ],
+  "status": "active",
+  "license": "Apache-2.0",
+  "open_source": true,
+  "first_release_year": 2021,
+  "latest_version": "1.20.3",
+  "latest_release_date": "2026-12-01",
+  "deployment": [
+    "self-hosted",
+    "managed"
+  ],
+  "wire_compatibility": [
+    "http-rest",
+    "grpc"
+  ],
+  "query_languages": [],
+  "written_in": [
+    "Rust"
+  ],
+  "website": "https://qdrant.tech",
+  "github_repo": "https://github.com/qdrant/qdrant",
+  "docs_url": "https://qdrant.tech/documentation/",
+  "wikidata": "Q137839573",
+  "radar_ring": "trial",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "milvus",
+    "weaviate",
+    "pinecone",
+    "chroma",
+    "pgvector",
+    "turbopuffer"
+  ],
+  "sources": [
+    "https://qdrant.tech/about-us",
+    "https://github.com/qdrant/qdrant",
+    "https://github.com/qdrant/qdrant/releases",
+    "https://qdrant.tech/blog/qdrant-1.20.x/"
+  ],
+  "last_verified": "2026-12-03",
+  "free_access": {
+    "model": "free-tier-permanent",
+    "limits_summary": "Free Cloud tier, free forever: single-node cluster, 0.5 vCPU, 1 GB RAM, 4 GB disk, no high availability; free cloud inference with selected models.",
+    "sources": [
+      {
+        "title": "Qdrant pricing",
+        "url": "https://qdrant.tech/pricing/",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The page does not explicitly say the open-source self-hosted version is free; only a Community support level is shown as free. The self-host license is not confirmed from this page."
+  },
+  "profile_url": "https://databaseradar.com/databases/qdrant/"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "chroma",
+  "name": "Chroma",
+  "org_type": "company",
+  "website": "https://www.trychroma.com",
+  "hq": {
+    "city": "San Francisco",
+    "region": "CA",
+    "country": "US"
+  },
+  "founded_year": 2022,
+  "founders": [
+    {
+      "name": "Jeff Huber",
+      "role": "Co-founder & CEO"
+    },
+    {
+      "name": "Anton Troynikov",
+      "role": "Co-founder"
+    }
+  ],
+  "ownership": "private",
+  "products": [
+    "chroma"
+  ],
+  "funding_total_usd": 18000000,
+  "funding_notes": "Computed from the only disclosed amount, the $18M seed of April 2023. A May 2022 pre-seed led by Anthony Goldbloom of AIX Ventures, with Bloomberg Beta and AI Grant, had no disclosed amount or exact date and is excluded. No later round has been announced.",
+  "funding_rounds": [
+    {
+      "date": "2023-04-06",
+      "round": "Seed",
+      "amount_usd": 18000000,
+      "lead_investors": [
+        "Quiet Capital"
+      ],
+      "source": "https://www.trychroma.com/blog/seed"
+    }
+  ],
+  "sources": [
+    "https://www.trychroma.com/",
+    "https://www.trychroma.com/blog/seed",
+    "https://siliconangle.com/2023/04/06/chroma-bags-18m-speed-ai-models-embedding-database/",
+    "https://en.wikipedia.org/wiki/Chroma_(vector_database)"
+  ],
+  "last_verified": "2026-12-03",
+  "profile_url": "https://databaseradar.com/companies/chroma/"
+}

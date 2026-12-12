@@ -1,0 +1,70 @@
+{
+  "slug": "sap-hana",
+  "name": "SAP HANA",
+  "aliases": [
+    "HANA",
+    "SAP HANA Cloud"
+  ],
+  "company_slug": "sap",
+  "categories": [
+    "in-memory-relational",
+    "htap"
+  ],
+  "status": "active",
+  "license": "LicenseRef-Proprietary",
+  "license_notes": "Commercial license; SAP HANA Cloud is billed as a subscription service. From SPS08, SAP plans a new on-premises SPS every two years with four years of maintenance.",
+  "open_source": false,
+  "first_release_year": 2010,
+  "latest_version": "2.0 SPS08",
+  "latest_release_date": null,
+  "deployment": [
+    "self-hosted",
+    "managed"
+  ],
+  "wire_compatibility": [
+    "odbc-jdbc-only",
+    "http-rest"
+  ],
+  "query_languages": [
+    "SQL",
+    "SQLScript",
+    "Cypher"
+  ],
+  "written_in": [],
+  "website": "https://www.sap.com/products/data-cloud/hana.html",
+  "docs_url": "https://help.sap.com/docs/SAP_HANA_PLATFORM",
+  "wikidata": "Q951374",
+  "wikipedia": "https://en.wikipedia.org/wiki/SAP_HANA",
+  "radar_ring": "trial",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "oracle-database",
+    "microsoft-sql-server",
+    "ibm-db2",
+    "singlestore"
+  ],
+  "sources": [
+    "https://www.sap.com/products/data-cloud/hana.html",
+    "https://support.sap.com/releasestrategy",
+    "https://pages.community.sap.com/topics/hana/on-premises",
+    "https://news.sap.com/2024/03/latest-sap-data-and-analytics-innovations-sap-data-unleashed/",
+    "https://en.wikipedia.org/wiki/SAP_HANA"
+  ],
+  "last_verified": "2026-12-03",
+  "tags": [
+    "vector-search"
+  ],
+  "free_access": {
+    "model": "unknown",
+    "limits_summary": "",
+    "sources": [
+      {
+        "title": "SAP HANA Cloud",
+        "url": "https://www.sap.com/products/data-cloud/hana.html",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The page states no free developer edition, trial or free tier, and gives no limits. The absence on this page is not proof that no free option exists."
+  },
+  "profile_url": "https://databaseradar.com/databases/sap-hana/"
+}

@@ -1,0 +1,66 @@
+{
+  "slug": "vertica",
+  "name": "Vertica",
+  "aliases": [
+    "OpenText Analytics Database",
+    "OpenText Vertica",
+    "HP Vertica"
+  ],
+  "company_slug": "rocket-software",
+  "categories": [
+    "mpp-warehouse"
+  ],
+  "status": "active",
+  "license": "LicenseRef-Proprietary",
+  "license_notes": "Commercial license; a free, capacity-limited Community Edition is offered. Marketed as OpenText Analytics Database from 2024 until Rocket Software completed its acquisition of Vertica from OpenText in May 2026.",
+  "open_source": false,
+  "first_release_year": 2007,
+  "latest_version": "26.3.0",
+  "latest_release_date": null,
+  "deployment": [
+    "self-hosted",
+    "managed"
+  ],
+  "wire_compatibility": [
+    "odbc-jdbc-only"
+  ],
+  "query_languages": [
+    "SQL"
+  ],
+  "written_in": [],
+  "website": "https://www.vertica.com",
+  "docs_url": "https://docs.vertica.com/",
+  "radar_ring": "hold",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "teradata",
+    "greenplum",
+    "netezza",
+    "amazon-redshift",
+    "snowflake",
+    "clickhouse"
+  ],
+  "sources": [
+    "https://docs.vertica.com/26.3.x/en/new-features/26.3/",
+    "https://docs.vertica.com/release-notes/26.3.x/_print/",
+    "https://forum.vertica.com/categories/general-discussion/feed.rss",
+    "https://www.globenewswire.com/news-release/2026/05/11/3291915/0/en/Rocket-Software-Completes-Acquisition-of-Vertica-Expanding-High-Performance-Analytics-and-AI-for-Mission-Critical-Systems.html",
+    "https://en.wikipedia.org/wiki/Vertica",
+    "https://www.informationweek.com/database-pioneer-rethinks-the-best-way-to-organize-data/d/d-id/1064893",
+    "https://blogs.opentext.com/whats-new-in-opentext-analytics-database/"
+  ],
+  "last_verified": "2026-12-03",
+  "free_access": {
+    "model": "unknown",
+    "limits_summary": "",
+    "sources": [
+      {
+        "title": "Vertica community page (blocked)",
+        "url": "https://www.vertica.com/community/",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "Both the community page and the homepage could not be read (one client error, one site block). Not confirmed."
+  },
+  "profile_url": "https://databaseradar.com/databases/vertica/"
+}

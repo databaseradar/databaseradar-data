@@ -1,0 +1,63 @@
+{
+  "slug": "kdb",
+  "name": "kdb+",
+  "aliases": [
+    "kdb",
+    "KDB-X",
+    "q/kdb+"
+  ],
+  "company_slug": "kx",
+  "categories": [
+    "general-tsdb"
+  ],
+  "status": "active",
+  "license": "LicenseRef-Proprietary",
+  "license_notes": "Commercial license; KX offers a free KDB-X Community Edition. Some KDB-X modules are published as open source on GitHub under their own licenses.",
+  "open_source": false,
+  "first_release_year": 2003,
+  "latest_version": "5.0.20261023",
+  "latest_release_date": "2026-10-23",
+  "deployment": [
+    "self-hosted",
+    "managed"
+  ],
+  "wire_compatibility": [],
+  "query_languages": [
+    "q",
+    "SQL"
+  ],
+  "written_in": [],
+  "website": "https://kx.com",
+  "docs_url": "https://code.kx.com/kdb-x/",
+  "wikidata": "Q24893890",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kdb%2B",
+  "radar_ring": "assess",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "questdb",
+    "timescaledb",
+    "influxdb",
+    "clickhouse"
+  ],
+  "sources": [
+    "https://code.kx.com/kdb-x/releases/release-notes-latest.html",
+    "https://code.kx.com/kdb-x/",
+    "https://kx.com/?p=15159",
+    "https://kx.com/news-room/kx-debuts-developer-built-kdb-x-community-edition-transforming-time-series-and-real-time-data-for-the-ai-era/",
+    "https://en.wikipedia.org/wiki/Kdb%2B"
+  ],
+  "last_verified": "2026-12-03",
+  "free_access": {
+    "model": "unknown",
+    "limits_summary": "",
+    "sources": [
+      {
+        "title": "kdb+ pricing",
+        "url": "https://kx.com/pricing/",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The page says 'Start for free' and links to a free trial, but states no trial length or expiry and no personal-license limits. Not confirmed."
+  },
+  "profile_url": "https://databaseradar.com/databases/kdb/"
+}

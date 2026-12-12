@@ -1,0 +1,27 @@
+{
+  "slug": "oceanbase",
+  "name": "OceanBase (Beijing OceanBase Technology Co., Ltd.)",
+  "org_type": "company",
+  "website": "https://en.oceanbase.com",
+  "hq": {
+    "city": "Beijing",
+    "region": null,
+    "country": "CN"
+  },
+  "founded_year": 2020,
+  "project_origin_year": 2010,
+  "ownership": "private",
+  "products": [
+    "oceanbase"
+  ],
+  "funding_notes": "No completed external funding round has been disclosed. OceanBase was carved out of Ant Group as Beijing OceanBase Technology in June 2020. In 2024 Ant made it an independent business unit with its own board, and a share transfer added further shareholders. In July 2026 Chinese media reported that it was seeking a first external Series A of CNY 2-3 billion. The company acknowledged that it keeps open communication with capital markets but did not confirm terms. Ant Group has no record in this catalog yet.",
+  "sources": [
+    "https://cntechpost.com/2020/06/08/ant-financials-database-arm-oceanbase-becomes-independent-company",
+    "https://au.finance.yahoo.com/news/chinese-fintech-giant-ant-group-093000451.html",
+    "https://www.equalocean.com/news/2026073022065-oceanbase-reportedly-seeks-up-cny-3-billion-ai-platform-overseas-expansion",
+    "https://finance.eastmoney.com/a/202607293825043324.html",
+    "https://finance.sina.cn/tech/2026-11-24/detail-inizveck0129021.d.html?vt=4"
+  ],
+  "last_verified": "2026-12-03",
+  "profile_url": "https://databaseradar.com/companies/oceanbase/"
+}

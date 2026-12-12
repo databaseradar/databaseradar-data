@@ -1,0 +1,64 @@
+{
+  "slug": "cloudflare-workers-kv",
+  "name": "Cloudflare Workers KV",
+  "aliases": [
+    "Workers KV",
+    "Cloudflare KV"
+  ],
+  "company_slug": "cloudflare",
+  "categories": [
+    "distributed-kv"
+  ],
+  "tags": [
+    "serverless",
+    "edge",
+    "geo-distributed"
+  ],
+  "status": "active",
+  "license": "LicenseRef-Proprietary",
+  "license_notes": "Proprietary managed service that runs only on Cloudflare's platform; it cannot be self-hosted.",
+  "open_source": false,
+  "first_release_year": 2018,
+  "latest_version": "rolling",
+  "latest_release_date": null,
+  "deployment": [
+    "managed",
+    "serverless"
+  ],
+  "wire_compatibility": [
+    "http-rest"
+  ],
+  "query_languages": [
+    "Key-value API (get, put, list, delete)"
+  ],
+  "written_in": [],
+  "website": "https://developers.cloudflare.com/kv/",
+  "docs_url": "https://developers.cloudflare.com/kv/",
+  "alternatives": [
+    "upstash-redis",
+    "amazon-dynamodb",
+    "azure-cosmos-db"
+  ],
+  "sources": [
+    "https://developers.cloudflare.com/kv/",
+    "https://developers.cloudflare.com/kv/platform/limits/",
+    "https://developers.cloudflare.com/kv/platform/pricing/",
+    "https://developers.cloudflare.com/kv/concepts/how-kv-works/",
+    "https://blog.cloudflare.com/introducing-workers-kv/",
+    "https://blog.cloudflare.com/workers-kv-is-ga"
+  ],
+  "last_verified": "2026-12-07",
+  "free_access": {
+    "model": "free-tier-permanent",
+    "limits_summary": "Free plan: 100,000 keys read per day, 1,000 keys written per day, 1,000 keys deleted per day, 1,000 list requests per day, 1 GB stored, 1,000 namespaces. Daily limits reset at 00:00 UTC.",
+    "sources": [
+      {
+        "title": "Workers KV pricing",
+        "url": "https://developers.cloudflare.com/kv/platform/pricing/",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The page does not state an end date for the free plan; the daily limits recur, which implies ongoing use, but the duration is not stated explicitly."
+  },
+  "profile_url": "https://databaseradar.com/databases/cloudflare-workers-kv/"
+}

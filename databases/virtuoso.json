@@ -1,0 +1,79 @@
+{
+  "slug": "virtuoso",
+  "name": "Virtuoso",
+  "aliases": [
+    "OpenLink Virtuoso",
+    "Virtuoso Universal Server",
+    "Virtuoso Open-Source Edition",
+    "VOS"
+  ],
+  "company_slug": "openlink-software",
+  "categories": [
+    "rdf-triple-store",
+    "native-multi-model"
+  ],
+  "tags": [
+    "data-virtualization",
+    "linked-data",
+    "xml"
+  ],
+  "status": "active",
+  "license": "GPL-2.0-only",
+  "license_notes": "The Open-Source Edition (7.x) is GPL version 2 only, with exemptions for OpenSSL linking and for unmodified client drivers (ODBC, JDBC, ADO.NET and others). The commercial Enterprise Edition (8.3 line, latest 08.03.3335 announced June 2026) is proprietary and adds replication-based clustering, data virtualization over external sources, encryption at rest and attribute-based access control.",
+  "open_source": true,
+  "first_release_year": 1998,
+  "latest_version": "7.2.17",
+  "latest_release_date": "2026-05-07",
+  "deployment": [
+    "self-hosted"
+  ],
+  "wire_compatibility": [
+    "sparql",
+    "http-rest"
+  ],
+  "query_languages": [
+    "SPARQL",
+    "SQL",
+    "XQuery",
+    "XPath",
+    "GraphQL"
+  ],
+  "written_in": [
+    "C"
+  ],
+  "website": "https://www.openlinksw.com/virtuoso/",
+  "github_repo": "https://github.com/openlink/virtuoso-opensource",
+  "docs_url": "https://docs.openlinksw.com/virtuoso/",
+  "wikidata": "Q7935239",
+  "wikipedia": "https://en.wikipedia.org/wiki/Virtuoso_Universal_Server",
+  "radar_ring": "assess",
+  "radar_updated": "2026-12-07",
+  "alternatives": [
+    "graphdb",
+    "amazon-neptune",
+    "marklogic"
+  ],
+  "sources": [
+    "https://www.openlinksw.com/virtuoso/",
+    "https://vos.openlinksw.com/owiki/wiki/VOS/VOSNews",
+    "https://community.openlinksw.com/t/virtuoso-open-source-7-2-17-release-notes/6248",
+    "https://community.openlinksw.com/t/announcing-virtuoso-release-08-03-3335/6303",
+    "https://raw.githubusercontent.com/openlink/virtuoso-opensource/develop/7/LICENSE.md",
+    "https://virtuoso.openlinksw.com/DAV/virtuoso2.openlinksw.com/content/history.html",
+    "https://hub.docker.com/r/openlink/virtuoso-opensource-7"
+  ],
+  "last_verified": "2026-12-11",
+  "free_access": {
+    "model": "fully-free-open-source",
+    "limits_summary": "Open-Source Edition: GPL-covered; the FAQ says it can be used commercially under the GPL, which requires releasing modifications. Enterprise Edition is commercial with custom pricing; a 30-day trial is offered.",
+    "sources": [
+      {
+        "title": "OpenLink Virtuoso",
+        "url": "https://www.openlinksw.com/virtuoso/",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The page does not name the GPL version (GPL-2.0 appears only in the repository data). Personal, Developer and Project tiers are paid with session and CPU-core limits."
+  },
+  "profile_url": "https://databaseradar.com/databases/virtuoso/"
+}

@@ -1,0 +1,72 @@
+{
+  "slug": "tigergraph-inc",
+  "name": "TigerGraph, Inc.",
+  "org_type": "company",
+  "website": "https://www.tigergraph.com",
+  "hq": {
+    "city": "Redwood City",
+    "region": "CA",
+    "country": "US"
+  },
+  "founded_year": 2012,
+  "founders": [
+    {
+      "name": "Yu Xu",
+      "role": "Founder"
+    },
+    {
+      "name": "Ruoming Jin",
+      "role": "Co-founder"
+    },
+    {
+      "name": "Li Chen",
+      "role": "Co-founder"
+    },
+    {
+      "name": "Mingxi Wu",
+      "role": "Co-founder"
+    },
+    {
+      "name": "Like Gao",
+      "role": "Co-founder"
+    }
+  ],
+  "ownership": "private",
+  "products": [
+    "tigergraph"
+  ],
+  "funding_total_usd": 170000000,
+  "funding_notes": "Cumulative total reported as of March 2021; later rounds, if any, are not covered by the sources used.",
+  "funding_rounds": [
+    {
+      "date": "2017-09-19",
+      "round": "Series A",
+      "amount_usd": 31000000,
+      "lead_investors": [],
+      "investors": [
+        "Qiming Venture Partners",
+        "Baidu",
+        "Ant Financial",
+        "AME Cloud Ventures",
+        "Morado Ventures",
+        "Danhua Capital",
+        "DCVC"
+      ],
+      "source": "https://www.globenewswire.com/news-release/2017/09/19/1186633/0/en/TigerGraph-Emerges-With-31M-in-Series-A-Funding-Introduces-Real-Time-Graph-Platform.html"
+    },
+    {
+      "date": "2021-02",
+      "round": "Series C",
+      "amount_usd": 105000000,
+      "lead_investors": [],
+      "investors": [],
+      "source": "https://en.wikipedia.org/wiki/TigerGraph"
+    }
+  ],
+  "sources": [
+    "https://www.globenewswire.com/news-release/2017/09/19/1186633/0/en/TigerGraph-Emerges-With-31M-in-Series-A-Funding-Introduces-Real-Time-Graph-Platform.html",
+    "https://en.wikipedia.org/wiki/TigerGraph"
+  ],
+  "last_verified": "2026-12-11",
+  "profile_url": "https://databaseradar.com/companies/tigergraph-inc/"
+}

@@ -1,0 +1,59 @@
+{
+  "slug": "lancedb",
+  "name": "LanceDB",
+  "company_slug": "lancedb",
+  "categories": [
+    "embedded-vector"
+  ],
+  "status": "active",
+  "license": "Apache-2.0",
+  "license_notes": "The open-source library and the Lance format are Apache 2.0; LanceDB Enterprise is a commercial product.",
+  "open_source": true,
+  "first_release_year": 2023,
+  "latest_version": "0.42.1",
+  "latest_release_date": "2026-11-30",
+  "deployment": [
+    "embedded",
+    "managed"
+  ],
+  "wire_compatibility": [],
+  "query_languages": [
+    "SQL"
+  ],
+  "written_in": [
+    "Rust"
+  ],
+  "website": "https://lancedb.com",
+  "github_repo": "https://github.com/lancedb/lancedb",
+  "docs_url": "https://docs.lancedb.com/",
+  "radar_ring": "trial",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "chroma",
+    "qdrant",
+    "milvus",
+    "weaviate",
+    "pgvector"
+  ],
+  "sources": [
+    "https://github.com/lancedb/lancedb",
+    "https://pypi.org/project/lancedb/",
+    "https://docs.lancedb.com/",
+    "https://ycombinator.com/companies/lancedb",
+    "https://techcrunch.com/2024/05/15/lancedb-which-counts-midjourney-as-a-customer-is-building-databases-for-multimodal-ai/"
+  ],
+  "last_verified": "2026-12-03",
+  "free_access": {
+    "model": "unknown",
+    "limits_summary": "",
+    "sources": [
+      {
+        "title": "LanceDB pricing",
+        "url": "https://lancedb.com/pricing",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The page gives a contact form only, names no license for open-source LanceDB, and states no free cloud tier. Not confirmed."
+  },
+  "profile_url": "https://databaseradar.com/databases/lancedb/"
+}

@@ -1,0 +1,139 @@
+{
+  "slug": "algolia",
+  "name": "Algolia",
+  "org_type": "company",
+  "website": "https://www.algolia.com",
+  "hq": {
+    "city": "San Francisco",
+    "region": "CA",
+    "country": "US"
+  },
+  "offices": [
+    "Paris, FR",
+    "London, GB",
+    "New York, US",
+    "Atlanta, US",
+    "Bucharest, RO",
+    "San Francisco, US",
+    "Sydney, AU"
+  ],
+  "founded_year": 2012,
+  "ownership": "private",
+  "products": [
+    "algolia"
+  ],
+  "funding_total_usd": 315000000,
+  "funding_notes": "Algolia reported $315M raised in total as of the July 2021 Series D. That figure includes rounds before Series A that are not itemized here. No later round has been announced.",
+  "funding_rounds": [
+    {
+      "date": "2021-07-28",
+      "round": "Series D",
+      "amount_usd": 150000000,
+      "valuation_usd": 2250000000,
+      "lead_investors": [
+        "Lone Pine Capital"
+      ],
+      "investors": [
+        "Fidelity Management & Research Company",
+        "STEADFAST Capital Ventures",
+        "Glynn Capital",
+        "Twilio",
+        "Accel",
+        "Salesforce Ventures"
+      ],
+      "source": "https://www.algolia.com/about/news/algolia-advances-api-first-software-development-valuation-soars-to-2-25-billion-with-150-million-series-d-funding"
+    },
+    {
+      "date": "2019-10-15",
+      "round": "Series C",
+      "amount_usd": 110000000,
+      "lead_investors": [
+        "Accel"
+      ],
+      "investors": [
+        "Salesforce Ventures",
+        "Alven",
+        "DAG Ventures",
+        "Founders Circle",
+        "Owl Rock Capital",
+        "SaaStr Fund",
+        "World Innovation Lab"
+      ],
+      "source": "https://www.globenewswire.com/news-release/2019/10/15/1929575/0/en/Algolia-Raises-110-Million-in-Funding.html"
+    },
+    {
+      "date": "2017-06-08",
+      "round": "Series B",
+      "amount_usd": 53000000,
+      "lead_investors": [
+        "Accel"
+      ],
+      "source": "https://tech.eu/2017/06/08/algolia-funding/"
+    },
+    {
+      "date": "2015-05-20",
+      "round": "Series A",
+      "amount_usd": 18300000,
+      "lead_investors": [
+        "Accel"
+      ],
+      "source": "https://siliconangle.com/2015/05/20/accel-leads-18m-round-into-search-as-a-service-rising-star-algolia/"
+    },
+    {
+      "date": "2015-05-20",
+      "round": "Funding round",
+      "amount_usd": 18300000,
+      "lead_investors": [
+        "Accel"
+      ],
+      "source": "https://siliconangle.com/2015/05/20/accel-leads-18m-round-into-search-as-a-service-rising-star-algolia/"
+    }
+  ],
+  "acquisitions": [
+    {
+      "date": "2026-10-06",
+      "target_name": "Velou",
+      "summary": "Adds multimodal AI that pulls product attributes from catalog text and images, to improve search and recommendations for retail customers.",
+      "amount_usd": null,
+      "source": "https://www.algolia.com/about/news/algolia-acquires-velou"
+    },
+    {
+      "date": "2022-09-13",
+      "target_name": "Search.io",
+      "summary": "Adds Search.io's AI-based search technology, used to bring semantic, vector-style retrieval alongside Algolia's keyword engine.",
+      "amount_usd": null,
+      "source": "https://www.algolia.com/about/news/algolia-disrupts-market-with-search-io-acquisition-ushering-in-a-new-era-of-search-and-discovery/"
+    },
+    {
+      "date": "2022-09-12",
+      "target_name": "Search.io",
+      "summary": "Adds Search.io's AI-based search technology, used to bring semantic, vector-style retrieval alongside Algolia's keyword engine.",
+      "amount_usd": null,
+      "source": "https://www.algolia.com/about/news/algolia-disrupts-market-with-search-io-acquisition-ushering-in-a-new-era-of-search-and-discovery/"
+    }
+  ],
+  "employees_range": "501-1000",
+  "sources": [
+    "https://www.algolia.com/about",
+    "https://www.algolia.com/about/news/algolia-appoints-stephen-lynch-as-chief-executive-officer",
+    "https://hpcwire.com/bigdatawire/this-just-in/algolia-acquires-velou-to-advance-ai-product-intelligence-across-every-search-recommendation-and-ai-agent/",
+    "https://www.algolia.com/about/news/algolia-advances-api-first-software-development-valuation-soars-to-2-25-billion-with-150-million-series-d-funding",
+    "https://www.globenewswire.com/news-release/2019/10/15/1929575/0/en/Algolia-Raises-110-Million-in-Funding.html",
+    "https://tech.eu/2017/06/08/algolia-funding/",
+    "https://siliconangle.com/2015/05/20/accel-leads-18m-round-into-search-as-a-service-rising-star-algolia/",
+    "https://www.algolia.com/about/news/algolia-disrupts-market-with-search-io-acquisition-ushering-in-a-new-era-of-search-and-discovery/",
+    "https://en.wikipedia.org/wiki/Algolia"
+  ],
+  "last_verified": "2026-12-03",
+  "founders": [
+    {
+      "name": "Nicolas Dessaigne",
+      "role": "Co-founder"
+    },
+    {
+      "name": "Julien Lemoine",
+      "role": "Co-founder"
+    }
+  ],
+  "profile_url": "https://databaseradar.com/companies/algolia/"
+}

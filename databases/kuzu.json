@@ -1,0 +1,50 @@
+{
+  "slug": "kuzu",
+  "name": "Kùzu",
+  "aliases": [
+    "Kuzu",
+    "KuzuDB"
+  ],
+  "company_slug": "kuzu-inc",
+  "categories": [
+    "property-graph",
+    "embedded-vector"
+  ],
+  "tags": [
+    "embedded",
+    "vector-search"
+  ],
+  "status": "discontinued",
+  "license": "MIT",
+  "license_notes": "Released under the MIT license. The GitHub repository was archived in October 2025 and existing releases remain usable; community forks exist.",
+  "open_source": true,
+  "first_release_year": 2022,
+  "latest_version": "0.11.3",
+  "latest_release_date": "2025-10-10",
+  "deployment": [
+    "embedded"
+  ],
+  "wire_compatibility": [],
+  "query_languages": [
+    "Cypher"
+  ],
+  "written_in": [
+    "C++"
+  ],
+  "website": "https://kuzudb.github.io/docs",
+  "github_repo": "https://github.com/kuzudb/kuzu",
+  "docs_url": "https://kuzudb.github.io/docs",
+  "alternatives": [
+    "neo4j",
+    "memgraph",
+    "duckdb",
+    "sqlite"
+  ],
+  "sources": [
+    "https://github.com/kuzudb/kuzu",
+    "https://www.theregister.com/2025/10/14/kuzudb_abandoned/",
+    "https://cs.uwaterloo.ca/news/waterloo-based-graph-database-start-up-kuzu-acquired-apple"
+  ],
+  "last_verified": "2026-12-11",
+  "profile_url": "https://databaseradar.com/databases/kuzu/"
+}

@@ -1,0 +1,72 @@
+{
+  "slug": "microsoft-sql-server",
+  "name": "Microsoft SQL Server",
+  "aliases": [
+    "SQL Server",
+    "MSSQL",
+    "SQL Server 2025"
+  ],
+  "company_slug": "microsoft",
+  "categories": [
+    "relational-oltp",
+    "enterprise-legacy-rdbms"
+  ],
+  "status": "active",
+  "license": "LicenseRef-Proprietary",
+  "license_notes": "Commercial licensing (Enterprise, Standard); free Express and Developer editions are available with restrictions.",
+  "open_source": false,
+  "first_release_year": 1989,
+  "latest_version": "2025 CU11 (17.0.5065.9)",
+  "latest_release_date": "2026-11-12",
+  "deployment": [
+    "self-hosted",
+    "managed"
+  ],
+  "wire_compatibility": [],
+  "query_languages": [
+    "SQL",
+    "T-SQL"
+  ],
+  "written_in": [
+    "C",
+    "C++"
+  ],
+  "website": "https://www.microsoft.com/en-us/sql-server",
+  "docs_url": "https://learn.microsoft.com/en-us/sql/sql-server/",
+  "wikidata": "Q215819",
+  "wikipedia": "https://en.wikipedia.org/wiki/Microsoft_SQL_Server",
+  "radar_ring": "adopt",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "oracle-database",
+    "postgresql",
+    "ibm-db2",
+    "mysql",
+    "sap-ase",
+    "azure-sql-database"
+  ],
+  "sources": [
+    "https://support.microsoft.com/en-us/servicing/sql/sql-server-2025/kb5005684-build-versions",
+    "https://www.microsoft.com/en-us/sql-server/blog/2025/11/18/one-consistent-sql-the-launchpad-from-legacy-to-innovation/",
+    "https://techcommunity.microsoft.com/blog/sqlserver/sql-server-2025-is-now-generally-available/4470570",
+    "https://learn.microsoft.com/en-us/sql/t-sql/data-types/vector-data-type",
+    "https://en.wikipedia.org/wiki/Microsoft_SQL_Server"
+  ],
+  "last_verified": "2026-12-03",
+  "tags": [
+    "vector-search"
+  ],
+  "free_access": {
+    "model": "free-tier-permanent",
+    "limits_summary": "SQL Server 2025 Express: free, positioned for development and production for desktop, web and small server applications. SQL Server 2025 Developer: free for non-production development and testing. No database size, core or memory limits stated on the page.",
+    "sources": [
+      {
+        "title": "SQL Server downloads",
+        "url": "https://www.microsoft.com/en-us/sql-server/sql-server-downloads",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The first URL tried returned a client error; the downloads page was used instead. Express limits are not on this page."
+  },
+  "profile_url": "https://databaseradar.com/databases/microsoft-sql-server/"
+}

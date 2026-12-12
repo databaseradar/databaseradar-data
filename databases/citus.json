@@ -1,0 +1,74 @@
+{
+  "slug": "citus",
+  "name": "Citus",
+  "aliases": [
+    "Citus Data",
+    "CitusDB"
+  ],
+  "company_slug": "microsoft",
+  "categories": [
+    "sharding-layers"
+  ],
+  "tags": [
+    "postgres-extension",
+    "distributed",
+    "multi-tenant"
+  ],
+  "status": "active",
+  "license": "AGPL-3.0-only",
+  "license_notes": "Distributed under the GNU AGPL v3. Since Citus 11 (2022) all previously enterprise-only features, such as the non-blocking shard rebalancer, are part of the open-source release. Microsoft also runs Citus as a managed service on Azure.",
+  "open_source": true,
+  "first_release_year": 2016,
+  "latest_version": "15.0.0",
+  "latest_release_date": "2026-12-04",
+  "deployment": [
+    "self-hosted",
+    "managed"
+  ],
+  "wire_compatibility": [
+    "postgres"
+  ],
+  "query_languages": [
+    "SQL",
+    "PL/pgSQL"
+  ],
+  "written_in": [
+    "C"
+  ],
+  "website": "https://www.citusdata.com",
+  "github_repo": "https://github.com/citusdata/citus",
+  "docs_url": "https://learn.microsoft.com/en-us/postgresql/citus/",
+  "alternatives": [
+    "yugabytedb",
+    "cockroachdb",
+    "amazon-aurora-dsql",
+    "vitess",
+    "tidb"
+  ],
+  "sources": [
+    "https://github.com/citusdata/citus/blob/v15.0.0/CHANGELOG.md",
+    "https://www.citusdata.com/updates/v14-2/",
+    "https://www.citusdata.com/updates/v14-0/",
+    "https://www.github.com/citusdata/citus/releases",
+    "https://whatsnew.fyi/product/citus",
+    "https://newreleases.io/project/github/citusdata/citus/release/v14.3.0",
+    "https://www.citusdata.com/blog/2022/09/12/distributed-postgres-goes-full-open-source-with-citus/",
+    "https://blogs.microsoft.com/blog/2019/01/24/microsoft-acquires-citus-data-re-affirming-its-commitment-to-open-source-and-accelerating-azure-postgresql-performance-and-scale/",
+    "https://citusdata.com/faq",
+    "https://dbdb.io/db/citus"
+  ],
+  "last_verified": "2026-12-11",
+  "free_access": {
+    "model": "fully-free-open-source",
+    "limits_summary": "Not applicable: the page says to download and use Citus open source for free.",
+    "sources": [
+      {
+        "title": "Citus homepage",
+        "url": "https://www.citusdata.com/",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The license is not named on the page. A managed Azure service is described with no free trial or free tier stated."
+  },
+  "profile_url": "https://databaseradar.com/databases/citus/"
+}

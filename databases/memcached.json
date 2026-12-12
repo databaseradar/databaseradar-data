@@ -1,0 +1,60 @@
+{
+  "slug": "memcached",
+  "name": "Memcached",
+  "company_slug": null,
+  "categories": [
+    "in-memory-kv"
+  ],
+  "status": "active",
+  "license": "BSD-3-Clause",
+  "open_source": true,
+  "first_release_year": 2003,
+  "latest_version": "1.6.46",
+  "latest_release_date": "2026-11-28",
+  "deployment": [
+    "self-hosted",
+    "managed"
+  ],
+  "wire_compatibility": [
+    "memcached"
+  ],
+  "query_languages": [],
+  "written_in": [
+    "C"
+  ],
+  "website": "https://memcached.org",
+  "github_repo": "https://github.com/memcached/memcached",
+  "docs_url": "https://docs.memcached.org/",
+  "wikidata": "Q306661",
+  "wikipedia": "https://en.wikipedia.org/wiki/Memcached",
+  "radar_ring": "adopt",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "redis",
+    "valkey",
+    "hazelcast"
+  ],
+  "sources": [
+    "https://memcached.org/",
+    "https://github.com/memcached/memcached",
+    "https://github.com/memcached/memcached/blob/master/LICENSE",
+    "https://docs.memcached.org/",
+    "https://en.wikipedia.org/wiki/Memcached",
+    "https://memcached.org/about",
+    "https://docs.memcached.org/releasenotes/releasenotes1628"
+  ],
+  "last_verified": "2026-12-05",
+  "free_access": {
+    "model": "fully-free-open-source",
+    "limits_summary": "Not applicable (described on the site as free and open source).",
+    "sources": [
+      {
+        "title": "Memcached homepage",
+        "url": "https://memcached.org/",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The page calls Memcached free and open source but does not name the license (BSD is commonly stated elsewhere; not confirmed here)."
+  },
+  "profile_url": "https://databaseradar.com/databases/memcached/"
+}

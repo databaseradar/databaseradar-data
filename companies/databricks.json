@@ -1,0 +1,180 @@
+{
+  "slug": "databricks",
+  "name": "Databricks, Inc.",
+  "org_type": "company",
+  "website": "https://www.databricks.com",
+  "hq": {
+    "city": "San Francisco",
+    "region": "CA",
+    "country": "US"
+  },
+  "founded_year": 2013,
+  "founders": [
+    {
+      "name": "Ali Ghodsi",
+      "role": "Co-founder & CEO"
+    },
+    {
+      "name": "Ion Stoica",
+      "role": "Co-founder"
+    },
+    {
+      "name": "Matei Zaharia",
+      "role": "Co-founder"
+    },
+    {
+      "name": "Patrick Wendell",
+      "role": "Co-founder"
+    },
+    {
+      "name": "Reynold Xin",
+      "role": "Co-founder"
+    },
+    {
+      "name": "Andy Konwinski",
+      "role": "Co-founder"
+    },
+    {
+      "name": "Arsalan Tavakoli-Shiraji",
+      "role": "Co-founder"
+    }
+  ],
+  "ownership": "private",
+  "products": [
+    "databricks",
+    "neon"
+  ],
+  "funding_total_usd": null,
+  "funding_notes": "Total not computed: several rounds (including Series K) were announced without amounts, and rounds before Series J are not listed here. The Series L was announced in December 2025 at more than $4 billion and was reported in February 2026 to have grown to more than $5 billion of equity plus $2 billion of debt. The August 2026 round was called a strategic round without a series letter; a July 2026 term sheet had put the valuation at $188 billion.",
+  "funding_rounds": [
+    {
+      "date": "2026-08-13",
+      "round": "Growth",
+      "amount_usd": 5000000000,
+      "valuation_usd": 190000000000,
+      "lead_investors": [
+        "Coatue"
+      ],
+      "investors": [
+        "Blackstone",
+        "MGX",
+        "T. Rowe Price (advised accounts)",
+        "Sixth Street Growth",
+        "BOND",
+        "Clearlake Capital",
+        "Point72",
+        "Premji Invest",
+        "TPG",
+        "Andreessen Horowitz",
+        "Dragoneer",
+        "Fidelity Management & Research Company",
+        "GIC",
+        "Goldman Sachs Alternatives",
+        "Insight Partners",
+        "J.P. Morgan Private Capital",
+        "Kinetic",
+        "Morgan Stanley Investment Management",
+        "NEA",
+        "Ontario Teachers' Pension Plan",
+        "Temasek",
+        "Thrive Capital",
+        "WCM Investment Management"
+      ],
+      "source": "https://sixthstreet.com/investment_announce/databricks-grows-80-yoy-surpasses-7b-revenue-run-rate-scales-lakebase-genie-and-unity-ai-gateway/"
+    },
+    {
+      "date": "2025-12-16",
+      "round": "Series L",
+      "amount_usd": 4000000000,
+      "valuation_usd": 134000000000,
+      "lead_investors": [
+        "Insight Partners",
+        "Fidelity Management & Research Company",
+        "J.P. Morgan Asset Management"
+      ],
+      "investors": [
+        "Andreessen Horowitz",
+        "BlackRock",
+        "Blackstone",
+        "Coatue",
+        "GIC",
+        "MGX",
+        "NEA",
+        "Ontario Teachers' Pension Plan",
+        "Robinhood Ventures",
+        "T. Rowe Price (advised accounts)",
+        "Temasek",
+        "Thrive Capital",
+        "Winslow Capital"
+      ],
+      "source": "https://www.prnewswire.com/in/news-releases/databricks-grows-55-yoy-surpasses-4-8b-revenue-run-rate-and-is-raising-4b-series-l-at-134b-valuation-302643450.html"
+    },
+    {
+      "date": "2025-08-19",
+      "round": "Series K",
+      "amount_usd": null,
+      "valuation_usd": 100000000000,
+      "source": "https://www.databricks.com/company/newsroom/press-releases/databricks-raising-series-k-investment-100-billion-valuation"
+    },
+    {
+      "date": "2024-12-17",
+      "round": "Series J",
+      "amount_usd": 10000000000,
+      "valuation_usd": 62000000000,
+      "lead_investors": [
+        "Thrive Capital"
+      ],
+      "source": "https://www.databricks.com/company/newsroom/press-releases/databricks-raising-10b-series-j-investment-62b-valuation"
+    }
+  ],
+  "acquisitions": [
+    {
+      "date": "2026-08-11",
+      "target_name": "Electric",
+      "summary": "Adds PGlite, a WebAssembly build of PostgreSQL small enough to embed in agents, plus a sync engine that links local data to central Postgres.",
+      "amount_usd": null,
+      "source": "https://www.techtarget.com/data-technologies/news/366649200/Databricks-Electric-acquisition-adds-embeddable-PostgreSQL"
+    },
+    {
+      "date": "2025-10-01",
+      "target_name": "Mooncake Labs",
+      "summary": "Adds real-time mirroring between PostgreSQL and lakehouse tables in Iceberg and Delta formats, for Lakebase.",
+      "amount_usd": null,
+      "source": "https://www.techtarget.com/searchDataManagement/news/366631950/Mooncake-acquisition-boosts-Databricks-database-capabilities"
+    },
+    {
+      "date": "2025-05-14",
+      "target_name": "Neon",
+      "summary": "Bought the serverless Postgres provider whose technology now underpins Databricks Lakebase; the price was reported at about $1 billion.",
+      "amount_usd": null,
+      "source": "https://databricks.com/company/newsroom/press-releases/databricks-agrees-acquire-neon-help-developers-deliver-ai-systems"
+    },
+    {
+      "date": "2025-05-14",
+      "target_name": "Neon",
+      "summary": "Bought the serverless Postgres provider whose technology now underpins Databricks Lakebase. The release does not state a price.",
+      "amount_usd": null,
+      "source": "https://databricks.com/company/newsroom/press-releases/databricks-agrees-acquire-neon-help-developers-deliver-ai-systems"
+    }
+  ],
+  "employees_range": "5001+",
+  "sources": [
+    "https://www.databricks.com/company/about-us",
+    "https://www.databricks.com/company/founders",
+    "https://sixthstreet.com/investment_announce/databricks-grows-80-yoy-surpasses-7b-revenue-run-rate-scales-lakebase-genie-and-unity-ai-gateway/",
+    "https://siliconangle.com/2026/08/13/databricks-raises-another-5b-annualized-revenue-tops-7b/",
+    "https://www.databricks.com/company/newsroom/press-releases/databricks-raising-strategic-round-funding-188-billion-valuation",
+    "https://siliconangle.com/?p=730406",
+    "https://www.prnewswire.com/in/news-releases/databricks-grows-55-yoy-surpasses-4-8b-revenue-run-rate-and-is-raising-4b-series-l-at-134b-valuation-302643450.html",
+    "https://www.databricks.com/company/newsroom/press-releases/databricks-raising-series-k-investment-100-billion-valuation",
+    "https://www.databricks.com/company/newsroom/press-releases/databricks-raising-10b-series-j-investment-62b-valuation",
+    "https://www.techtarget.com/data-technologies/news/366649200/Databricks-Electric-acquisition-adds-embeddable-PostgreSQL",
+    "https://www.techtarget.com/searchDataManagement/news/366631950/Mooncake-acquisition-boosts-Databricks-database-capabilities",
+    "https://databricks.com/company/newsroom/press-releases/databricks-agrees-acquire-neon-help-developers-deliver-ai-systems",
+    "https://siliconangle.com/2025/05/14/databricks-buys-serverless-database-startup-neon-reported-1b/",
+    "https://techcrunch.com/2026/09/24/databricks-buys-row-zero-and-is-scouting-for-more-startups-to-acquire/",
+    "https://en.wikipedia.org/wiki/Databricks"
+  ],
+  "last_verified": "2026-12-03",
+  "profile_url": "https://databaseradar.com/companies/databricks/"
+}

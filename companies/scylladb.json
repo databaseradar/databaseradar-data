@@ -1,0 +1,71 @@
+{
+  "slug": "scylladb",
+  "name": "ScyllaDB, Inc.",
+  "org_type": "company",
+  "website": "https://www.scylladb.com",
+  "hq": {
+    "city": "Sunnyvale",
+    "region": "CA",
+    "country": "US"
+  },
+  "offices": [
+    "Herzliya, IL"
+  ],
+  "founded_year": 2012,
+  "founders": [
+    {
+      "name": "Dor Laor",
+      "role": "Co-founder & CEO"
+    },
+    {
+      "name": "Avi Kivity",
+      "role": "Co-founder & CTO"
+    }
+  ],
+  "ownership": "private",
+  "products": [
+    "scylladb"
+  ],
+  "funding_total_usd": 103000000,
+  "funding_notes": "Reported total of venture capital to date as of the October 2023 round ($60M through 2019 per the company, plus $43M). Rounds before 2019 are not itemized. No later rounds were found.",
+  "funding_rounds": [
+    {
+      "date": "2023-10-17",
+      "round": "Undisclosed",
+      "amount_usd": 43000000,
+      "lead_investors": [
+        "Eight Roads Ventures",
+        "AB Private Credit Investors"
+      ],
+      "investors": [
+        "TLV Partners",
+        "Magma Ventures",
+        "Qualcomm Ventures"
+      ],
+      "source": "https://scylladb.com/press-release/scylladb-raises-43m-to-take-on-mongodb-at-scale-push-database-performance-to-new-levels"
+    },
+    {
+      "date": "2019-09-11",
+      "round": "Undisclosed",
+      "amount_usd": 25000000,
+      "lead_investors": [
+        "Eight Roads Ventures"
+      ],
+      "investors": [
+        "Bessemer Venture Partners",
+        "Magma Venture Partners",
+        "Qualcomm Ventures",
+        "TLV Partners"
+      ],
+      "source": "https://scylladb.com/press-release/scylladb-secures-25-million-open-source-amazon-dynamodb-compatible-api"
+    }
+  ],
+  "sources": [
+    "https://www.scylladb.com/company/",
+    "https://scylladb.com/press-release/scylladb-raises-43m-to-take-on-mongodb-at-scale-push-database-performance-to-new-levels",
+    "https://scylladb.com/press-release/scylladb-secures-25-million-open-source-amazon-dynamodb-compatible-api",
+    "https://techcrunch.com/?p=2609827"
+  ],
+  "last_verified": "2026-12-03",
+  "profile_url": "https://databaseradar.com/companies/scylladb/"
+}

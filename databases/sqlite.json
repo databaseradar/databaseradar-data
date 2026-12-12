@@ -1,0 +1,62 @@
+{
+  "slug": "sqlite",
+  "name": "SQLite",
+  "aliases": [
+    "SQLite3"
+  ],
+  "company_slug": "hwaci",
+  "categories": [
+    "embedded-relational"
+  ],
+  "status": "active",
+  "license": "blessing",
+  "license_notes": "The SQLite source code is dedicated to the public domain; SPDX 'blessing' identifies the blessing text that replaces a copyright notice. Public domain is not an OSI-approved license as such, but the code carries no usage restrictions. Paid warranty-of-title licenses are offered for organizations that need them.",
+  "open_source": true,
+  "first_release_year": 2000,
+  "latest_version": "3.55.0",
+  "latest_release_date": "2026-12-07",
+  "deployment": [
+    "embedded"
+  ],
+  "wire_compatibility": [],
+  "query_languages": [
+    "SQL"
+  ],
+  "written_in": [
+    "C"
+  ],
+  "website": "https://sqlite.org",
+  "github_repo": "https://github.com/sqlite/sqlite",
+  "docs_url": "https://sqlite.org/docs.html",
+  "wikidata": "Q319417",
+  "wikipedia": "https://en.wikipedia.org/wiki/SQLite",
+  "radar_ring": "adopt",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "h2",
+    "firebird",
+    "turso",
+    "microsoft-access"
+  ],
+  "sources": [
+    "https://sqlite.org/",
+    "https://sqlite.org/news.html",
+    "https://www.sqlite.org/about.html",
+    "https://sqlite.org/copyright.html",
+    "https://sqlite.org/releaselog/3_54_1.html"
+  ],
+  "last_verified": "2026-12-08",
+  "free_access": {
+    "model": "fully-free-open-source",
+    "limits_summary": "Not applicable (public domain).",
+    "sources": [
+      {
+        "title": "SQLite copyright",
+        "url": "https://sqlite.org/copyright.html",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The page states SQLite is in the public domain and anyone is free to use, copy, modify and distribute the code. Paid Warranty of Title is an optional legal product."
+  },
+  "profile_url": "https://databaseradar.com/databases/sqlite/"
+}

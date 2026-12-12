@@ -1,0 +1,78 @@
+{
+  "slug": "yugabytedb",
+  "name": "YugabyteDB",
+  "aliases": [
+    "Yugabyte",
+    "YugabyteDB Aeon"
+  ],
+  "company_slug": "yugabyte",
+  "categories": [
+    "distributed-oltp"
+  ],
+  "status": "active",
+  "license": "Apache-2.0",
+  "license_notes": "The core database is Apache-2.0. The YugabyteDB Anywhere management platform is under the Polyform Free Trial License 1.0.0 and requires a commercial license for production. Releases follow LTS and STS tracks.",
+  "open_source": true,
+  "first_release_year": 2018,
+  "latest_version": "2026.1.3.2",
+  "latest_release_date": "2026-12-01",
+  "deployment": [
+    "self-hosted",
+    "managed"
+  ],
+  "wire_compatibility": [
+    "postgres",
+    "cassandra-cql"
+  ],
+  "query_languages": [
+    "SQL",
+    "PL/pgSQL",
+    "CQL"
+  ],
+  "written_in": [
+    "C++",
+    "C",
+    "Java"
+  ],
+  "website": "https://www.yugabyte.com",
+  "github_repo": "https://github.com/yugabyte/yugabyte-db",
+  "docs_url": "https://docs.yugabyte.com",
+  "wikidata": "Q97187861",
+  "wikipedia": "https://en.wikipedia.org/wiki/YugabyteDB",
+  "radar_ring": "trial",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "cockroachdb",
+    "google-cloud-spanner",
+    "tidb",
+    "amazon-aurora-dsql",
+    "oceanbase"
+  ],
+  "sources": [
+    "https://docs.yugabyte.com/stable/releases/ybdb-releases/",
+    "https://docs.yugabyte.com/stable/releases/ybdb-releases/v2026.1/",
+    "https://docs.yugabyte.com/stable/releases/ybdb-releases/v2025.2/",
+    "https://raw.githubusercontent.com/yugabyte/yugabyte-db/master/LICENSE.md",
+    "https://github.com/yugabyte/yugabyte-db",
+    "https://www.yugabyte.com/blog/announcing-yugabyte-db-1-0/",
+    "https://en.wikipedia.org/wiki/YugabyteDB",
+    "https://yourstory.com/2022/10/from-building-distributed-system-meta-netflix-yugabyte/amp"
+  ],
+  "last_verified": "2026-12-03",
+  "tags": [
+    "geo-distributed"
+  ],
+  "free_access": {
+    "model": "fully-free-open-source",
+    "limits_summary": "Not applicable: the FAQ says the open source database is free to download and use without restrictions.",
+    "sources": [
+      {
+        "title": "YugabyteDB pricing",
+        "url": "https://www.yugabyte.com/pricing/",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The license is not named on the page. Managed YugabyteDB Aeon has a free trial with no length stated; paid tiers are per vCPU."
+  },
+  "profile_url": "https://databaseradar.com/databases/yugabytedb/"
+}

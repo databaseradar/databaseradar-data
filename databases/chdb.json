@@ -1,0 +1,60 @@
+{
+  "slug": "chdb",
+  "name": "chDB",
+  "aliases": [
+    "chdb-core"
+  ],
+  "company_slug": "clickhouse-inc",
+  "categories": [
+    "embedded-olap"
+  ],
+  "tags": [
+    "embedded",
+    "python"
+  ],
+  "status": "active",
+  "license": "Apache-2.0",
+  "license_notes": "Apache License 2.0, matching the upstream ClickHouse engine.",
+  "open_source": true,
+  "first_release_year": 2023,
+  "latest_version": "4.5.1",
+  "latest_release_date": "2026-11-18",
+  "deployment": [
+    "embedded"
+  ],
+  "wire_compatibility": [],
+  "query_languages": [
+    "SQL"
+  ],
+  "written_in": [
+    "C++",
+    "Python"
+  ],
+  "website": "https://clickhouse.com/chdb",
+  "github_repo": "https://github.com/chdb-io/chdb",
+  "docs_url": "https://clickhouse.com/docs/chdb",
+  "alternatives": [
+    "duckdb"
+  ],
+  "sources": [
+    "https://clickhouse.com/docs/chdb",
+    "https://github.com/chdb-io/chdb",
+    "https://pypi.org/project/chdb/",
+    "https://pypi.org/project/chdb-core/",
+    "https://clickhouse.com/blog/chdb-joins-clickhouse-family"
+  ],
+  "last_verified": "2026-12-11",
+  "free_access": {
+    "model": "fully-free-open-source",
+    "limits_summary": "Not applicable (open-source embedded library).",
+    "sources": [
+      {
+        "title": "chDB page",
+        "url": "https://clickhouse.com/chdb",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The page calls chDB an open-source library but names no license and makes no explicit free-use claim. The free trials it mentions are for other ClickHouse products."
+  },
+  "profile_url": "https://databaseradar.com/databases/chdb/"
+}

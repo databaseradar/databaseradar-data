@@ -1,0 +1,74 @@
+{
+  "slug": "taosdata",
+  "name": "TAOS Data",
+  "org_type": "company",
+  "website": "https://tdengine.com",
+  "hq": {
+    "city": "Beijing",
+    "region": null,
+    "country": "CN"
+  },
+  "offices": [
+    "Los Gatos, CA, US"
+  ],
+  "founded_year": 2017,
+  "founders": [
+    {
+      "name": "Jeff Tao",
+      "role": "Founder & CEO"
+    }
+  ],
+  "ownership": "private",
+  "products": [
+    "tdengine"
+  ],
+  "funding_total_usd": 70000000,
+  "funding_notes": "Reported: the company's May 2021 press release says it had raised $70M in venture capital in total. Earlier rounds were described only approximately (Pre-A of nearly $10M in January 2020; Series A of over $10M in April 2020), so their amounts are left null. No later rounds were found as of December 2026.",
+  "funding_rounds": [
+    {
+      "date": "2021-05-24",
+      "round": "Series B",
+      "amount_usd": 47000000,
+      "lead_investors": [
+        "Matrix Partners China"
+      ],
+      "investors": [
+        "Sequoia Capital China",
+        "GGV Capital",
+        "Index Capital"
+      ],
+      "source": "https://tdengine.com/?p=2436"
+    },
+    {
+      "date": "2020-04-01",
+      "round": "Series A",
+      "amount_usd": null,
+      "investors": [
+        "Sequoia Capital China",
+        "GGV Capital"
+      ],
+      "source": "https://tdengine.com/?p=2436"
+    },
+    {
+      "date": "2020-01-01",
+      "round": "Undisclosed",
+      "amount_usd": null,
+      "investors": [
+        "GGV Capital",
+        "Sequoia China Seed Fund",
+        "Everbright Ruijin"
+      ],
+      "source": "https://segmentfault.com/a/1190000040052160/en"
+    }
+  ],
+  "sources": [
+    "https://tdengine.com/?p=2436",
+    "https://tdengine.com/open-source/",
+    "https://finsmes.com/?p=197379",
+    "https://www.donews.com/news/detail/4/3151963.html",
+    "https://segmentfault.com/a/1190000040052160/en",
+    "https://iottechnews.com/news/2022/apr/04/jeff-tao-taos-data-becoming-the-de-facto-standard-iot-big-data-platform/"
+  ],
+  "last_verified": "2026-12-07",
+  "profile_url": "https://databaseradar.com/companies/taosdata/"
+}

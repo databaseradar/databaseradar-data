@@ -1,0 +1,63 @@
+{
+  "slug": "meilisearch",
+  "name": "Meilisearch",
+  "company_slug": "meilisearch",
+  "categories": [
+    "developer-search"
+  ],
+  "status": "active",
+  "license": "MIT",
+  "license_notes": "The Community Edition is MIT-licensed (its LMDB binding carries the OpenLDAP license). Enterprise Edition features in the same repository are under the Business Source License 1.1 and need a commercial agreement for production use.",
+  "open_source": true,
+  "first_release_year": 2019,
+  "latest_version": "1.60.0",
+  "latest_release_date": "2026-12-07",
+  "deployment": [
+    "self-hosted",
+    "managed"
+  ],
+  "wire_compatibility": [
+    "http-rest"
+  ],
+  "query_languages": [],
+  "written_in": [
+    "Rust"
+  ],
+  "website": "https://www.meilisearch.com",
+  "github_repo": "https://github.com/meilisearch/meilisearch",
+  "docs_url": "https://www.meilisearch.com/docs",
+  "wikidata": "Q107089873",
+  "radar_ring": "trial",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "algolia",
+    "elasticsearch",
+    "opensearch",
+    "apache-solr"
+  ],
+  "sources": [
+    "https://github.com/meilisearch/meilisearch",
+    "https://www.meilisearch.com/docs/changelog",
+    "https://github.com/meilisearch/meilisearch/blob/main/LICENSE",
+    "https://www.meilisearch.com/docs/changelog.md",
+    "https://meilisearch.com/blog/meilisearch-beta-release",
+    "https://www.meilisearch.com/blog/meili-fundraise"
+  ],
+  "last_verified": "2026-12-08",
+  "tags": [
+    "hybrid-search"
+  ],
+  "free_access": {
+    "model": "fully-free-open-source",
+    "limits_summary": "Self-hosted open-source engine is free to run under MIT per the page; Meilisearch Cloud has no ongoing free tier (starts at $20/month).",
+    "sources": [
+      {
+        "title": "Meilisearch pricing",
+        "url": "https://www.meilisearch.com/pricing",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "Meilisearch Cloud has a 14-day free trial, no credit card required; no usage limits stated for the trial."
+  },
+  "profile_url": "https://databaseradar.com/databases/meilisearch/"
+}

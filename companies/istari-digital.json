@@ -1,0 +1,31 @@
+{
+  "slug": "istari-digital",
+  "name": "Istari Digital, Inc.",
+  "org_type": "company",
+  "website": "https://www.istaridigital.com",
+  "hq": {
+    "city": "Arlington",
+    "region": "VA",
+    "country": "US"
+  },
+  "founded_year": null,
+  "ownership": "private",
+  "products": [
+    "dgraph"
+  ],
+  "acquisitions": [
+    {
+      "date": "2025-10-23",
+      "target_name": "Dgraph",
+      "summary": "Bought the Dgraph graph database from Hypermode to add graph capabilities to its data fabric.",
+      "amount_usd": null,
+      "source": "https://www.prnewswire.com/news-releases/istari-digital-acquires-dgraph-to-strengthen-data-foundation-for-ai-and-engineering-302593246.html"
+    }
+  ],
+  "sources": [
+    "https://www.istaridigital.com/resources/istari-acquires-dgraph",
+    "https://www.prnewswire.com/news-releases/istari-digital-acquires-dgraph-to-strengthen-data-foundation-for-ai-and-engineering-302593246.html"
+  ],
+  "last_verified": "2026-12-11",
+  "profile_url": "https://databaseradar.com/companies/istari-digital/"
+}

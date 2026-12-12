@@ -1,0 +1,63 @@
+{
+  "slug": "duckdb",
+  "name": "DuckDB",
+  "company_slug": "duckdb-foundation",
+  "categories": [
+    "embedded-olap"
+  ],
+  "status": "active",
+  "license": "MIT",
+  "open_source": true,
+  "first_release_year": 2019,
+  "latest_version": "2.0.1",
+  "latest_release_date": "2026-11-20",
+  "deployment": [
+    "embedded",
+    "self-hosted",
+    "managed"
+  ],
+  "wire_compatibility": [],
+  "query_languages": [
+    "SQL"
+  ],
+  "written_in": [
+    "C++"
+  ],
+  "website": "https://duckdb.org",
+  "github_repo": "https://github.com/duckdb/duckdb",
+  "docs_url": "https://duckdb.org/docs/",
+  "wikidata": "Q111343643",
+  "wikipedia": "https://en.wikipedia.org/wiki/DuckDB",
+  "radar_ring": "adopt",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "clickhouse",
+    "apache-spark-sql",
+    "trino"
+  ],
+  "sources": [
+    "https://duckdb.org/2026/11/20/announcing-duckdb-201",
+    "https://duckdb.org/2026/10/21/announcing-duckdb-200",
+    "https://github.com/duckdb/duckdb",
+    "https://github.com/duckdb/duckdb/blob/main/LICENSE",
+    "https://en.wikipedia.org/wiki/DuckDB",
+    "https://duckdb.foundation/",
+    "https://duckdb.org/2026/08/26/ducklabs-to-join-aws",
+    "https://ducklabs.com/"
+  ],
+  "last_verified": "2026-12-03",
+  "license_notes": "MIT license. The code, trademarks and IP are held by the non-profit Stichting DuckDB Foundation. DuckLabs, the company employing most core developers, agreed to be acquired by Amazon Web Services on 2026-08-26 and joined AWS in September 2026; the foundation and the MIT license were unaffected.",
+  "free_access": {
+    "model": "fully-free-open-source",
+    "limits_summary": "Not applicable (MIT-licensed, self-hosted software).",
+    "sources": [
+      {
+        "title": "DuckDB license (GitHub LICENSE)",
+        "url": "https://github.com/duckdb/duckdb/blob/main/LICENSE",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The LICENSE file is MIT, copyright Stichting DuckDB Foundation."
+  },
+  "profile_url": "https://databaseradar.com/databases/duckdb/"
+}

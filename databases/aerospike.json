@@ -1,0 +1,66 @@
+{
+  "slug": "aerospike",
+  "name": "Aerospike",
+  "aliases": [
+    "Aerospike Database"
+  ],
+  "company_slug": "aerospike",
+  "categories": [
+    "distributed-kv"
+  ],
+  "status": "active",
+  "license": "AGPL-3.0-only",
+  "license_notes": "Community Edition server is AGPLv3; Enterprise and Federal editions are closed-source and add features such as multi-record transactions, durable deletes and cross-datacenter replication.",
+  "open_source": true,
+  "first_release_year": 2012,
+  "latest_version": "8.2.0",
+  "latest_release_date": "2026-09-29",
+  "deployment": [
+    "self-hosted",
+    "managed"
+  ],
+  "wire_compatibility": [],
+  "query_languages": [
+    "AQL"
+  ],
+  "written_in": [
+    "C"
+  ],
+  "website": "https://aerospike.com",
+  "github_repo": "https://github.com/aerospike/aerospike-server",
+  "docs_url": "https://aerospike.com/docs/",
+  "wikidata": "Q4688459",
+  "wikipedia": "https://en.wikipedia.org/wiki/Aerospike_%28database%29",
+  "radar_ring": "trial",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "redis",
+    "scylladb",
+    "apache-cassandra",
+    "amazon-dynamodb",
+    "couchbase",
+    "valkey"
+  ],
+  "sources": [
+    "https://aerospike.com/docs/database/release",
+    "https://aerospike.com/docs/database/release.md",
+    "https://aerospike.com/docs/reference/faq",
+    "https://github.com/aerospike/aerospike-server",
+    "https://aerospike.com/docs/database/reference/faq/",
+    "https://en.wikipedia.org/wiki/Aerospike_(database)"
+  ],
+  "last_verified": "2026-12-04",
+  "free_access": {
+    "model": "free-tier-permanent",
+    "limits_summary": "Community Edition is free; no namespace, data-size or node caps are stated. No free cloud tier stated.",
+    "sources": [
+      {
+        "title": "Aerospike get started",
+        "url": "https://aerospike.com/get-started/",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "Community Edition ongoing status is not explicitly stated. A free 60-day multi-node trial also exists and requires a contact form."
+  },
+  "profile_url": "https://databaseradar.com/databases/aerospike/"
+}

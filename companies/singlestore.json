@@ -1,0 +1,92 @@
+{
+  "slug": "singlestore",
+  "name": "SingleStore, Inc.",
+  "org_type": "company",
+  "website": "https://www.singlestore.com",
+  "hq": {
+    "city": "San Francisco",
+    "region": "CA",
+    "country": "US"
+  },
+  "founded_year": 2011,
+  "founders": [
+    {
+      "name": "Eric Frenkiel",
+      "role": "Co-founder"
+    },
+    {
+      "name": "Nikita Shamgunov",
+      "role": "Co-founder"
+    },
+    {
+      "name": "Adam Prout",
+      "role": "Co-founder"
+    }
+  ],
+  "ownership": "acquired",
+  "products": [
+    "singlestore"
+  ],
+  "funding_total_usd": 412000000,
+  "funding_notes": "Venture funding total of $412M as reported in October 2022 after the Series F extensions. A 2025 TechTarget report puts prior funding at $464.1M, so the figures disagree. The peak reported valuation was $1.3B (2022). Vector Capital's 2025 growth buyout was a change of control, not a venture round; its terms were not disclosed, though Bloomberg reported an investment of about $500M.",
+  "funding_rounds": [
+    {
+      "date": "2022-10-03",
+      "round": "Series F",
+      "amount_usd": 30000000,
+      "lead_investors": [
+        "Goldman Sachs Asset Management"
+      ],
+      "investors": [
+        "Prosperity7 Ventures"
+      ],
+      "source": "https://siliconangle.com/2022/10/03/cloud-native-database-startup-singlestore-bags-146m-yet-another-big-funding-round/"
+    },
+    {
+      "date": "2022-07-12",
+      "round": "Series F",
+      "amount_usd": 116000000,
+      "lead_investors": [
+        "Goldman Sachs Asset Management"
+      ],
+      "investors": [
+        "Sanabil Investments",
+        "Dell Technologies Capital",
+        "GV",
+        "Hewlett Packard Enterprise",
+        "IBM Ventures",
+        "Insight Partners"
+      ],
+      "source": "https://www.singlestore.com/media-hub/releases/singlestore-announces-116m-funding/"
+    }
+  ],
+  "acquisitions": [
+    {
+      "date": "2024-10-03",
+      "target_name": "BryteFlow",
+      "summary": "Adds a data integration platform for ingesting from SAP, Oracle, Salesforce and other enterprise sources, folded into the product as a built-in ingest service.",
+      "amount_usd": null,
+      "source": "https://www.businesswire.com/news/home/20241003048756/en"
+    }
+  ],
+  "acquired_by": {
+    "company_name": "Vector Capital",
+    "date": "2025-09-10",
+    "completed": "2025-10-16",
+    "amount_usd": null,
+    "source": "https://www.businesswire.com/news/home/20250910856970/en/SingleStore-Announces-Growth-Buyout-Led-by-Vector-Capital"
+  },
+  "sources": [
+    "https://www.singlestore.com/blog/a-new-chapter-for-singlestore-accelerating-our-growth-with-vector-capital/",
+    "https://www.businesswire.com/news/home/20250910856970/en/SingleStore-Announces-Growth-Buyout-Led-by-Vector-Capital",
+    "https://www.techtarget.com/searchdatamanagement/news/366630612/SingleStore-agrees-to-growth-buyout-by-private-equity-firm",
+    "https://www.bloomberg.com/news/articles/2025-09-10/google-and-dell-backed-singlestore-nears-sale-to-vector-capital",
+    "https://www.singlestore.com/media-hub/releases/singlestore-announces-116m-funding/",
+    "https://siliconangle.com/2022/10/03/cloud-native-database-startup-singlestore-bags-146m-yet-another-big-funding-round/",
+    "https://www.singlestore.com/media-hub/releases/memsql-changes-name-to-singlestore/",
+    "https://www.businesswire.com/news/home/20241003048756/en",
+    "https://en.wikipedia.org/wiki/SingleStore"
+  ],
+  "last_verified": "2026-12-03",
+  "profile_url": "https://databaseradar.com/companies/singlestore/"
+}

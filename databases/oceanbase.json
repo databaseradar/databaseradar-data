@@ -1,0 +1,69 @@
+{
+  "slug": "oceanbase",
+  "name": "OceanBase",
+  "aliases": [
+    "OceanBase Database",
+    "OceanBase CE"
+  ],
+  "company_slug": "oceanbase",
+  "categories": [
+    "distributed-oltp",
+    "htap"
+  ],
+  "status": "active",
+  "license": "Apache-2.0",
+  "license_notes": "The GitHub repository switched its LICENSE file from Mulan Public License v2 (MulanPubL-2.0) to Apache License 2.0 in March 2026. Oracle compatibility and some enterprise tooling are only in the commercial edition.",
+  "open_source": true,
+  "first_release_year": 2010,
+  "latest_version": "5.0.1",
+  "latest_release_date": "2026-08-10",
+  "deployment": [
+    "self-hosted",
+    "managed"
+  ],
+  "wire_compatibility": [
+    "mysql"
+  ],
+  "query_languages": [
+    "SQL",
+    "PL/SQL"
+  ],
+  "written_in": [
+    "C++"
+  ],
+  "website": "https://en.oceanbase.com",
+  "github_repo": "https://github.com/oceanbase/oceanbase",
+  "docs_url": "https://en.oceanbase.com/docs",
+  "wikidata": "Q74096788",
+  "radar_ring": "assess",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "tidb",
+    "cockroachdb",
+    "yugabytedb",
+    "singlestore",
+    "google-cloud-spanner"
+  ],
+  "sources": [
+    "https://github.com/oceanbase/oceanbase",
+    "https://github.com/oceanbase/oceanbase/blob/master/LICENSE",
+    "https://github.com/oceanbase/oceanbase/releases",
+    "https://technode.com/2026/11/25/oceanbases-databricks-moment-building-an-enterprise-ai-platform-on-its-core-database-roots/",
+    "https://db-engines.com/en/system/OceanBase",
+    "https://en.oceanbase.com/blog/25510361600"
+  ],
+  "last_verified": "2026-12-03",
+  "free_access": {
+    "model": "fully-free-open-source",
+    "limits_summary": "Community Edition: described as the free, open-source distributed database with full kernel capabilities; no usage limits stated.",
+    "sources": [
+      {
+        "title": "OceanBase homepage",
+        "url": "https://en.oceanbase.com/",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The license is not named on the fetched page (Mulan PubL is not mentioned there). Cloud access has no stated free tier or trial terms."
+  },
+  "profile_url": "https://databaseradar.com/databases/oceanbase/"
+}

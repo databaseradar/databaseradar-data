@@ -1,0 +1,73 @@
+{
+  "slug": "oracle",
+  "name": "Oracle Corporation",
+  "org_type": "company",
+  "website": "https://www.oracle.com",
+  "hq": {
+    "city": "Austin",
+    "region": "TX",
+    "country": "US"
+  },
+  "offices": [
+    "Redwood Shores, CA, US",
+    "Nashville, TN, US"
+  ],
+  "founded_year": 1977,
+  "founders": [
+    {
+      "name": "Larry Ellison",
+      "role": "Co-founder"
+    },
+    {
+      "name": "Bob Miner",
+      "role": "Co-founder"
+    },
+    {
+      "name": "Ed Oates",
+      "role": "Co-founder"
+    }
+  ],
+  "ownership": "public",
+  "ticker": "NYSE:ORCL",
+  "products": [
+    "oracle-database",
+    "mysql"
+  ],
+  "acquisitions": [
+    {
+      "date": "2009-04-20",
+      "target_name": "Sun Microsystems",
+      "summary": "Bought the maker of Java and Solaris; the deal also brought MySQL, which Sun had acquired in 2008.",
+      "amount_usd": 7400000000,
+      "source": "https://www.sec.gov/Archives/edgar/data/1341439/000119312509083551/dex991.htm"
+    },
+    {
+      "date": "2006-02-14",
+      "target_name": "Sleepycat Software",
+      "summary": "Added the Berkeley DB embedded database to Oracle's portfolio.",
+      "amount_usd": null,
+      "source": "https://www.infoworld.com/article/2178650/update-oracle-buys-sleepycat-open-source-database-vendor.html"
+    },
+    {
+      "date": "2005-10-07",
+      "target_name": "Innobase Oy",
+      "summary": "Bought the Finnish developer of InnoDB, the transactional storage engine used by MySQL.",
+      "amount_usd": null,
+      "source": "https://www.infoworld.com/article/2221276/oracle-buys-finnish-open-source-developer-2.html"
+    }
+  ],
+  "employees_range": "5001+",
+  "sources": [
+    "https://www.oracle.com/corporate/",
+    "https://s23.q4cdn.com/440135859/files/doc_downloads/2026/09/10K_Bookmarked.pdf",
+    "https://oracle.com/news/announcement/oracle-celebrates-groundbreaking-on-future-global-headquarters-in-nashville-2026-11-10/",
+    "https://www.sec.gov/Archives/edgar/data/1341439/000119312509083551/dex991.htm",
+    "https://techcrunch.com/2009/04/20/oracle-to-buy-sun-hold-on-to-your-hats",
+    "https://www.infoworld.com/article/2178650/update-oracle-buys-sleepycat-open-source-database-vendor.html",
+    "https://www.infoworld.com/article/2221276/oracle-buys-finnish-open-source-developer-2.html",
+    "https://en.wikipedia.org/wiki/Oracle_Corporation",
+    "https://www.eweek.com/enterprise-apps/partners-found-software-development-laboratories/"
+  ],
+  "last_verified": "2026-12-03",
+  "profile_url": "https://databaseradar.com/companies/oracle/"
+}

@@ -1,0 +1,62 @@
+{
+  "slug": "turbopuffer",
+  "name": "turbopuffer",
+  "company_slug": "turbopuffer",
+  "categories": [
+    "dedicated-vector"
+  ],
+  "status": "active",
+  "license": "LicenseRef-Proprietary",
+  "open_source": false,
+  "first_release_year": 2023,
+  "latest_version": "rolling",
+  "latest_release_date": null,
+  "deployment": [
+    "managed",
+    "serverless"
+  ],
+  "wire_compatibility": [
+    "http-rest"
+  ],
+  "query_languages": [],
+  "written_in": [
+    "Rust"
+  ],
+  "website": "https://turbopuffer.com",
+  "docs_url": "https://turbopuffer.com/docs",
+  "radar_ring": "trial",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "pinecone",
+    "qdrant",
+    "milvus",
+    "weaviate",
+    "elasticsearch"
+  ],
+  "sources": [
+    "https://turbopuffer.com/docs",
+    "https://turbopuffer.com/blog/turbopuffer",
+    "https://turbopuffer.com/docs-md/roadmap.md",
+    "https://dbdb.io/db/turbopuffer/revisions/5",
+    "https://www.thoughtworks.com/en-au/radar/platforms/turbopuffer",
+    "https://betakit.com/ex-shopify-engineers-raise-fresh-financing-to-scale-turbopuffers-ai-search/"
+  ],
+  "last_verified": "2026-12-05",
+  "tags": [
+    "serverless",
+    "hybrid-search"
+  ],
+  "free_access": {
+    "model": "paid-only",
+    "limits_summary": "",
+    "sources": [
+      {
+        "title": "turbopuffer pricing",
+        "url": "https://turbopuffer.com/pricing",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The pricing page lists only paid tiers, the cheapest being Launch at a $16/month minimum usage; no free plan or trial was found on the page."
+  },
+  "profile_url": "https://databaseradar.com/databases/turbopuffer/"
+}

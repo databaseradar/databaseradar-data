@@ -1,0 +1,65 @@
+{
+  "slug": "azure-sql-database",
+  "name": "Azure SQL Database",
+  "aliases": [
+    "SQL Azure",
+    "Azure SQL DB"
+  ],
+  "company_slug": "microsoft",
+  "categories": [
+    "relational-oltp"
+  ],
+  "status": "active",
+  "license": "LicenseRef-Proprietary",
+  "license_notes": "Pay-as-you-go cloud service; a free offer includes a monthly allowance of serverless compute and storage.",
+  "open_source": false,
+  "first_release_year": 2010,
+  "latest_version": "rolling",
+  "latest_release_date": null,
+  "deployment": [
+    "managed",
+    "serverless"
+  ],
+  "wire_compatibility": [
+    "odbc-jdbc-only"
+  ],
+  "query_languages": [
+    "T-SQL"
+  ],
+  "written_in": [],
+  "website": "https://azure.microsoft.com/products/azure-sql/database",
+  "docs_url": "https://learn.microsoft.com/azure/azure-sql/database/",
+  "wikidata": "Q1187310",
+  "radar_ring": "adopt",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "amazon-aurora",
+    "microsoft-sql-server",
+    "google-cloud-spanner",
+    "neon",
+    "planetscale"
+  ],
+  "sources": [
+    "https://learn.microsoft.com/en-us/azure/azure-sql/database/sql-database-paas-overview",
+    "https://azure.microsoft.com/de-de/blog/sql-azure-same-great-platform-just-a-better-aligned-name/",
+    "https://mc.merill.net/message/AZ-azure-sql-database-serverless-is-now-generally-available"
+  ],
+  "last_verified": "2026-12-04",
+  "tags": [
+    "cloud-native",
+    "serverless"
+  ],
+  "free_access": {
+    "model": "unknown",
+    "limits_summary": "",
+    "sources": [
+      {
+        "title": "Azure SQL Database pricing",
+        "url": "https://azure.microsoft.com/en-us/pricing/details/azure-sql-database/single/",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The page shows no SQL Database-specific free offer and blank prices. Only a general Azure account credit ($200 for 30 days) is mentioned, which is not specific to this service."
+  },
+  "profile_url": "https://databaseradar.com/databases/azure-sql-database/"
+}

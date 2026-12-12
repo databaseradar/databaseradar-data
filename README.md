@@ -1,0 +1,24 @@
+# DatabaseRadar open data
+
+The structured facts behind [databaseradar.com](https://databaseradar.com): 134 database systems and 88 companies. Each record has its license, versions and release dates, deployment options, wire compatibility, ownership, funding and acquisitions, and the source links used to verify it.
+
+| File | What it holds |
+|---|---|
+| `databases/<slug>.json` | One record per database, with `sources` and `last_verified` |
+| `companies/<slug>.json` | One record per company or foundation |
+| `databases.csv`, `companies.csv` | Flat tables for spreadsheets and notebooks (lists joined with `\|`) |
+| `taxonomy.json` | The category tree used to classify databases |
+
+The field reference is in the site's [methodology](https://databaseradar.com/methodology/). Every record links back to its page through `profile_url`.
+
+## License
+
+The data is under [CC BY 4.0](LICENSE). You may reuse it, commercially or not, with credit:
+
+> Source: DatabaseRadar (databaseradar.com), CC BY 4.0
+
+Editorial text such as overviews, comparisons and FAQs is not part of this repository. It stays on the website under CC BY-NC 4.0. See [databaseradar.com/license](https://databaseradar.com/license/).
+
+## Corrections
+
+Found a wrong version, license or date? Open an issue with a link to the primary source, or email corrections@databaseradar.com. Records are updated on the site first and exported here.

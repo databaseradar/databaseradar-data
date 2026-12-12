@@ -1,0 +1,60 @@
+{
+  "slug": "prometheus",
+  "name": "Prometheus",
+  "company_slug": "cloud-native-computing-foundation",
+  "categories": [
+    "metrics-monitoring"
+  ],
+  "status": "active",
+  "license": "Apache-2.0",
+  "open_source": true,
+  "first_release_year": 2015,
+  "latest_version": "3.16.0",
+  "latest_release_date": "2026-11-05",
+  "deployment": [
+    "self-hosted",
+    "managed"
+  ],
+  "wire_compatibility": [
+    "http-rest",
+    "prometheus-remote-write"
+  ],
+  "query_languages": [
+    "PromQL"
+  ],
+  "written_in": [
+    "Go"
+  ],
+  "website": "https://prometheus.io",
+  "github_repo": "https://github.com/prometheus/prometheus",
+  "docs_url": "https://prometheus.io/docs/",
+  "wikidata": "Q52534999",
+  "wikipedia": "https://en.wikipedia.org/wiki/Prometheus_%28software%29",
+  "radar_ring": "adopt",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "victoriametrics",
+    "influxdb",
+    "timescaledb"
+  ],
+  "sources": [
+    "https://prometheus.io/docs/introduction/overview/",
+    "https://github.com/prometheus/prometheus/releases/tag/v3.16.0",
+    "https://endoflife.date/prometheus",
+    "https://prometheus.io/blog/2024/11/14/prometheus-3-0/"
+  ],
+  "last_verified": "2026-12-03",
+  "free_access": {
+    "model": "fully-free-open-source",
+    "limits_summary": "Not applicable (all components available under Apache 2 License on GitHub).",
+    "sources": [
+      {
+        "title": "Prometheus homepage",
+        "url": "https://prometheus.io/",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The page states all components are available under the Apache 2 License."
+  },
+  "profile_url": "https://databaseradar.com/databases/prometheus/"
+}

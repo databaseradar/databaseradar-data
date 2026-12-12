@@ -1,0 +1,71 @@
+{
+  "slug": "mariadb-plc",
+  "name": "MariaDB plc",
+  "org_type": "company",
+  "website": "https://mariadb.com",
+  "hq": {
+    "city": "Redwood City",
+    "region": "CA",
+    "country": "US"
+  },
+  "founded_year": 2010,
+  "project_origin_year": 2009,
+  "founders": [
+    {
+      "name": "Michael \"Monty\" Widenius",
+      "role": "Creator of MariaDB"
+    }
+  ],
+  "ownership": "acquired",
+  "products": [
+    "mariadb"
+  ],
+  "funding_notes": "Venture rounds before the 2022 SPAC listing are not recorded here. K1 Investment Management, which has no record yet, became the owner on 2024-09-10.",
+  "acquired_by": {
+    "company_name": "K1 Investment Management",
+    "date": "2024-09-10",
+    "amount_usd": null,
+    "source": "https://mariadb.com/newsroom/press-releases/k1-acquires-a-leading-database-software-company-mariadb-and-appoints-new-ceo/"
+  },
+  "acquisitions": [
+    {
+      "date": "2026-03-09",
+      "target_name": "GridGain",
+      "summary": "Adds the in-memory computing platform built on Apache Ignite to cut latency for AI and real-time workloads; the deal closed on 2026-03-24.",
+      "amount_usd": null,
+      "source": "https://mariadb.com/newsroom/press-releases/mariadb-to-acquire-gridgain-architecting-the-real-time-foundation-for-the-agentic-enterprise/"
+    },
+    {
+      "date": "2025-08-26",
+      "target_name": "SkySQL",
+      "summary": "Brought back the managed MariaDB cloud service it had spun out in 2023, adding serverless and agentic AI features.",
+      "amount_usd": null,
+      "source": "https://mariadb.com/newsroom/press-releases/mariadb-accelerates-cloud-deployments-adds-agentic-ai-and-serverless-capability-with-acquisition-of-skysql/"
+    },
+    {
+      "date": "2025-05-27",
+      "target_name": "Codership (Galera Cluster)",
+      "summary": "Bought the developer of Galera, the synchronous multi-primary replication used in MariaDB clusters.",
+      "amount_usd": null,
+      "source": "https://mariadb.com/newsroom/press-releases/mariadb-acquires-galera-cluster/"
+    },
+    {
+      "date": "2025-05-27",
+      "target_name": "Codership (Galera Cluster)",
+      "summary": "Bought the developer of Galera, the synchronous replication that MariaDB Server has shipped as a standard part for over nine years.",
+      "amount_usd": null,
+      "source": "https://mariadb.com/newsroom/press-releases/mariadb-acquires-galera-cluster/"
+    }
+  ],
+  "sources": [
+    "https://mariadb.com/newsroom/press-releases/k1-acquires-a-leading-database-software-company-mariadb-and-appoints-new-ceo/",
+    "https://techcrunch.com/2024/09/10/mariadb-goes-private-with-new-ceo-as-k1-closes-acquisition",
+    "https://prnewswire.com/news-releases/mariadb-docks-new-silicon-valley-headquarters-in-redwood-city-300914737.html",
+    "https://mariadb.com/newsroom/press-releases/mariadb-to-acquire-gridgain-architecting-the-real-time-foundation-for-the-agentic-enterprise/",
+    "https://mariadb.com/newsroom/press-releases/mariadb-completes-gridgain-acquisition-to-power-the-next-generation-of-agentic-ai/",
+    "https://mariadb.com/newsroom/press-releases/mariadb-accelerates-cloud-deployments-adds-agentic-ai-and-serverless-capability-with-acquisition-of-skysql/",
+    "https://mariadb.com/newsroom/press-releases/mariadb-acquires-galera-cluster/"
+  ],
+  "last_verified": "2026-12-03",
+  "profile_url": "https://databaseradar.com/companies/mariadb-plc/"
+}

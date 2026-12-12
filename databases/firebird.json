@@ -1,0 +1,65 @@
+{
+  "slug": "firebird",
+  "name": "Firebird",
+  "aliases": [
+    "Firebird SQL",
+    "FirebirdSQL"
+  ],
+  "company_slug": "firebird-foundation",
+  "categories": [
+    "relational-oltp",
+    "embedded-relational"
+  ],
+  "status": "active",
+  "license": "Interbase-1.0 AND LicenseRef-IDPL-1.0",
+  "license_notes": "Distributed under the InterBase Public License (IPL, a Mozilla Public License 1.1 variant) for inherited code and the Initial Developer's Public License (IDPL) for new code. Neither license appears on the OSI approved list, so open_source is set to false under our rule even though the project is free and community-developed.",
+  "open_source": false,
+  "first_release_year": 2000,
+  "latest_version": "5.0.4",
+  "latest_release_date": "2026-04-17",
+  "deployment": [
+    "self-hosted",
+    "embedded"
+  ],
+  "wire_compatibility": [],
+  "query_languages": [
+    "SQL",
+    "PSQL"
+  ],
+  "written_in": [
+    "C++",
+    "C"
+  ],
+  "website": "https://firebirdsql.org",
+  "github_repo": "https://github.com/FirebirdSQL/firebird",
+  "docs_url": "https://firebirdsql.org/en/documentation/",
+  "radar_ring": "assess",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "postgresql",
+    "mariadb",
+    "mysql",
+    "sqlite"
+  ],
+  "sources": [
+    "https://firebirdsql.org/en/roadmap",
+    "https://www.firebirdsql.org/pt/news/firebird-5-0-4-4-0-7-and-3-0-14-sub-releases-are-available",
+    "https://www.firebirdsql.org/file/documentation/release_notes/html/en/5_0/rlsnotes50.html",
+    "https://github.com/FirebirdSQL/firebird",
+    "https://en.wikipedia.org/wiki/Firebird_(database_server)"
+  ],
+  "last_verified": "2026-12-04",
+  "free_access": {
+    "model": "fully-free-open-source",
+    "limits_summary": "Not applicable (described on the site as the true open source database).",
+    "sources": [
+      {
+        "title": "Firebird homepage",
+        "url": "https://firebirdsql.org/",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The homepage calls Firebird open source but does not name the license (IPL/IDPL/MPL) or say explicitly that it is free to self-host."
+  },
+  "profile_url": "https://databaseradar.com/databases/firebird/"
+}

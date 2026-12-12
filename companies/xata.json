@@ -1,0 +1,70 @@
+{
+  "slug": "xata",
+  "name": "Xata",
+  "org_type": "company",
+  "website": "https://xata.io",
+  "hq": {
+    "city": "Berlin",
+    "region": null,
+    "country": "DE"
+  },
+  "founded_year": 2021,
+  "founders": [
+    {
+      "name": "Monica Sarbu",
+      "role": "Co-founder & CEO"
+    },
+    {
+      "name": "Tudor Golubenco",
+      "role": "Co-founder & CTO"
+    }
+  ],
+  "ownership": "acquired",
+  "parent_company_slug": "clickhouse-inc",
+  "products": [
+    "xata"
+  ],
+  "funding_total_usd": 35000000,
+  "funding_notes": "Seed plus Series A, as reported at the time of the ClickHouse acquisition.",
+  "funding_rounds": [
+    {
+      "date": "2021-09-13",
+      "round": "Seed",
+      "amount_usd": 5000000,
+      "lead_investors": [
+        "Index Ventures"
+      ],
+      "investors": [
+        "Operator Collective",
+        "X-Factor",
+        "Firstminute"
+      ],
+      "source": "https://xata.io/blog/hello-world"
+    },
+    {
+      "date": "2022-03-08",
+      "round": "Series A",
+      "amount_usd": 30000000,
+      "lead_investors": [
+        "Redpoint",
+        "Index Ventures"
+      ],
+      "investors": [],
+      "source": "https://xata.io/blog/xata-series-a-announcement"
+    }
+  ],
+  "acquired_by": {
+    "company_slug": "clickhouse-inc",
+    "date": "2026-11-10",
+    "amount_usd": null,
+    "source": "https://itbrief.com.au/story/clickhouse-expands-with-xata-deal-into-postgres-ai"
+  },
+  "sources": [
+    "https://dealroom.co/news/170903-clickhouse-buys-xata-to-pull-ai-data-workloads-onto-one-platform/",
+    "https://itbrief.com.au/story/clickhouse-expands-with-xata-deal-into-postgres-ai",
+    "https://xata.io/blog/hello-world",
+    "https://xata.io/blog/xata-series-a-announcement"
+  ],
+  "last_verified": "2026-12-11",
+  "profile_url": "https://databaseradar.com/companies/xata/"
+}

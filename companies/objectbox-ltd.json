@@ -1,0 +1,22 @@
+{
+  "slug": "objectbox-ltd",
+  "name": "ObjectBox Ltd",
+  "org_type": "company",
+  "website": "https://objectbox.io",
+  "hq": {
+    "city": null,
+    "region": null,
+    "country": "DE"
+  },
+  "founded_year": null,
+  "ownership": "private",
+  "products": [
+    "objectbox"
+  ],
+  "sources": [
+    "https://objectbox.io/about-us/",
+    "https://dbdb.io/db/objectbox/revisions/5"
+  ],
+  "last_verified": "2026-12-11",
+  "profile_url": "https://databaseradar.com/companies/objectbox-ltd/"
+}

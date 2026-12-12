@@ -1,0 +1,57 @@
+{
+  "slug": "upstash-kafka",
+  "name": "Upstash Kafka",
+  "company_slug": "upstash",
+  "categories": [
+    "stream-storage"
+  ],
+  "tags": [
+    "serverless",
+    "rest-api"
+  ],
+  "status": "discontinued",
+  "license": "LicenseRef-Proprietary",
+  "license_notes": "A proprietary hosted service built to accept Apache Kafka clients; no self-hosted edition was offered. Upstash published a TypeScript client (@upstash/kafka) on npm, which has since been marked deprecated.",
+  "open_source": false,
+  "first_release_year": 2021,
+  "latest_version": "rolling",
+  "latest_release_date": null,
+  "deployment": [
+    "managed",
+    "serverless"
+  ],
+  "wire_compatibility": [
+    "kafka",
+    "http-rest"
+  ],
+  "query_languages": [],
+  "written_in": [],
+  "website": "https://upstash.com",
+  "docs_url": "https://upstash.com/docs/kafka/connect/connecttroubleshoot",
+  "alternatives": [
+    "apache-kafka",
+    "redpanda",
+    "apache-pulsar"
+  ],
+  "sources": [
+    "https://upstash.com/blog/serverless-kafka-launch",
+    "https://upstash.com/blog/workflow-kafka",
+    "https://upstash.com/blog/kafka-connectors-deprecation",
+    "https://community.fly.io/t/deprecation-notice-for-upstash-kafka/21775",
+    "https://npmjs.com/package/@upstash/kafka"
+  ],
+  "last_verified": "2026-12-07",
+  "free_access": {
+    "model": "free-tier-permanent",
+    "limits_summary": "Free plan ($0): 10,000 messages per day, 1,000 messages per second, 256 MB retention storage, 1-week retention, 10 partitions, 1 MB max message size, 50 GB monthly bandwidth, AWS only, community support.",
+    "sources": [
+      {
+        "title": "Upstash Kafka pricing",
+        "url": "https://upstash.com/pricing/kafka",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The page does not say whether the free plan is permanent; it is shown as an ongoing $0 tier, which is an inference. Audit logs kept for 7 days on Free."
+  },
+  "profile_url": "https://databaseradar.com/databases/upstash-kafka/"
+}

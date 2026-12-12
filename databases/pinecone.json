@@ -1,0 +1,66 @@
+{
+  "slug": "pinecone",
+  "name": "Pinecone",
+  "aliases": [
+    "Pinecone Database",
+    "Pinecone Serverless"
+  ],
+  "company_slug": "pinecone-systems",
+  "categories": [
+    "dedicated-vector"
+  ],
+  "status": "active",
+  "license": "LicenseRef-Proprietary",
+  "license_notes": "Closed-source managed service; client SDKs are published separately under open-source licenses.",
+  "open_source": false,
+  "first_release_year": 2021,
+  "latest_version": "rolling",
+  "latest_release_date": null,
+  "deployment": [
+    "managed",
+    "serverless"
+  ],
+  "wire_compatibility": [
+    "http-rest",
+    "grpc"
+  ],
+  "query_languages": [],
+  "written_in": [
+    "Rust"
+  ],
+  "website": "https://www.pinecone.io",
+  "docs_url": "https://docs.pinecone.io/",
+  "radar_ring": "trial",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "turbopuffer",
+    "milvus",
+    "qdrant",
+    "weaviate",
+    "pgvector"
+  ],
+  "sources": [
+    "https://www.pinecone.io/newsroom/pinecone-leaves-stealth-with-usd10m-launches-first-serverless-vector-database-for-machine-learning/",
+    "https://docs.pinecone.io/release-notes/",
+    "https://www.pinecone.io/blog/rust-rewrite/",
+    "https://techcrunch.com/2024/05/21/pinecone-launches-its-serverless-vector-database-out-of-preview",
+    "https://www.pinecone.io/newsroom/general-availability-of-pinecone-nexus-proves-knowledge-drives-real-outcomes-for-agentic-ai/"
+  ],
+  "last_verified": "2026-12-03",
+  "tags": [
+    "serverless"
+  ],
+  "free_access": {
+    "model": "free-tier-permanent",
+    "limits_summary": "Starter (free): up to 2 GB storage, 2M write units/month, 1M read units/month, 1 GB egress/month, 5 indexes, 1 project, 2 users, 100 namespaces per index; 500K input and 300K output assistant tokens, 5M embedding tokens for most models, 500 reranking requests per month. Usage past allowances is blocked, not billed.",
+    "sources": [
+      {
+        "title": "Pinecone pricing",
+        "url": "https://www.pinecone.io/pricing/",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "No time limit is stated for Starter. A promo doubling embedding tokens runs through Dec 31, 2026. Cloud/region: AWS us-east-1 only."
+  },
+  "profile_url": "https://databaseradar.com/databases/pinecone/"
+}

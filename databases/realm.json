@@ -1,0 +1,54 @@
+{
+  "slug": "realm",
+  "name": "Realm",
+  "aliases": [
+    "Realm Mobile Database",
+    "Atlas Device SDKs",
+    "TightDB"
+  ],
+  "company_slug": "mongodb-inc",
+  "categories": [
+    "mobile-sync-document"
+  ],
+  "tags": [
+    "embedded",
+    "offline-first"
+  ],
+  "status": "maintenance",
+  "license": "Apache-2.0",
+  "license_notes": "Realm Core and the SDKs are Apache 2.0. MongoDB's Atlas Device Sync, App Services authentication and Data API ended on 30 September 2025; community branches of each SDK remove the sync code. Releases since 2026 are not code signed because Realm is no longer officially distributed by MongoDB.",
+  "open_source": true,
+  "first_release_year": 2016,
+  "latest_version": "20.1.5",
+  "latest_release_date": "2026-06-13",
+  "deployment": [
+    "embedded"
+  ],
+  "wire_compatibility": [],
+  "query_languages": [
+    "Realm Query Language"
+  ],
+  "written_in": [
+    "C++"
+  ],
+  "website": "https://github.com/realm",
+  "github_repo": "https://github.com/realm/realm-core",
+  "docs_url": "https://www.mongodb.com/docs/atlas/device-sdks/",
+  "wikipedia": "https://en.wikipedia.org/wiki/Realm_(database)",
+  "alternatives": [
+    "sqlite",
+    "couchbase",
+    "google-cloud-firestore",
+    "firebase-realtime-database"
+  ],
+  "sources": [
+    "https://github.com/realm/realm-core",
+    "https://github.com/realm/realm-swift",
+    "https://github.com/realm/realm-swift/blob/master/CHANGELOG.md",
+    "https://www.mongodb.com/docs/atlas/device-sdks/deprecation",
+    "https://en.wikipedia.org/wiki/Realm_(database)",
+    "https://www.mongodb.com/press/mongodb-strengthens-mobile-offerings-with-acquisition-of-realm"
+  ],
+  "last_verified": "2026-12-11",
+  "profile_url": "https://databaseradar.com/databases/realm/"
+}

@@ -1,0 +1,77 @@
+{
+  "slug": "vesoft",
+  "name": "Vesoft Inc.",
+  "org_type": "company",
+  "website": "https://www.nebula-graph.io",
+  "hq": {
+    "city": "Cupertino",
+    "region": "CA",
+    "country": "US"
+  },
+  "founded_year": 2018,
+  "founders": [
+    {
+      "name": "Sherman Ye",
+      "role": "Founder & CEO"
+    }
+  ],
+  "ownership": "private",
+  "products": [
+    "nebulagraph"
+  ],
+  "funding_total_usd": null,
+  "funding_notes": "Disclosed amounts are $8M (pre-A, June 2020) and $10M (pre-A+, December 2020). Caixin reported about $20M raised by July 2021, when the company was valued near $1B in a planned round. The September 2022 Series A led by Jeneration Capital was described only as tens of millions of dollars, so no total is given. The 2020 rounds were labelled pre-A and pre-A+, and are recorded here as Seed.",
+  "funding_rounds": [
+    {
+      "date": "2022-09-16",
+      "round": "Series A",
+      "amount_usd": null,
+      "lead_investors": [
+        "Jeneration Capital"
+      ],
+      "investors": [
+        "Matrix Partners China",
+        "Redpoint China Ventures",
+        "Source Code Capital"
+      ],
+      "source": "https://bigdatawire.com/2022/09/16/nebulagraph-completes-series-a-to-scale-its-distributed-graph-database"
+    },
+    {
+      "date": "2020-12-15",
+      "round": "Seed",
+      "amount_usd": 10000000,
+      "lead_investors": [
+        "Source Code Capital"
+      ],
+      "investors": [
+        "Matrix Partners China",
+        "Redpoint China Ventures"
+      ],
+      "source": "https://www.prweb.com/releases/nebula-graph-tm-database-secures-10-million-vc-funding-in-new-round-808344183.html"
+    },
+    {
+      "date": "2020-06-15",
+      "round": "Seed",
+      "amount_usd": 8000000,
+      "lead_investors": [
+        "Redpoint China Ventures"
+      ],
+      "investors": [
+        "Matrix Partners China"
+      ],
+      "source": "https://www.finsmes.com/2020/06/nebula-graph-raises-8m-in-series-pre-a-funding.html"
+    }
+  ],
+  "sources": [
+    "https://nebula-graph.io/about-us",
+    "https://bigdatawire.com/2022/09/16/nebulagraph-completes-series-a-to-scale-its-distributed-graph-database",
+    "https://www.prweb.com/releases/nebula-graph-tm-database-secures-10-million-vc-funding-in-new-round-808344183.html",
+    "https://www.finsmes.com/2020/06/nebula-graph-raises-8m-in-series-pre-a-funding.html",
+    "https://www.caixinglobal.com/2021-07-06/graph-database-startup-vesoft-values-itself-at-1-billion-in-new-funding-round-101736615.html"
+  ],
+  "last_verified": "2026-12-03",
+  "offices": [
+    "Hangzhou, CN"
+  ],
+  "profile_url": "https://databaseradar.com/companies/vesoft/"
+}

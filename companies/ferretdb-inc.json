@@ -1,0 +1,41 @@
+{
+  "slug": "ferretdb-inc",
+  "name": "FerretDB Inc.",
+  "org_type": "company",
+  "website": "https://www.ferretdb.com",
+  "hq": {
+    "city": null,
+    "region": null,
+    "country": "US"
+  },
+  "founded_year": 2021,
+  "founders": [
+    {
+      "name": "Peter Farkas",
+      "role": "Co-founder & CEO"
+    },
+    {
+      "name": "Alexey Palazhchenko",
+      "role": "Co-founder & CTO"
+    },
+    {
+      "name": "Peter Zaitsev",
+      "role": "Co-founder & Advisor"
+    }
+  ],
+  "ownership": "private",
+  "products": [
+    "ferretdb"
+  ],
+  "funding_total_usd": null,
+  "funding_notes": "CB Insights lists a single seed round of about $2.5M with Basis Set and Operator Collective as investors, but no company or press announcement with a date was found, so no amount is recorded here.",
+  "employees_range": "11-50",
+  "sources": [
+    "https://www.ferretdb.com/about",
+    "https://www.theregister.com/2023/04/14/ferretdb_10_ga/",
+    "https://www.cbinsights.com/company/ferretdb",
+    "https://alternativeto.net/news/2025/8/ferretdb-cloud-launches-with-mongodb-compatibility-and-feature-parity"
+  ],
+  "last_verified": "2026-12-07",
+  "profile_url": "https://databaseradar.com/companies/ferretdb-inc/"
+}

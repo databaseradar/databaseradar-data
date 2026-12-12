@@ -1,0 +1,56 @@
+{
+  "slug": "couchbase-inc",
+  "name": "Couchbase, Inc.",
+  "org_type": "company",
+  "website": "https://www.couchbase.com",
+  "hq": {
+    "city": "San Jose",
+    "region": "CA",
+    "country": "US"
+  },
+  "founded_year": 2011,
+  "project_origin_year": 2009,
+  "founders": [
+    {
+      "name": "James Phillips",
+      "role": "Co-founder (NorthScale)"
+    },
+    {
+      "name": "Steve Yen",
+      "role": "Co-founder (NorthScale)"
+    },
+    {
+      "name": "Dustin Sallings",
+      "role": "Co-founder (NorthScale)"
+    }
+  ],
+  "ownership": "acquired",
+  "products": [
+    "couchbase"
+  ],
+  "funding_notes": "Was publicly traded on Nasdaq from its July 2021 IPO until the Haveli Investments take-private closed on 2025-09-24, at $24.50 per share in cash. Before the IPO, the company and its predecessors raised several venture rounds from investors including Accel, Mayfield and North Bridge (NorthScale, 2010), Ignition Partners (2011) and Adams Street Partners (2013). Those rounds are not itemized here. BJ Schaknowski replaced Matt Cain as CEO on 2025-09-29.",
+  "funding_rounds": [
+    {
+      "date": "2021-07-21",
+      "round": "IPO",
+      "amount_usd": null,
+      "source": "https://www.renaissancecapital.com/IPO-Center/News/84482/database-provider-couchbase-prices-upsized-ipo-at-24-above-the-range"
+    }
+  ],
+  "acquired_by": {
+    "company_name": "Haveli Investments",
+    "date": "2025-06-20",
+    "completed": "2025-09-24",
+    "amount_usd": 1500000000,
+    "source": "https://www.couchbase.com/press-releases/haveli-investments-completes-acquisition-of-couchbase/"
+  },
+  "sources": [
+    "https://www.couchbase.com/press-releases/haveli-investments-completes-acquisition-of-couchbase/",
+    "https://www.couchbase.com/press-releases/couchbase-announces-appointment-of-bj-schaknowski-as-ceo-and-amir-jafari-as-cfo/",
+    "https://www.renaissancecapital.com/IPO-Center/News/84482/database-provider-couchbase-prices-upsized-ipo-at-24-above-the-range",
+    "https://techcrunch.com/2011/02/07/nosql-companies-couchone-and-membase-merge-to-form-couchbase/",
+    "https://en.wikipedia.org/wiki/Couchbase,_Inc."
+  ],
+  "last_verified": "2026-12-03",
+  "profile_url": "https://databaseradar.com/companies/couchbase-inc/"
+}

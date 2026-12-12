@@ -1,0 +1,54 @@
+{
+  "slug": "rocket-software",
+  "name": "Rocket Software, Inc.",
+  "org_type": "company",
+  "website": "https://www.rocketsoftware.com",
+  "hq": {
+    "city": "Waltham",
+    "region": "MA",
+    "country": "US"
+  },
+  "founded_year": 1990,
+  "ownership": "acquired",
+  "products": [
+    "vertica"
+  ],
+  "funding_notes": "Not venture-funded. Bain Capital Private Equity agreed on 2018-10-08 to buy a majority stake from Court Square Capital Partners at an enterprise value of about $2B. Rocket paid for the Vertica purchase with cash from its balance sheet. The 2024 OpenText AMC deal, a mainframe connectivity and modernization business rather than a database, closed at $2.275B.",
+  "acquired_by": {
+    "company_name": "Bain Capital Private Equity",
+    "date": "2018-10-08",
+    "amount_usd": null,
+    "source": "https://www.baincapital.com/news/rocket-software-announces-investment-bain-capital-private-equity"
+  },
+  "acquisitions": [
+    {
+      "date": "2026-02-02",
+      "target_name": "Vertica (from OpenText)",
+      "summary": "Adds an enterprise MPP analytics database with more than 600 customers and about 170 employees to Rocket's data modernization portfolio. The deal closed on 2026-05-11.",
+      "amount_usd": 150000000,
+      "source": "https://www.globenewswire.com/news-release/2026/02/02/3230355/0/en/rocket-software-to-acquire-vertica-analytics-database-platform-from-opentext.html"
+    }
+  ],
+  "employees_range": "1001-5000",
+  "sources": [
+    "https://www.globenewswire.com/news-release/2026/05/11/3291915/0/en/Rocket-Software-Completes-Acquisition-of-Vertica-Expanding-High-Performance-Analytics-and-AI-for-Mission-Critical-Systems.html",
+    "https://www.globenewswire.com/news-release/2026/02/02/3230355/0/en/rocket-software-to-acquire-vertica-analytics-database-platform-from-opentext.html",
+    "https://www.opentext.com/about/press-releases/opentext-to-divest-vertica-for-us150-million",
+    "https://www.baincapital.com/news/rocket-software-announces-investment-bain-capital-private-equity",
+    "https://www.businesswire.com/news/home/20240430605619/en/Rocket-Software-Closes-%242.275B-Acquisition-of-OpenTexts-Application-Modernization-and-Connectivity-Business",
+    "https://www.itjungle.com/2009/09/21/tfh092109-story03/",
+    "https://en.wikipedia.org/wiki/Rocket_Software"
+  ],
+  "last_verified": "2026-12-03",
+  "founders": [
+    {
+      "name": "Andy Youniss",
+      "role": "Co-founder"
+    },
+    {
+      "name": "Johan Magnusson Gedda",
+      "role": "Co-founder"
+    }
+  ],
+  "profile_url": "https://databaseradar.com/companies/rocket-software/"
+}

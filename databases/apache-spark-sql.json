@@ -1,0 +1,67 @@
+{
+  "slug": "apache-spark-sql",
+  "name": "Apache Spark SQL",
+  "aliases": [
+    "Spark SQL",
+    "Apache Spark",
+    "Spark"
+  ],
+  "company_slug": "apache-software-foundation",
+  "categories": [
+    "lakehouse-query-engines"
+  ],
+  "status": "active",
+  "license": "Apache-2.0",
+  "open_source": true,
+  "first_release_year": 2014,
+  "latest_version": "4.3.0",
+  "latest_release_date": "2026-10-30",
+  "deployment": [
+    "self-hosted",
+    "managed",
+    "serverless"
+  ],
+  "wire_compatibility": [
+    "grpc"
+  ],
+  "query_languages": [
+    "SQL"
+  ],
+  "written_in": [
+    "Scala",
+    "Java",
+    "Python"
+  ],
+  "website": "https://spark.apache.org/sql/",
+  "github_repo": "https://github.com/apache/spark",
+  "docs_url": "https://spark.apache.org/docs/latest/sql-programming-guide.html",
+  "radar_ring": "adopt",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "trino",
+    "presto",
+    "apache-hive",
+    "apache-impala"
+  ],
+  "sources": [
+    "https://spark.apache.org/news/index.html",
+    "https://spark.apache.org/releases/spark-release-4-3-0.html",
+    "https://spark.apache.org/sql/",
+    "https://spark.apache.org/releases/spark-release-1-0-0.html",
+    "https://www.databricks.com/blog/2014/07/01/shark-spark-sql-hive-on-spark-and-the-future-of-sql-on-spark.html"
+  ],
+  "last_verified": "2026-12-03",
+  "free_access": {
+    "model": "fully-free-open-source",
+    "limits_summary": "Not applicable (Apache-licensed Spark engine).",
+    "sources": [
+      {
+        "title": "Apache Spark SQL page",
+        "url": "https://spark.apache.org/sql/",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The footer states Licensed under the Apache License, Version 2.0; cost not stated, but a permissive license implies free use."
+  },
+  "profile_url": "https://databaseradar.com/databases/apache-spark-sql/"
+}

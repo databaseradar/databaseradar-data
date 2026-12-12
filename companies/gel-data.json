@@ -1,0 +1,33 @@
+{
+  "slug": "gel-data",
+  "name": "Gel Data Inc.",
+  "org_type": "company",
+  "website": "https://www.geldata.com",
+  "hq": {
+    "city": null,
+    "region": null,
+    "country": "CA"
+  },
+  "founded_year": null,
+  "founders": [
+    {
+      "name": "Yury Selivanov",
+      "role": "Co-founder"
+    },
+    {
+      "name": "Elvis Pranskevichus",
+      "role": "Co-founder"
+    }
+  ],
+  "ownership": "defunct",
+  "products": [
+    "gel"
+  ],
+  "sources": [
+    "https://www.geldata.com/p/sunset",
+    "https://dbdb.io/db/gel",
+    "https://www.geldata.com/blog/edgedb-is-now-gel-and-postgres-is-the-future"
+  ],
+  "last_verified": "2026-12-11",
+  "profile_url": "https://databaseradar.com/companies/gel-data/"
+}

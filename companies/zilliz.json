@@ -1,0 +1,57 @@
+{
+  "slug": "zilliz",
+  "name": "Zilliz, Inc.",
+  "org_type": "company",
+  "website": "https://zilliz.com",
+  "hq": {
+    "city": "Redwood City",
+    "region": "CA",
+    "country": "US"
+  },
+  "offices": [
+    "New York, US",
+    "Tokyo, JP",
+    "Shanghai, CN",
+    "Singapore, SG",
+    "Berlin, DE",
+    "London, GB"
+  ],
+  "founded_year": 2017,
+  "founders": [
+    {
+      "name": "Charles Xie",
+      "role": "Founder & CEO"
+    }
+  ],
+  "ownership": "private",
+  "products": [
+    "milvus"
+  ],
+  "funding_total_usd": 113000000,
+  "funding_notes": "Reported by the company: $113M total, including the $60M Series B extension of August 2022. No later round has been announced.",
+  "funding_rounds": [
+    {
+      "date": "2022-08-24",
+      "round": "Series B",
+      "amount_usd": 60000000,
+      "lead_investors": [
+        "Prosperity7 Ventures"
+      ],
+      "investors": [
+        "Pavilion Capital",
+        "Hillhouse Capital",
+        "5Y Capital",
+        "Yunqi Partners"
+      ],
+      "source": "https://zilliz.com/news/vector-database-company-zilliz-series-b-extension"
+    }
+  ],
+  "sources": [
+    "https://zilliz.com/about",
+    "https://zilliz.com/news/vector-database-company-zilliz-series-b-extension",
+    "https://techcrunch.com/2022/08/24/zilliz-the-startup-behind-the-milvus-open-source-vector-database-for-ai-applications-raises-60m-and-relocates-to-sf",
+    "https://zilliz.com/news/milvus-3-0-lake-native-vector-database"
+  ],
+  "last_verified": "2026-12-03",
+  "profile_url": "https://databaseradar.com/companies/zilliz/"
+}

@@ -1,0 +1,67 @@
+{
+  "slug": "apache-druid",
+  "name": "Apache Druid",
+  "aliases": [
+    "Druid"
+  ],
+  "company_slug": "apache-software-foundation",
+  "categories": [
+    "real-time-olap"
+  ],
+  "status": "active",
+  "license": "Apache-2.0",
+  "open_source": true,
+  "first_release_year": 2012,
+  "latest_version": "39.0.0",
+  "latest_release_date": "2026-11-18",
+  "deployment": [
+    "self-hosted",
+    "managed"
+  ],
+  "wire_compatibility": [
+    "http-rest"
+  ],
+  "query_languages": [
+    "SQL",
+    "Druid native JSON queries"
+  ],
+  "written_in": [
+    "Java"
+  ],
+  "website": "https://druid.apache.org",
+  "github_repo": "https://github.com/apache/druid",
+  "docs_url": "https://druid.apache.org/docs/latest/",
+  "radar_ring": "trial",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "apache-pinot",
+    "clickhouse",
+    "starrocks"
+  ],
+  "sources": [
+    "https://druid.apache.org/downloads",
+    "https://druid.apache.org/docs/latest/release-info/release-notes",
+    "https://newreleases.io/project/github/apache/druid/release/druid-39.0.0",
+    "https://github.com/apache/druid",
+    "https://release-catalog.apache.org/druid/39.0.0/index.html"
+  ],
+  "last_verified": "2026-12-03",
+  "free_access": {
+    "model": "fully-free-open-source",
+    "limits_summary": "Not applicable (Apache License 2.0 open-source project).",
+    "sources": [
+      {
+        "title": "Apache Druid homepage",
+        "url": "https://druid.apache.org/",
+        "checked": "2026-12-09"
+      },
+      {
+        "title": "Apache Druid LICENSE (GitHub)",
+        "url": "https://github.com/apache/druid/blob/master/LICENSE",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The software license is confirmed from the repository LICENSE file. The homepage footer covers site content only."
+  },
+  "profile_url": "https://databaseradar.com/databases/apache-druid/"
+}

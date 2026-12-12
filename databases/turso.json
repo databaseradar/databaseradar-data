@@ -1,0 +1,71 @@
+{
+  "slug": "turso",
+  "name": "Turso",
+  "aliases": [
+    "Turso Database",
+    "Turso Cloud",
+    "Limbo"
+  ],
+  "company_slug": "turso",
+  "categories": [
+    "embedded-relational"
+  ],
+  "status": "active",
+  "license": "MIT",
+  "license_notes": "The Turso engine and the earlier libSQL fork of SQLite are MIT-licensed; Turso Cloud is a proprietary managed service. Supabase announced on 2026-10-02 that it is acquiring Turso and said Turso Cloud will continue operating.",
+  "open_source": true,
+  "first_release_year": 2023,
+  "latest_version": "0.8.4",
+  "latest_release_date": "2026-11-20",
+  "deployment": [
+    "embedded",
+    "managed"
+  ],
+  "wire_compatibility": [
+    "http-rest"
+  ],
+  "query_languages": [
+    "SQL"
+  ],
+  "written_in": [
+    "Rust"
+  ],
+  "website": "https://turso.tech",
+  "github_repo": "https://github.com/tursodatabase/turso",
+  "docs_url": "https://docs.turso.tech",
+  "wikidata": "Q141093113",
+  "radar_ring": "assess",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "cloudflare-d1",
+    "sqlite",
+    "neon",
+    "supabase"
+  ],
+  "sources": [
+    "https://turso.tech/",
+    "https://github.com/tursodatabase/turso",
+    "https://github.com/tursodatabase/turso/releases/tag/v0.8.4",
+    "https://supabase.com/blog/supabase-is-acquiring-turso",
+    "https://siliconangle.com/2026/10/02/database-startup-supabase-raises-150m-acquires-turso/",
+    "https://turso.tech/blog/start-free-today-turso-public-beta-welcomes-you-to-the-data-edge-34f284474147"
+  ],
+  "last_verified": "2026-12-05",
+  "tags": [
+    "edge",
+    "serverless"
+  ],
+  "free_access": {
+    "model": "free-tier-permanent",
+    "limits_summary": "Free plan at $0: 100 databases, 5 GB storage, 500 million rows read per month, 10 million rows written per month, 3 GB syncs per month, 1-day point-in-time restore; community support.",
+    "sources": [
+      {
+        "title": "Turso pricing",
+        "url": "https://turso.tech/pricing",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The page states no time limit for the free plan, but does not say explicitly that it is permanent. Overage behaviour on Free is not stated."
+  },
+  "profile_url": "https://databaseradar.com/databases/turso/"
+}

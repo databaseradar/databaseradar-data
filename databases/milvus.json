@@ -1,0 +1,67 @@
+{
+  "slug": "milvus",
+  "name": "Milvus",
+  "aliases": [
+    "Zilliz Cloud",
+    "Milvus Lite"
+  ],
+  "company_slug": "zilliz",
+  "categories": [
+    "dedicated-vector"
+  ],
+  "status": "active",
+  "license": "Apache-2.0",
+  "license_notes": "Apache-2.0; Milvus is a graduated project of LF AI & Data, with Zilliz as the main contributor. Zilliz Cloud is a commercial managed service.",
+  "open_source": true,
+  "first_release_year": 2019,
+  "latest_version": "3.0.7",
+  "latest_release_date": "2026-11-30",
+  "deployment": [
+    "self-hosted",
+    "managed",
+    "serverless",
+    "embedded"
+  ],
+  "wire_compatibility": [
+    "grpc",
+    "http-rest"
+  ],
+  "query_languages": [],
+  "written_in": [
+    "Go",
+    "C++"
+  ],
+  "website": "https://milvus.io",
+  "github_repo": "https://github.com/milvus-io/milvus",
+  "docs_url": "https://milvus.io/docs",
+  "radar_ring": "adopt",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "qdrant",
+    "weaviate",
+    "pinecone",
+    "chroma",
+    "lancedb",
+    "turbopuffer"
+  ],
+  "sources": [
+    "https://milvus.io/docs/release_notes.md",
+    "https://github.com/milvus-io/milvus",
+    "https://github.com/milvus-io/milvus/releases",
+    "https://milvus.io"
+  ],
+  "last_verified": "2026-12-03",
+  "free_access": {
+    "model": "unknown",
+    "limits_summary": "",
+    "sources": [
+      {
+        "title": "Milvus homepage",
+        "url": "https://milvus.io/",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The page calls Milvus open source but names no license and does not say self-hosting is free. A 'Try Free' Zilliz Cloud option exists with no stated limits. Not confirmed."
+  },
+  "profile_url": "https://databaseradar.com/databases/milvus/"
+}

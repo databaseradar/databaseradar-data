@@ -1,0 +1,56 @@
+{
+  "slug": "kx",
+  "name": "KX",
+  "org_type": "company",
+  "website": "https://kx.com",
+  "hq": {
+    "city": "New York",
+    "region": "NY",
+    "country": "US"
+  },
+  "offices": [
+    "London, GB"
+  ],
+  "founded_year": 1993,
+  "founders": [
+    {
+      "name": "Arthur Whitney",
+      "role": "Co-founder"
+    },
+    {
+      "name": "Janet Lustgarten",
+      "role": "Co-founder"
+    }
+  ],
+  "ownership": "acquired",
+  "products": [
+    "kdb"
+  ],
+  "funding_notes": "Not venture-funded. TA Associates' offer for FD Technologies plc, KX's listed parent, was about GBP 541.6M (EUR 626M, per the Irish Times). FD Technologies stopped trading on 2025-07-18, and the deal was announced as complete on 2025-07-23. Existing shareholders kept a minority stake. CEO: Ashok Reddy.",
+  "acquired_by": {
+    "company_name": "TA Associates",
+    "date": "2025-07-23",
+    "amount_usd": null,
+    "source": "https://www.businesswire.com/news/home/20250723180954/en/KX-Announces-New-Chapter-of-Growth-With-Strategic-Acquisition-by-TA-Associates"
+  },
+  "acquisitions": [
+    {
+      "date": "2025-09-15",
+      "target_name": "OneMarketData (OneTick)",
+      "summary": "Merger, under the KX brand, with the maker of the OneTick tick-data management and surveillance platform, aimed at offering one platform for capital markets data, analytics and compliance.",
+      "amount_usd": null,
+      "source": "https://www.businesswire.com/news/home/20250915723209/en"
+    }
+  ],
+  "sources": [
+    "https://kx.com",
+    "https://www.businesswire.com/news/home/20250723180954/en/KX-Announces-New-Chapter-of-Growth-With-Strategic-Acquisition-by-TA-Associates",
+    "https://www.ta.com/news/kx-announces-new-chapter-of-growth-with-strategic-acquisition-by-ta-associates/",
+    "https://www.irishtimes.com/business/2025/07/17/fd-technologies-to-stop-trading-on-friday-as-court-sanctions-626m-sale",
+    "https://www.businesswire.com/news/home/20250915723209/en",
+    "https://a-teaminsight.com/blog/kx-and-onemarketdata-to-merge-creating-a-new-force-in-capital-markets-data-and-analytics/",
+    "https://en.wikipedia.org/wiki/KX_Systems"
+  ],
+  "last_verified": "2026-12-03",
+  "profile_url": "https://databaseradar.com/companies/kx/"
+}

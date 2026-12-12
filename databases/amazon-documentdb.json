@@ -1,0 +1,72 @@
+{
+  "slug": "amazon-documentdb",
+  "name": "Amazon DocumentDB",
+  "aliases": [
+    "Amazon DocumentDB (with MongoDB compatibility)",
+    "DocumentDB",
+    "AWS DocumentDB"
+  ],
+  "company_slug": "amazon-web-services",
+  "categories": [
+    "json-document"
+  ],
+  "tags": [
+    "vector-search",
+    "serverless",
+    "cloud-native"
+  ],
+  "status": "active",
+  "license": "LicenseRef-Proprietary",
+  "license_notes": "Proprietary managed service. Clusters are created at a MongoDB API compatibility version (4.0, 5.0 or 8.0; 8.0 announced 2025-11-14), and AWS ships engine patch releases within each line, e.g. 8.0.3 on 2026-11-11. The service is versioned per line rather than as a single product release.",
+  "open_source": false,
+  "first_release_year": 2019,
+  "latest_version": "rolling",
+  "latest_release_date": null,
+  "deployment": [
+    "managed",
+    "serverless"
+  ],
+  "wire_compatibility": [
+    "mongodb"
+  ],
+  "query_languages": [
+    "MQL"
+  ],
+  "written_in": [],
+  "website": "https://aws.amazon.com/documentdb/",
+  "docs_url": "https://docs.aws.amazon.com/documentdb/latest/developerguide/",
+  "wikidata": "Q60787643",
+  "wikipedia": "https://en.wikipedia.org/wiki/Amazon_DocumentDB",
+  "radar_ring": "trial",
+  "radar_updated": "2026-12-07",
+  "alternatives": [
+    "mongodb",
+    "azure-cosmos-db",
+    "ferretdb",
+    "couchbase",
+    "google-cloud-firestore"
+  ],
+  "sources": [
+    "https://aws.amazon.com/about-aws/whats-new/2019/01/amazon-documentdb-with-mongodb-compatibility-generally-available",
+    "https://aws.amazon.com/cn/blogs/aws/new-amazon-documentdb-with-mongodb-compatibility-fast-scalable-and-highly-available/",
+    "https://docs.aws.amazon.com/documentdb/latest/devguide/release-notes.html",
+    "https://docs.aws.amazon.com/documentdb/latest/devguide/compatibility.html",
+    "https://aws.amazon.com/about-aws/whats-new/2025/11/documentdb-8-o",
+    "https://aws.amazon.com/about-aws/whats-new/2025/07/amazon-documentdb-serverless/",
+    "https://aws.amazon.com/about-aws/whats-new/2026/5/docdb8-serverless/"
+  ],
+  "last_verified": "2026-12-11",
+  "free_access": {
+    "model": "free-trial-time-limited",
+    "limits_summary": "One-month AWS Free Tier trial: 750 hours per month of db.t3.medium, 30 million IOs, 5 GB storage and 5 GB backup storage, for 30 days.",
+    "sources": [
+      {
+        "title": "Amazon DocumentDB pricing",
+        "url": "https://aws.amazon.com/documentdb/pricing/",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "No permanent monthly free amount is stated. After the trial, usage continues at on-demand rates. Not available in GovCloud (US) or China (Ningxia)."
+  },
+  "profile_url": "https://databaseradar.com/databases/amazon-documentdb/"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "duckdb-foundation",
+  "name": "Stichting DuckDB Foundation",
+  "org_type": "foundation",
+  "website": "https://duckdb.foundation/",
+  "hq": {
+    "city": "Amsterdam",
+    "region": null,
+    "country": "NL"
+  },
+  "founded_year": 2021,
+  "project_origin_year": 2018,
+  "founders": [
+    {
+      "name": "Hannes Mühleisen",
+      "role": "Board chair; DuckDB co-creator"
+    },
+    {
+      "name": "Mark Raasveldt",
+      "role": "Board member; DuckDB co-creator"
+    }
+  ],
+  "ownership": "non-profit",
+  "products": [
+    "duckdb"
+  ],
+  "sources": [
+    "https://duckdb.foundation/",
+    "https://duckdb.org/history",
+    "https://duckdb.org/2026/08/26/ducklabs-to-join-aws"
+  ],
+  "last_verified": "2026-12-03",
+  "profile_url": "https://databaseradar.com/companies/duckdb-foundation/"
+}

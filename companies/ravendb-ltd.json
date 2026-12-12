@@ -1,0 +1,30 @@
+{
+  "slug": "ravendb-ltd",
+  "name": "RavenDB Ltd",
+  "org_type": "company",
+  "website": "https://ravendb.net",
+  "hq": {
+    "city": null,
+    "region": null,
+    "country": "IL"
+  },
+  "founded_year": null,
+  "project_origin_year": 2008,
+  "founders": [
+    {
+      "name": "Oren Eini",
+      "role": "Founder"
+    }
+  ],
+  "ownership": "private",
+  "products": [
+    "ravendb"
+  ],
+  "funding_total_usd": null,
+  "sources": [
+    "https://en.wikipedia.org/wiki/RavenDB",
+    "https://github.com/ravendb/ravendb/blob/v7.2/LICENSE.txt"
+  ],
+  "last_verified": "2026-12-11",
+  "profile_url": "https://databaseradar.com/companies/ravendb-ltd/"
+}

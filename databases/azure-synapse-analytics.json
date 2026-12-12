@@ -1,0 +1,67 @@
+{
+  "slug": "azure-synapse-analytics",
+  "name": "Azure Synapse Analytics",
+  "aliases": [
+    "Synapse",
+    "Azure SQL Data Warehouse",
+    "Synapse dedicated SQL pool"
+  ],
+  "company_slug": "microsoft",
+  "categories": [
+    "cloud-data-warehouse",
+    "mpp-warehouse"
+  ],
+  "status": "active",
+  "license": "LicenseRef-Proprietary",
+  "open_source": false,
+  "first_release_year": 2019,
+  "latest_version": "rolling",
+  "latest_release_date": null,
+  "deployment": [
+    "managed",
+    "serverless"
+  ],
+  "wire_compatibility": [
+    "odbc-jdbc-only"
+  ],
+  "query_languages": [
+    "T-SQL",
+    "Spark SQL",
+    "KQL"
+  ],
+  "written_in": [],
+  "website": "https://azure.microsoft.com/en-us/products/synapse-analytics",
+  "docs_url": "https://learn.microsoft.com/en-us/azure/synapse-analytics/",
+  "wikidata": "Q110661332",
+  "radar_ring": "hold",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "snowflake",
+    "amazon-redshift",
+    "google-bigquery",
+    "databricks",
+    "teradata"
+  ],
+  "sources": [
+    "https://learn.microsoft.com/en-us/azure/synapse-analytics/overview-what-is",
+    "https://azure.microsoft.com/en-us/blog/azure-sql-data-warehouse-is-now-azure-synapse-analytics/",
+    "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/A-turning-point-for-enterprise-data-warehousing/ba-p/5172336",
+    "https://learn.microsoft.com/bs-latn-ba/fabric/data-warehouse/migration-synapse-dedicated-sql-pool-warehouse",
+    "https://learn.microsoft.com/en-us/sql/t-sql/statements/copy-into-transact-sql?view=azure-sqldw-latest",
+    "https://azure.microsoft.com/en-us/pricing/details/synapse-analytics/"
+  ],
+  "last_verified": "2026-12-03",
+  "free_access": {
+    "model": "unknown",
+    "limits_summary": "",
+    "sources": [
+      {
+        "title": "Azure Synapse Analytics pricing",
+        "url": "https://azure.microsoft.com/en-us/pricing/details/synapse-analytics/",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The page states a free allowance of first 1 million pipeline operations per month, which applies to one charge type and is not a general free tier. No Synapse-specific free tier or trial terms were found in the first part of the page."
+  },
+  "profile_url": "https://databaseradar.com/databases/azure-synapse-analytics/"
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "apache-hive",
+  "name": "Apache Hive",
+  "aliases": [
+    "Hive",
+    "HiveQL"
+  ],
+  "company_slug": "apache-software-foundation",
+  "categories": [
+    "lakehouse-query-engines"
+  ],
+  "status": "active",
+  "license": "Apache-2.0",
+  "license_notes": "Apache License 2.0.",
+  "open_source": true,
+  "first_release_year": 2010,
+  "latest_version": "4.2.1",
+  "latest_release_date": "2026-08-24",
+  "deployment": [
+    "self-hosted",
+    "managed"
+  ],
+  "wire_compatibility": [
+    "odbc-jdbc-only"
+  ],
+  "query_languages": [
+    "HiveQL"
+  ],
+  "written_in": [
+    "Java"
+  ],
+  "website": "https://hive.apache.org",
+  "github_repo": "https://github.com/apache/hive",
+  "docs_url": "https://hive.apache.org/docs/latest/",
+  "wikidata": "Q4778914",
+  "wikipedia": "https://en.wikipedia.org/wiki/Apache_Hive",
+  "radar_ring": "hold",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "trino",
+    "apache-spark-sql",
+    "presto",
+    "apache-impala"
+  ],
+  "sources": [
+    "https://hive.apache.org/",
+    "https://hive.apache.org/general/downloads/",
+    "https://en.wikipedia.org/wiki/Apache_Hive",
+    "https://learn.microsoft.com/azure/hdinsight/hdinsight-overview",
+    "https://aws.amazon.com/emr/features/hive/",
+    "https://engineering.fb.com/2009/06/10/web/hive-a-petabyte-scale-data-warehouse-using-hadoop/"
+  ],
+  "last_verified": "2026-12-03",
+  "tags": [
+    "catalog"
+  ],
+  "free_access": {
+    "model": "fully-free-open-source",
+    "limits_summary": "Not applicable (Apache-licensed open-source project).",
+    "sources": [
+      {
+        "title": "Apache Hive homepage",
+        "url": "https://hive.apache.org/",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The homepage states that Apache projects are released under the Apache license; the license is confirmed by the site footer and a License link to the Apache 2.0 text, not by a software LICENSE file."
+  },
+  "profile_url": "https://databaseradar.com/databases/apache-hive/"
+}

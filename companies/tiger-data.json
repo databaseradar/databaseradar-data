@@ -1,0 +1,86 @@
+{
+  "slug": "tiger-data",
+  "name": "Tiger Data",
+  "org_type": "company",
+  "website": "https://www.tigerdata.com",
+  "hq": {
+    "city": "New York",
+    "region": "NY",
+    "country": "US"
+  },
+  "founded_year": 2015,
+  "founders": [
+    {
+      "name": "Ajay Kulkarni",
+      "role": "Co-founder & CEO"
+    },
+    {
+      "name": "Mike Freedman",
+      "role": "Co-founder & CTO"
+    }
+  ],
+  "ownership": "private",
+  "products": [
+    "timescaledb"
+  ],
+  "funding_total_usd": 180000000,
+  "funding_notes": "Reported by the company as total raised through the February 2022 Series C, and repeated in its June 2025 rebrand post. A $12.4M Series A from January 2018 (exact day not found) and seed funding are not itemized. No later rounds were found. The founding year comes from a secondary directory profile, so treat it with caution.",
+  "funding_rounds": [
+    {
+      "date": "2022-02-22",
+      "round": "Series C",
+      "amount_usd": 110000000,
+      "lead_investors": [
+        "Tiger Global"
+      ],
+      "investors": [
+        "Benchmark",
+        "New Enterprise Associates",
+        "Redpoint Ventures",
+        "Icon Ventures",
+        "Two Sigma Ventures"
+      ],
+      "source": "https://www.businesswire.com/news/home/20220222005363/en"
+    },
+    {
+      "date": "2021-05-05",
+      "round": "Series B",
+      "amount_usd": 40000000,
+      "lead_investors": [
+        "Redpoint Ventures"
+      ],
+      "investors": [
+        "Benchmark",
+        "New Enterprise Associates",
+        "Icon Ventures",
+        "Two Sigma Ventures"
+      ],
+      "source": "https://techcrunch.com/2021/05/05/timescale-grabs-40m-series-b-as-it-goes-all-in-on-cloud-version-of-time-series-database/"
+    },
+    {
+      "date": "2019-01-29",
+      "round": "Series A",
+      "amount_usd": 15000000,
+      "lead_investors": [
+        "Icon Ventures"
+      ],
+      "investors": [
+        "Benchmark",
+        "New Enterprise Associates",
+        "Two Sigma Ventures"
+      ],
+      "source": "https://venturebeat.com/business/timescale-raises-15-million-for-time-series-data-management-tools"
+    }
+  ],
+  "sources": [
+    "https://www.tigerdata.com/blog/timescale-becomes-tigerdata",
+    "https://www.businesswire.com/news/home/20220222005363/en",
+    "https://techcrunch.com/2021/05/05/timescale-grabs-40m-series-b-as-it-goes-all-in-on-cloud-version-of-time-series-database/",
+    "https://venturebeat.com/business/timescale-raises-15-million-for-time-series-data-management-tools",
+    "https://techcrunch.com/2018/04/21/timescale-db",
+    "https://www.builtinnyc.com/company/timescale",
+    "https://en.wikipedia.org/wiki/TimescaleDB"
+  ],
+  "last_verified": "2026-12-03",
+  "profile_url": "https://databaseradar.com/companies/tiger-data/"
+}

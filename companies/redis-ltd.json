@@ -1,0 +1,82 @@
+{
+  "slug": "redis-ltd",
+  "name": "Redis Ltd.",
+  "org_type": "company",
+  "website": "https://redis.io",
+  "hq": {
+    "city": "San Francisco",
+    "region": "CA",
+    "country": "US"
+  },
+  "offices": [
+    "Austin, TX, US",
+    "London, GB",
+    "Tel Aviv, IL"
+  ],
+  "founded_year": 2011,
+  "project_origin_year": 2009,
+  "founders": [
+    {
+      "name": "Ofer Bengal",
+      "role": "Co-founder"
+    },
+    {
+      "name": "Yiftach Shoolman",
+      "role": "Co-founder"
+    }
+  ],
+  "ownership": "private",
+  "products": [
+    "redis"
+  ],
+  "funding_total_usd": 347000000,
+  "funding_notes": "Reported by the company in April 2021 as $347 million net raised to date, including the Series G. A separate $200 million secondary transaction in the same month is excluded. No primary rounds have been announced since.",
+  "funding_rounds": [
+    {
+      "date": "2021-04-07",
+      "round": "Series G",
+      "amount_usd": 110000000,
+      "valuation_usd": null,
+      "lead_investors": [
+        "Tiger Global Management"
+      ],
+      "investors": [
+        "SoftBank Vision Fund 2",
+        "TCV"
+      ],
+      "source": "https://redis.io/press/redis-labs-110-million-series-g-led-by-tiger-global/"
+    }
+  ],
+  "acquisitions": [
+    {
+      "date": "2025-10-09",
+      "target_name": "Featureform",
+      "summary": "Adds a framework for defining and serving feature pipelines, which becomes part of Redis's feature store for AI agents.",
+      "amount_usd": null,
+      "source": "https://finance.yahoo.com/news/redis-acquires-featureform-help-developers-130000739.html"
+    },
+    {
+      "date": "2025-09-04",
+      "target_name": "Decodable",
+      "summary": "Adds a managed stream-processing platform to bring real-time data pipelines into Redis Cloud.",
+      "amount_usd": null,
+      "source": "https://redis.io/blog/redis-to-acquire-decodable-to-turbocharge-our-real-time-data-platform/"
+    },
+    {
+      "date": "2025-09-04",
+      "target_name": "Decodable",
+      "summary": "Announced intent to acquire Decodable, a real-time streaming data platform, to integrate its capabilities into Redis Cloud and Redis Data Integration.",
+      "amount_usd": null,
+      "source": "https://redis.io/blog/redis-to-acquire-decodable-to-turbocharge-our-real-time-data-platform/"
+    }
+  ],
+  "sources": [
+    "https://redis.io/press/redis-labs-110-million-series-g-led-by-tiger-global/",
+    "https://en.globes.co.il/en/article-1001366643",
+    "https://www.globenewswire.com/news-release/2026/01/27/3226559/0/en/redis-passes-300m-in-annualized-recurring-revenue.html",
+    "https://finance.yahoo.com/news/redis-acquires-featureform-help-developers-130000739.html",
+    "https://redis.io/blog/redis-to-acquire-decodable-to-turbocharge-our-real-time-data-platform/"
+  ],
+  "last_verified": "2026-12-03",
+  "profile_url": "https://databaseradar.com/companies/redis-ltd/"
+}

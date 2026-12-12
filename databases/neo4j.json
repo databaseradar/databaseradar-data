@@ -1,0 +1,68 @@
+{
+  "slug": "neo4j",
+  "name": "Neo4j",
+  "aliases": [
+    "Neo4j Graph Database",
+    "Neo4j AuraDB"
+  ],
+  "company_slug": "neo4j-inc",
+  "categories": [
+    "property-graph"
+  ],
+  "status": "active",
+  "license": "GPL-3.0-only",
+  "license_notes": "Community Edition is GPLv3. Enterprise Edition and other self-managed commercial editions are closed source under the Neo4j Software Agreement since the company moved to an open-core model in 2018.",
+  "open_source": true,
+  "first_release_year": 2010,
+  "latest_version": "2026.10.2",
+  "latest_release_date": "2026-11-06",
+  "deployment": [
+    "self-hosted",
+    "managed",
+    "embedded"
+  ],
+  "wire_compatibility": [
+    "bolt",
+    "http-rest"
+  ],
+  "query_languages": [
+    "Cypher"
+  ],
+  "written_in": [
+    "Java",
+    "Scala"
+  ],
+  "website": "https://neo4j.com",
+  "github_repo": "https://github.com/neo4j/neo4j",
+  "docs_url": "https://neo4j.com/docs/",
+  "wikidata": "Q1628290",
+  "wikipedia": "https://en.wikipedia.org/wiki/Neo4j",
+  "radar_ring": "adopt",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "memgraph",
+    "amazon-neptune",
+    "nebulagraph",
+    "arangodb"
+  ],
+  "sources": [
+    "https://neo4j.com/release-notes/database/neo4j-2026-10-2/",
+    "https://neo4j.com/release-notes/database/neo4j-2026-10-0/",
+    "https://neo4j.com/licensing/",
+    "https://en.wikipedia.org/wiki/Neo4j"
+  ],
+  "last_verified": "2026-12-03",
+  "free_access": {
+    "model": "fully-free-open-source",
+    "limits_summary": "Community Edition: free to download, GPL3-licensed with community support; limits include no automatic HA, no hot backups, no multi-database support, and GDS community capped at 4 CPU cores.",
+    "sources": [
+      {
+        "title": "Neo4j pricing",
+        "url": "https://neo4j.com/pricing/",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "Also has AuraDB Free at $0 with no card required, with limits on node and relationship counts (numbers not stated). Free trials for AuraDB Professional only in certain geographies, length not stated."
+  },
+  "profile_url": "https://databaseradar.com/databases/neo4j/"
+}

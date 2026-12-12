@@ -1,0 +1,60 @@
+{
+  "slug": "materialize",
+  "name": "Materialize",
+  "company_slug": "materialize-inc",
+  "categories": [
+    "streaming-sql"
+  ],
+  "status": "active",
+  "license": "BUSL-1.1",
+  "license_notes": "Business Source License 1.1. The additional use grant allows production use within a single installation whose clusters stay under 24 GiB of memory and 48 GiB of disk in total (the free Community Edition), but not as a database service; each version converts to Apache-2.0 after its change date (2030-09-29 for the current licensed work). Self-managed use requires a license key.",
+  "open_source": false,
+  "first_release_year": 2020,
+  "latest_version": "26.53.0",
+  "latest_release_date": "2026-12-04",
+  "deployment": [
+    "managed",
+    "self-hosted"
+  ],
+  "wire_compatibility": [
+    "postgres"
+  ],
+  "query_languages": [
+    "SQL"
+  ],
+  "written_in": [
+    "Rust"
+  ],
+  "website": "https://materialize.com",
+  "github_repo": "https://github.com/MaterializeInc/materialize",
+  "docs_url": "https://materialize.com/docs/",
+  "radar_ring": "trial",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "risingwave",
+    "clickhouse"
+  ],
+  "sources": [
+    "https://github.com/MaterializeInc/materialize/blob/main/doc/user/content/releases/_index.md",
+    "https://materialize.com/docs/releases/",
+    "https://materialize.com/docs/license/",
+    "https://github.com/MaterializeInc/materialize/blob/main/LICENSE",
+    "https://materialize.com/docs/ingest-data/",
+    "https://materialize.com/blog/introduction/",
+    "https://materialize.com/blog/materialize-for-everyone/"
+  ],
+  "last_verified": "2026-12-06",
+  "free_access": {
+    "model": "free-tier-permanent",
+    "limits_summary": "Self-Managed Community License: free forever within usage limits of 24 GiB memory and 48 GiB disk. Cloud has a free trial with no length or expiry stated.",
+    "sources": [
+      {
+        "title": "Materialize pricing",
+        "url": "https://materialize.com/pricing/",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The Community edition license is not named on the page. Cloud free-trial terms (length, expiry) are not stated."
+  },
+  "profile_url": "https://databaseradar.com/databases/materialize/"
+}

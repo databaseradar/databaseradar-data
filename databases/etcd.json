@@ -1,0 +1,61 @@
+{
+  "slug": "etcd",
+  "name": "etcd",
+  "company_slug": "cloud-native-computing-foundation",
+  "categories": [
+    "distributed-kv"
+  ],
+  "status": "active",
+  "license": "Apache-2.0",
+  "open_source": true,
+  "first_release_year": 2013,
+  "latest_version": "3.7.4",
+  "latest_release_date": null,
+  "deployment": [
+    "self-hosted"
+  ],
+  "wire_compatibility": [
+    "grpc"
+  ],
+  "query_languages": [],
+  "written_in": [
+    "Go"
+  ],
+  "website": "https://etcd.io",
+  "github_repo": "https://github.com/etcd-io/etcd",
+  "docs_url": "https://etcd.io/docs/",
+  "wikidata": "Q96324273",
+  "wikipedia": "https://en.wikipedia.org/wiki/Etcd",
+  "radar_ring": "adopt",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "hazelcast"
+  ],
+  "sources": [
+    "https://etcd.io/",
+    "https://github.com/etcd-io/etcd",
+    "https://github.com/etcd-io/etcd/releases",
+    "https://github.com/etcd-io/etcd/releases/tag/v3.7.4",
+    "https://www.cncf.io/announcements/2020/11/24/cloud-native-computing-foundation-announces-etcd-graduation/",
+    "https://en.wikipedia.org/wiki/Etcd"
+  ],
+  "last_verified": "2026-12-03",
+  "free_access": {
+    "model": "fully-free-open-source",
+    "limits_summary": "Not applicable (Apache License 2.0 open-source project).",
+    "sources": [
+      {
+        "title": "etcd homepage",
+        "url": "https://etcd.io/",
+        "checked": "2026-12-09"
+      },
+      {
+        "title": "etcd LICENSE (GitHub)",
+        "url": "https://github.com/etcd-io/etcd/blob/main/LICENSE",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The homepage does not name the license; the software license is confirmed from the repository LICENSE file."
+  },
+  "profile_url": "https://databaseradar.com/databases/etcd/"
+}

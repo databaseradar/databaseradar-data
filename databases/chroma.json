@@ -1,0 +1,71 @@
+{
+  "slug": "chroma",
+  "name": "Chroma",
+  "aliases": [
+    "ChromaDB",
+    "Chroma DB"
+  ],
+  "company_slug": "chroma",
+  "categories": [
+    "embedded-vector"
+  ],
+  "status": "active",
+  "license": "Apache-2.0",
+  "license_notes": "Open-source engine is Apache 2.0. Chroma Cloud, the commercial serverless service, is being wound down over 60 days (writes disabled 2026-12-07, reads end 2026-12-22, per Chroma's wind-down page) after Replit agreed to acquire Chroma in October 2026; self-hosted Chroma remains Apache 2.0.",
+  "open_source": true,
+  "first_release_year": 2022,
+  "latest_version": "1.5.9",
+  "latest_release_date": "2026-05-05",
+  "deployment": [
+    "embedded",
+    "self-hosted",
+    "managed",
+    "serverless"
+  ],
+  "wire_compatibility": [
+    "http-rest"
+  ],
+  "query_languages": [],
+  "written_in": [
+    "Rust",
+    "Python"
+  ],
+  "website": "https://www.trychroma.com",
+  "github_repo": "https://github.com/chroma-core/chroma",
+  "docs_url": "https://docs.trychroma.com/",
+  "radar_ring": "trial",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "lancedb",
+    "pgvector",
+    "qdrant",
+    "milvus",
+    "weaviate"
+  ],
+  "sources": [
+    "https://github.com/chroma-core/chroma",
+    "https://pypi.org/project/chromadb/",
+    "https://www.trychroma.com/",
+    "https://trychroma.com/project/1.0.0",
+    "https://www.trychroma.com/changelog",
+    "https://www.trychroma.com/cloud-wind-down",
+    "https://en.wikipedia.org/wiki/Chroma_(vector_database)"
+  ],
+  "last_verified": "2026-12-04",
+  "tags": [
+    "serverless"
+  ],
+  "free_access": {
+    "model": "free-tier-permanent",
+    "limits_summary": "Starter plan: $0 per month plus $5 in free credits; 10 databases and 10 team members; no stated caps on storage, writes or queries (billed by usage). Credits generally do not expire. Team plan $250/month.",
+    "sources": [
+      {
+        "title": "Chroma pricing",
+        "url": "https://www.trychroma.com/pricing",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The page calls Chroma open source and links to GitHub but does not state the license or whether self-hosting is free; the cloud plan is the verified free model."
+  },
+  "profile_url": "https://databaseradar.com/databases/chroma/"
+}

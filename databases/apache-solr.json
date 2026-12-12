@@ -1,0 +1,68 @@
+{
+  "slug": "apache-solr",
+  "name": "Apache Solr",
+  "aliases": [
+    "Solr"
+  ],
+  "company_slug": "apache-software-foundation",
+  "categories": [
+    "full-text-search"
+  ],
+  "status": "active",
+  "license": "Apache-2.0",
+  "open_source": true,
+  "first_release_year": 2006,
+  "latest_version": "10.1.0",
+  "latest_release_date": "2026-10-27",
+  "deployment": [
+    "self-hosted",
+    "managed"
+  ],
+  "wire_compatibility": [
+    "http-rest"
+  ],
+  "query_languages": [
+    "Lucene query syntax",
+    "JSON Query DSL",
+    "SQL"
+  ],
+  "written_in": [
+    "Java"
+  ],
+  "website": "https://solr.apache.org",
+  "github_repo": "https://github.com/apache/solr",
+  "docs_url": "https://solr.apache.org/guide/",
+  "wikidata": "Q2858103",
+  "wikipedia": "https://en.wikipedia.org/wiki/Apache_Solr",
+  "radar_ring": "trial",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "elasticsearch",
+    "opensearch",
+    "meilisearch",
+    "algolia"
+  ],
+  "sources": [
+    "https://solr.apache.org/downloads.html",
+    "https://solr.apache.org/news.html",
+    "https://en.wikipedia.org/wiki/Apache_Solr",
+    "https://release-catalog.apache.org/solr/10.1.0/index.html"
+  ],
+  "last_verified": "2026-12-04",
+  "tags": [
+    "vector-search"
+  ],
+  "free_access": {
+    "model": "fully-free-open-source",
+    "limits_summary": "Not applicable (Apache License 2.0 open-source project).",
+    "sources": [
+      {
+        "title": "Apache Solr homepage",
+        "url": "https://solr.apache.org/",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The homepage footer states Licensed under the Apache License, Version 2.0."
+  },
+  "profile_url": "https://databaseradar.com/databases/apache-solr/"
+}

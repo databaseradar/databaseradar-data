@@ -1,0 +1,49 @@
+{
+  "slug": "duckdb-labs",
+  "name": "DuckDB Labs B.V. (DuckLabs)",
+  "org_type": "company",
+  "website": "https://duckdblabs.com",
+  "hq": {
+    "city": "Amsterdam",
+    "region": null,
+    "country": "NL"
+  },
+  "founded_year": 2021,
+  "project_origin_year": 2018,
+  "founders": [
+    {
+      "name": "Hannes Mühleisen",
+      "role": "Co-founder"
+    },
+    {
+      "name": "Mark Raasveldt",
+      "role": "Co-founder"
+    }
+  ],
+  "ownership": "acquired",
+  "parent_company_slug": "amazon-web-services",
+  "products": [
+    "duckdb"
+  ],
+  "funding_notes": "Bootstrapped: the company did not raise venture capital before the Amazon acquisition, whose terms were not disclosed. Its team of more than 30 people stayed in Amsterdam. The Stichting DuckDB Foundation (board: Hannes Mühleisen, Mark Raasveldt, Peter Boncz) holds the IP of DuckDB, DuckLake and Quack. MotherDuck, a separate venture-backed company, offers a DuckDB-based cloud service. The exact closing date is not given in a primary source: DuckLabs says only that it joined AWS in September 2026 (one trade report gives 2026-08-31).",
+  "acquired_by": {
+    "company_slug": "amazon-web-services",
+    "date": "2026-08-26",
+    "status": "completed",
+    "amount_usd": null,
+    "source": "https://ducklabs.com/"
+  },
+  "employees_range": "11-50",
+  "sources": [
+    "https://ducklabs.com/",
+    "https://aws.amazon.com/fr/blogs/big-data/aws-and-ducklabs-building-the-future-of-analytics-together",
+    "https://helpnetsecurity.com/2026/09/02/duckdb-aws-acquisition-open-source",
+    "https://duckdb.foundation/",
+    "https://www.cwi.nl/en/news/cwi-spin-off-company-duckdb-labs-provides-solutions-for-fast-database-analytics/",
+    "https://duckdb.org/2026/08/26/ducklabs-to-join-aws",
+    "https://aws.amazon.com/blogs/big-data/aws-and-ducklabs-building-the-future-of-analytics-together/",
+    "https://duckdb.org/history"
+  ],
+  "last_verified": "2026-12-03",
+  "profile_url": "https://databaseradar.com/companies/duckdb-labs/"
+}

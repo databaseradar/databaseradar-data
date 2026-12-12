@@ -1,0 +1,70 @@
+{
+  "slug": "neon",
+  "name": "Neon",
+  "aliases": [
+    "Neon Postgres"
+  ],
+  "company_slug": "databricks",
+  "categories": [
+    "relational-oltp"
+  ],
+  "status": "active",
+  "license": "Apache-2.0",
+  "license_notes": "The Neon storage engine and modified Postgres are open source under Apache-2.0; the hosted control plane is proprietary. Databricks agreed to acquire Neon in May 2025 for a reported amount of about 1 billion USD.",
+  "open_source": true,
+  "first_release_year": 2022,
+  "latest_version": "rolling",
+  "latest_release_date": null,
+  "deployment": [
+    "managed",
+    "serverless"
+  ],
+  "wire_compatibility": [
+    "postgres",
+    "http-rest"
+  ],
+  "query_languages": [
+    "SQL",
+    "PL/pgSQL"
+  ],
+  "written_in": [
+    "Rust",
+    "C"
+  ],
+  "website": "https://neon.com",
+  "github_repo": "https://github.com/neondatabase/neon",
+  "docs_url": "https://neon.com/docs/introduction",
+  "radar_ring": "trial",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "supabase",
+    "amazon-aurora",
+    "planetscale",
+    "cockroachdb",
+    "azure-sql-database"
+  ],
+  "sources": [
+    "https://neon.com/docs/introduction",
+    "https://neon.com/docs/introduction/neon-and-lakebase",
+    "https://github.com/neondatabase/neon",
+    "https://www.databricks.com/company/newsroom/press-releases/databricks-agrees-acquire-neon-help-developers-deliver-ai-systems",
+    "https://www.databricks.com/blog/databricks-neon"
+  ],
+  "last_verified": "2026-12-03",
+  "tags": [
+    "serverless"
+  ],
+  "free_access": {
+    "model": "free-tier-permanent",
+    "limits_summary": "Free plan (permanent, not a trial): 100 CU-hours per project; autoscale up to 2 CU (8 GB RAM); 1 GB storage per project with 20 GB total cap across projects; 100 projects, 10 branches per project; 5 GB public egress per project; 1 manual snapshot; 60k MAU auth per project; 5 GB object storage per project.",
+    "sources": [
+      {
+        "title": "Neon pricing",
+        "url": "https://neon.com/pricing",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "Compute scales to zero after 5 minutes of inactivity. When limits are hit, compute is suspended until the next billing period and writes are blocked when storage is exceeded."
+  },
+  "profile_url": "https://databaseradar.com/databases/neon/"
+}

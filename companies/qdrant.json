@@ -1,0 +1,85 @@
+{
+  "slug": "qdrant",
+  "name": "Qdrant",
+  "org_type": "company",
+  "website": "https://qdrant.tech",
+  "hq": {
+    "city": "Berlin",
+    "region": null,
+    "country": "DE"
+  },
+  "offices": [
+    "New York, US"
+  ],
+  "founded_year": 2021,
+  "founders": [
+    {
+      "name": "André Zayarni",
+      "role": "Co-founder & CEO"
+    },
+    {
+      "name": "Andrey Vasnetsov",
+      "role": "Co-founder & CTO"
+    }
+  ],
+  "ownership": "private",
+  "products": [
+    "qdrant"
+  ],
+  "funding_total_usd": 85500000,
+  "funding_notes": "Computed as the sum of disclosed USD rounds (Seed $7.5M, Series A $28M, Series B $50M). A 2022 pre-seed of about EUR 2M (roughly $2.2M, per TechCrunch) is excluded from the total because it was reported in euros without an exact date. The company has not disclosed a valuation.",
+  "funding_rounds": [
+    {
+      "date": "2026-03-12",
+      "round": "Series B",
+      "amount_usd": 50000000,
+      "lead_investors": [
+        "AVP"
+      ],
+      "investors": [
+        "Bosch Ventures",
+        "Unusual Ventures",
+        "Spark Capital",
+        "42CAP"
+      ],
+      "source": "https://www.businesswire.com/news/home/20260312313902/en/Qdrant-Raises-%2450-Million-Series-B-to-Define-Composable-Vector-Search-as-Core-Infrastructure-for-Production-AI"
+    },
+    {
+      "date": "2024-01-23",
+      "round": "Series A",
+      "amount_usd": 28000000,
+      "lead_investors": [
+        "Spark Capital"
+      ],
+      "investors": [
+        "Unusual Ventures",
+        "42CAP"
+      ],
+      "source": "https://qdrant.tech/blog/series-a-funding-round/"
+    },
+    {
+      "date": "2023-04-19",
+      "round": "Seed",
+      "amount_usd": 7500000,
+      "lead_investors": [
+        "Unusual Ventures"
+      ],
+      "investors": [
+        "42CAP",
+        "IBB Ventures"
+      ],
+      "source": "https://qdrant.tech/blog/seed-round/"
+    }
+  ],
+  "employees_range": "51-200",
+  "sources": [
+    "https://qdrant.tech/about-us/",
+    "https://www.businesswire.com/news/home/20260312313902/en/Qdrant-Raises-%2450-Million-Series-B-to-Define-Composable-Vector-Search-as-Core-Infrastructure-for-Production-AI",
+    "https://qdrant.tech/blog/series-a-funding-round/",
+    "https://qdrant.tech/blog/seed-round/",
+    "https://techcrunch.com/2023/04/19/qdrant-an-open-source-vector-database-startup-wants-to-help-ai-developers-leverage-unstructured-data/",
+    "https://techcrunch.com/2024/01/23/qdrant-open-source-vector-database/"
+  ],
+  "last_verified": "2026-12-03",
+  "profile_url": "https://databaseradar.com/companies/qdrant/"
+}

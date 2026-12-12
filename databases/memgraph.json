@@ -1,0 +1,63 @@
+{
+  "slug": "memgraph",
+  "name": "Memgraph",
+  "company_slug": "memgraph",
+  "categories": [
+    "property-graph"
+  ],
+  "status": "active",
+  "license": "BUSL-1.1",
+  "license_notes": "Community edition source code is under the Business Source License 1.1, which is not OSI-approved; enterprise features (for example high availability coordination, FIPS mode and the cross_database module) require the proprietary Memgraph Enterprise License. The Business Source License 1.1 text that Memgraph publishes for Memgraph Community Edition version 2.0 sets a Change Date of 2030-09-10, when that version converts to the Apache License, Version 2.0.",
+  "open_source": false,
+  "first_release_year": 2017,
+  "latest_version": "3.14.0",
+  "latest_release_date": "2026-10-21",
+  "deployment": [
+    "self-hosted",
+    "managed"
+  ],
+  "wire_compatibility": [
+    "bolt"
+  ],
+  "query_languages": [
+    "Cypher"
+  ],
+  "written_in": [
+    "C++"
+  ],
+  "website": "https://memgraph.com",
+  "github_repo": "https://github.com/memgraph/memgraph",
+  "docs_url": "https://memgraph.com/docs",
+  "wikidata": "Q140897550",
+  "radar_ring": "trial",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "neo4j",
+    "amazon-neptune",
+    "nebulagraph",
+    "arangodb"
+  ],
+  "sources": [
+    "https://github.com/memgraph/memgraph",
+    "https://memgraph.com/docs/release-notes",
+    "https://memgraph.com/release-notes",
+    "https://memgraph.com/blog/memgraph-launch",
+    "https://memgraph.com/blog/announcing-memgraph-1-0-enterprise-ready-real-time-graph-database",
+    "https://db-engines.com/en/system/Memgraph",
+    "https://raw.githubusercontent.com/memgraph/memgraph/master/licenses/BSL.txt"
+  ],
+  "last_verified": "2026-12-03",
+  "free_access": {
+    "model": "fully-free-open-source",
+    "limits_summary": "Community Edition: free, forever, open source; no usage limits stated. Cloud has a start-free-trial option with no stated expiry; Enterprise has a 30-day trial.",
+    "sources": [
+      {
+        "title": "Memgraph pricing",
+        "url": "https://memgraph.com/pricing",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The Community Edition license is not named on the page. Ongoing cloud free use is unclear from the page."
+  },
+  "profile_url": "https://databaseradar.com/databases/memgraph/"
+}

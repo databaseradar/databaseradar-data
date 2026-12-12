@@ -1,0 +1,72 @@
+{
+  "slug": "motherduck",
+  "name": "MotherDuck",
+  "org_type": "company",
+  "website": "https://motherduck.com",
+  "hq": {
+    "city": "Seattle",
+    "region": "WA",
+    "country": "US"
+  },
+  "founded_year": 2022,
+  "founders": [
+    {
+      "name": "Jordan Tigani",
+      "role": "Co-founder & CEO"
+    },
+    {
+      "name": "Ryan Boyd",
+      "role": "Co-founder"
+    }
+  ],
+  "ownership": "private",
+  "products": [
+    "motherduck"
+  ],
+  "funding_total_usd": 100000000,
+  "funding_notes": "Reported total of $100M after the September 2023 Series B. The November 2022 announcement covered $47.5M across seed (led by Redpoint) and Series A (led by Andreessen Horowitz) at a $175M post-money valuation, recorded here as one entry because the split was not disclosed. DuckDB Labs is a shareholder.",
+  "funding_rounds": [
+    {
+      "date": "2023-09-20",
+      "round": "Series B",
+      "amount_usd": 52500000,
+      "valuation_usd": 400000000,
+      "lead_investors": [
+        "Felicis"
+      ],
+      "investors": [
+        "Andreessen Horowitz",
+        "Madrona Venture Group",
+        "Amplify Partners",
+        "Altimeter",
+        "Redpoint",
+        "Zero Prime"
+      ],
+      "source": "https://www.geekwire.com/2023/seattle-startup-motherduck-raises-52-5m-at-a-400m-valuation-to-fuel-duckdb-analytics-platform/"
+    },
+    {
+      "date": "2022-11-15",
+      "round": "Series A",
+      "amount_usd": 47500000,
+      "valuation_usd": 175000000,
+      "lead_investors": [
+        "Andreessen Horowitz",
+        "Redpoint"
+      ],
+      "investors": [
+        "Madrona Venture Group",
+        "Amplify Partners",
+        "Altimeter"
+      ],
+      "source": "https://techcrunch.com/2022/11/15/motherduck-secures-investment-from-andreessen-horowitz-to-commercialize-duckdb"
+    }
+  ],
+  "sources": [
+    "https://www.geekwire.com/2023/seattle-startup-motherduck-raises-52-5m-at-a-400m-valuation-to-fuel-duckdb-analytics-platform/",
+    "https://techcrunch.com/2022/11/15/motherduck-secures-investment-from-andreessen-horowitz-to-commercialize-duckdb",
+    "https://en.wikipedia.org/wiki/MotherDuck",
+    "https://motherduck.com/pricing/"
+  ],
+  "last_verified": "2026-12-11",
+  "profile_url": "https://databaseradar.com/companies/motherduck/"
+}

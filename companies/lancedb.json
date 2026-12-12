@@ -1,0 +1,94 @@
+{
+  "slug": "lancedb",
+  "name": "LanceDB",
+  "org_type": "company",
+  "website": "https://lancedb.com",
+  "hq": {
+    "city": "San Francisco",
+    "region": "CA",
+    "country": "US"
+  },
+  "founded_year": 2022,
+  "founders": [
+    {
+      "name": "Chang She",
+      "role": "Co-founder & CEO"
+    },
+    {
+      "name": "Lei Xu",
+      "role": "Co-founder"
+    }
+  ],
+  "ownership": "private",
+  "products": [
+    "lancedb"
+  ],
+  "funding_total_usd": 98500000,
+  "funding_notes": "SiliconANGLE reported $98.5M raised in total after the Series B. That figure includes about $3M raised before the $8M seed: TechCrunch reported $11M total at the seed. Y Combinator W22 batch.",
+  "funding_rounds": [
+    {
+      "date": "2026-11-17",
+      "round": "Series B",
+      "amount_usd": 57500000,
+      "lead_investors": [
+        "Bessemer Venture Partners",
+        "Innovation Endeavors"
+      ],
+      "investors": [
+        "Theory Ventures",
+        "Dimension",
+        "Swift Ventures",
+        "CRV",
+        "Y Combinator"
+      ],
+      "source": "https://siliconangle.com/?p=854396"
+    },
+    {
+      "date": "2025-06-24",
+      "round": "Series A",
+      "amount_usd": 30000000,
+      "lead_investors": [
+        "Theory Ventures"
+      ],
+      "investors": [
+        "CRV",
+        "Y Combinator",
+        "Databricks Ventures",
+        "Runway"
+      ],
+      "source": "https://wkzo.com/?p=808297"
+    },
+    {
+      "date": "2024-05-15",
+      "round": "Seed",
+      "amount_usd": 30000000,
+      "lead_investors": [
+        "CRV",
+        "Essence VC",
+        "Swift Ventures"
+      ],
+      "investors": [],
+      "source": "https://techcrunch.com/2024/05/15/lancedb-which-counts-midjourney-as-a-customer-is-building-databases-for-multimodal-ai"
+    },
+    {
+      "date": "2024-05-15",
+      "round": "Seed",
+      "amount_usd": 8000000,
+      "lead_investors": [
+        "CRV",
+        "Essence VC",
+        "Swift Ventures"
+      ],
+      "source": "https://techcrunch.com/2024/05/15/lancedb-which-counts-midjourney-as-a-customer-is-building-databases-for-multimodal-ai"
+    }
+  ],
+  "sources": [
+    "https://lancedb.com/blog/series-a-funding",
+    "https://siliconangle.com/?p=854396",
+    "https://wkzo.com/?p=808297",
+    "https://techcrunch.com/2024/05/15/lancedb-which-counts-midjourney-as-a-customer-is-building-databases-for-multimodal-ai",
+    "https://www.ycombinator.com/companies/lancedb"
+  ],
+  "last_verified": "2026-12-03",
+  "profile_url": "https://databaseradar.com/companies/lancedb/"
+}

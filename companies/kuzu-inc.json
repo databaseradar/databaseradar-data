@@ -1,0 +1,51 @@
+{
+  "slug": "kuzu-inc",
+  "name": "Kùzu Inc.",
+  "org_type": "company",
+  "website": "https://kuzudb.github.io/docs",
+  "hq": {
+    "city": "Waterloo",
+    "region": "ON",
+    "country": "CA"
+  },
+  "founded_year": 2023,
+  "founders": [
+    {
+      "name": "Semih Salihoğlu",
+      "role": "Co-founder & CEO"
+    },
+    {
+      "name": "Ziyi Chen",
+      "role": "Co-founder"
+    },
+    {
+      "name": "Xiyang Feng",
+      "role": "Co-founder"
+    },
+    {
+      "name": "Guodong Jin",
+      "role": "Co-founder"
+    },
+    {
+      "name": "Chang Liu",
+      "role": "Co-founder"
+    }
+  ],
+  "ownership": "acquired",
+  "parent_company_slug": "apple",
+  "products": [
+    "kuzu"
+  ],
+  "acquired_by": {
+    "company_slug": "apple",
+    "date": "2025-10",
+    "amount_usd": null,
+    "source": "https://cs.uwaterloo.ca/news/waterloo-based-graph-database-start-up-kuzu-acquired-apple"
+  },
+  "sources": [
+    "https://cs.uwaterloo.ca/news/waterloo-based-graph-database-start-up-kuzu-acquired-apple",
+    "https://www.theregister.com/2025/10/14/kuzudb_abandoned/"
+  ],
+  "last_verified": "2026-12-11",
+  "profile_url": "https://databaseradar.com/companies/kuzu-inc/"
+}

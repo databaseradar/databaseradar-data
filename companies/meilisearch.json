@@ -1,0 +1,87 @@
+{
+  "slug": "meilisearch",
+  "name": "Meilisearch",
+  "org_type": "company",
+  "website": "https://www.meilisearch.com",
+  "hq": {
+    "city": "Paris",
+    "region": null,
+    "country": "FR"
+  },
+  "founded_year": 2018,
+  "founders": [
+    {
+      "name": "Quentin de Quelen",
+      "role": "Co-founder & CEO"
+    },
+    {
+      "name": "Clément Renault",
+      "role": "Co-founder"
+    },
+    {
+      "name": "Thomas Payet",
+      "role": "Co-founder"
+    }
+  ],
+  "ownership": "private",
+  "products": [
+    "meilisearch"
+  ],
+  "funding_total_usd": 22000000,
+  "funding_notes": "TechCrunch reported $22M raised in total at the Series A. The first round (August 2020) was EUR 1.5M and is not converted here. No later rounds were found as of December 2026.",
+  "funding_rounds": [
+    {
+      "date": "2022-10-24",
+      "round": "Series A",
+      "amount_usd": 15000000,
+      "lead_investors": [
+        "Felicis"
+      ],
+      "investors": [
+        "CRV",
+        "Mango Capital",
+        "LocalGlobe",
+        "Seedcamp",
+        "Guillermo Rauch"
+      ],
+      "source": "https://www.meilisearch.com/blog/meilisearch-series-a"
+    },
+    {
+      "date": "2022-01-27",
+      "round": "Seed",
+      "amount_usd": 5000000,
+      "lead_investors": [
+        "CRV"
+      ],
+      "investors": [
+        "Mango Capital",
+        "Guillermo Rauch",
+        "LocalGlobe",
+        "Seedcamp"
+      ],
+      "source": "https://meilisearch.com/blog/meilisearch-raised-5meu-seed-fundraising"
+    },
+    {
+      "date": "2020-08-10",
+      "round": "Seed",
+      "amount_usd": null,
+      "lead_investors": [
+        "LocalGlobe"
+      ],
+      "investors": [
+        "Seedcamp",
+        "Kima Ventures",
+        "Tiny.vc"
+      ],
+      "source": "https://meilisearch.com/blog/meili-fundraise"
+    }
+  ],
+  "sources": [
+    "https://www.meilisearch.com/blog/meilisearch-series-a",
+    "https://techcrunch.com/?p=2419611",
+    "https://meilisearch.com/blog/meilisearch-raised-5meu-seed-fundraising",
+    "https://meilisearch.com/blog/meili-fundraise"
+  ],
+  "last_verified": "2026-12-03",
+  "profile_url": "https://databaseradar.com/companies/meilisearch/"
+}

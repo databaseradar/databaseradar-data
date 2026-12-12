@@ -1,0 +1,61 @@
+{
+  "slug": "ravendb",
+  "name": "RavenDB",
+  "aliases": [
+    "Raven DB",
+    "Rhino DivanDB"
+  ],
+  "company_slug": "ravendb-ltd",
+  "categories": [
+    "json-document"
+  ],
+  "tags": [
+    "vector-search"
+  ],
+  "status": "active",
+  "license": "AGPL-3.0-only",
+  "license_notes": "Server software is available under AGPLv3, or under a commercial EULA while a paid license key is active; client libraries are MIT. Free developer and community licenses are offered, and RavenDB Cloud is a commercial managed service.",
+  "open_source": true,
+  "first_release_year": 2010,
+  "latest_version": "7.2.11",
+  "latest_release_date": "2026-12-08",
+  "deployment": [
+    "self-hosted",
+    "managed"
+  ],
+  "wire_compatibility": [
+    "http-rest"
+  ],
+  "query_languages": [
+    "RQL",
+    "LINQ"
+  ],
+  "written_in": [
+    "C#"
+  ],
+  "website": "https://ravendb.net",
+  "github_repo": "https://github.com/ravendb/ravendb",
+  "docs_url": "https://docs.ravendb.net/",
+  "alternatives": [
+    "mongodb",
+    "couchbase",
+    "apache-couchdb",
+    "azure-cosmos-db",
+    "amazon-documentdb"
+  ],
+  "sources": [
+    "https://github.com/ravendb/ravendb",
+    "https://github.com/ravendb/ravendb/blob/v7.2/LICENSE.txt",
+    "https://docs.ravendb.net/7.2/whats-new",
+    "https://ravendb.net/download",
+    "https://en.wikipedia.org/wiki/RavenDB",
+    "https://docs.ravendb.net/7.2/server/ongoing-tasks/etl/basics",
+    "https://docs.ravendb.net/7.2/indexes/stale-indexes",
+    "https://docs.ravendb.net/7.2/client-api/session/cluster-transaction/overview",
+    "https://docs.ravendb.net/7.2/server/clustering/replication/replication-conflicts",
+    "https://docs.ravendb.net/7.2/indexes/creating-and-deploying"
+  ],
+  "last_verified": "2026-12-11",
+  "wikipedia": "https://en.wikipedia.org/wiki/RavenDB",
+  "profile_url": "https://databaseradar.com/databases/ravendb/"
+}

@@ -1,0 +1,106 @@
+{
+  "slug": "hazelcast",
+  "name": "Hazelcast, Inc.",
+  "org_type": "company",
+  "website": "https://hazelcast.com",
+  "hq": {
+    "city": "Palo Alto",
+    "region": "CA",
+    "country": "US"
+  },
+  "founded_year": 2012,
+  "project_origin_year": 2008,
+  "founders": [
+    {
+      "name": "Talip Ozturk",
+      "role": "Co-founder"
+    },
+    {
+      "name": "Fuad Malikov",
+      "role": "Co-founder"
+    },
+    {
+      "name": "Enes Akar",
+      "role": "Co-founder"
+    }
+  ],
+  "ownership": "private",
+  "products": [
+    "hazelcast"
+  ],
+  "funding_total_usd": 63500000,
+  "funding_notes": "Computed from reported figures: $13.5M raised through the 2014 Series B (per the company), plus $21.5M in June 2019 and $28.5M in new money in February 2020, which the company combined into a $50M Series D of equity and debt. The 2020 tranche includes a growth debt facility from Comerica Bank. Earlier seed and Series A amounts were not disclosed separately. No later rounds were found.",
+  "funding_rounds": [
+    {
+      "date": "2020-02-11",
+      "round": "Series D",
+      "amount_usd": 28500000,
+      "lead_investors": [
+        "European Bank for Reconstruction and Development",
+        "DEG"
+      ],
+      "investors": [
+        "C5 Capital",
+        "Bain Capital Ventures",
+        "Earlybird Venture Capital",
+        "Capital One Growth Ventures",
+        "Comerica Bank"
+      ],
+      "source": "https://venturebeat.com/technology/hazelcast-raises-50-million-to-deliver-speedy-in-memory-compute-services"
+    },
+    {
+      "date": "2019-06-18",
+      "round": "Series D",
+      "amount_usd": 21500000,
+      "lead_investors": [
+        "C5 Capital"
+      ],
+      "investors": [
+        "Bain Capital Ventures",
+        "Earlybird Venture Capital",
+        "Capital One Growth Ventures"
+      ],
+      "source": "https://hazelcast.com/press-release/hazelcast-closes-21-5-million-to-advance-in-memory-computing-leadership-bring-system-of-now-to-enterprises/"
+    },
+    {
+      "date": "2014-09-18",
+      "round": "Series B",
+      "amount_usd": 21500000,
+      "lead_investors": [
+        "Earlybird Venture Capital"
+      ],
+      "investors": [
+        "Bain Capital Ventures",
+        "Ali Kutay",
+        "Rod Johnson",
+        "Earlybird Venture Capital",
+        "Capital One Growth Ventures"
+      ],
+      "source": "https://hazelcast.com/press-release/hazelcast-raises-11m/"
+    },
+    {
+      "date": "2014-09-18",
+      "round": "Series B",
+      "amount_usd": 11000000,
+      "lead_investors": [
+        "Earlybird Venture Capital"
+      ],
+      "investors": [
+        "Bain Capital Ventures",
+        "Ali Kutay",
+        "Rod Johnson"
+      ],
+      "source": "https://hazelcast.com/press-release/hazelcast-raises-11m/"
+    }
+  ],
+  "sources": [
+    "https://hazelcast.com/company/",
+    "https://hazelcast.com/privacy/",
+    "https://hazelcast.com/press-release/hazelcast-raises-11m/",
+    "https://hazelcast.com/press-release/hazelcast-closes-21-5-million-to-advance-in-memory-computing-leadership-bring-system-of-now-to-enterprises/",
+    "https://venturebeat.com/technology/hazelcast-raises-50-million-to-deliver-speedy-in-memory-compute-services",
+    "https://en.wikipedia.org/wiki/Hazelcast"
+  ],
+  "last_verified": "2026-12-03",
+  "profile_url": "https://databaseradar.com/companies/hazelcast/"
+}

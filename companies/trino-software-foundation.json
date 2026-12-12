@@ -1,0 +1,39 @@
+{
+  "slug": "trino-software-foundation",
+  "name": "Trino Software Foundation",
+  "org_type": "foundation",
+  "website": "https://trino.io",
+  "hq": {
+    "city": null,
+    "region": null,
+    "country": "US"
+  },
+  "founded_year": 2019,
+  "project_origin_year": 2012,
+  "founders": [
+    {
+      "name": "Martin Traverso",
+      "role": "Co-creator"
+    },
+    {
+      "name": "Dain Sundstrom",
+      "role": "Co-creator"
+    },
+    {
+      "name": "David Phillips",
+      "role": "Co-creator"
+    }
+  ],
+  "ownership": "non-profit",
+  "products": [
+    "trino"
+  ],
+  "funding_notes": "Governance: an independent not-for-profit run by the project's creators and maintainers, separate from the Presto Foundation that Facebook set up at the Linux Foundation in September 2019.",
+  "sources": [
+    "https://trino.io/blog/2020/12/27/announcing-trino",
+    "https://trino.io/blog/2019/01/31/presto-software-foundation-launch",
+    "https://en.wikipedia.org/wiki/Trino_(SQL_query_engine)"
+  ],
+  "last_verified": "2026-12-03",
+  "profile_url": "https://databaseradar.com/companies/trino-software-foundation/"
+}

@@ -1,0 +1,58 @@
+{
+  "slug": "ontotext",
+  "name": "Ontotext",
+  "org_type": "company",
+  "website": "https://www.ontotext.com",
+  "hq": {
+    "city": "Sofia",
+    "region": null,
+    "country": "BG"
+  },
+  "offices": [
+    "Vienna, AT",
+    "New York, US",
+    "Boston, US",
+    "London, GB",
+    "Basel, CH"
+  ],
+  "founded_year": 2000,
+  "founders": [
+    {
+      "name": "Atanas Kiryakov",
+      "role": "Founding CEO; President of Graphwise"
+    }
+  ],
+  "ownership": "private",
+  "products": [
+    "graphdb"
+  ],
+  "funding_notes": "Ontotext (legal name Sirma AI) was a subsidiary of the Bulgarian listed Sirma Group Holding. In 2022 a consortium led by London-based Integral Venture Partners, with PortfoLion Capital Partners (OTP Bank) and Carpathian Partners, took control through a capital increase and a secondary purchase reported at more than EUR 30M. In October 2024 Ontotext merged with Semantic Web Company, and the combined company operates as Graphwise. Graphwise has no record in this catalog yet.",
+  "funding_rounds": [
+    {
+      "date": "2022-05-27",
+      "round": "Growth",
+      "amount_usd": null,
+      "lead_investors": [
+        "Integral Venture Partners"
+      ],
+      "investors": [
+        "PortfoLion Capital Partners",
+        "Carpathian Partners"
+      ],
+      "source": "https://sirma.com/news/integral-venture-partners-acquires-76-percent-of-ontotext.html"
+    }
+  ],
+  "sources": [
+    "https://www.ontotext.com/",
+    "https://graphwise.ai/faq/",
+    "https://www.blocksandfiles.com/ai-ml/2024/10/23/semantic-web-company-and-ontotext-merge-to-form-graphwise/1606180",
+    "https://www.kmworld.com/Articles/News/News/Semantic-Web-Company-and-Ontotext-merge-to-rebrand-as-knowledge-graph-and-AI-powerhouse-Graphwise-166526.aspx",
+    "https://sirma.com/news/integral-venture-partners-acquires-76-percent-of-ontotext.html",
+    "https://www.seenews.com/news/bulgarian-sirma-group-arm-ontotext-eyes-us-expansion-after-integral-led-takeover-787012",
+    "https://en.wikipedia.org/wiki/Ontotext",
+    "https://www.bloorresearch.com/company/ontotext",
+    "https://www.ontotext.com/company/"
+  ],
+  "last_verified": "2026-12-03",
+  "profile_url": "https://databaseradar.com/companies/ontotext/"
+}

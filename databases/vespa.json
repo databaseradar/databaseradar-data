@@ -1,0 +1,76 @@
+{
+  "slug": "vespa",
+  "name": "Vespa",
+  "aliases": [
+    "Vespa.ai",
+    "Vespa Cloud"
+  ],
+  "company_slug": "vespa-ai",
+  "categories": [
+    "full-text-search",
+    "dedicated-vector"
+  ],
+  "tags": [
+    "vector-search",
+    "hybrid-search",
+    "ml-ranking",
+    "real-time"
+  ],
+  "status": "active",
+  "license": "Apache-2.0",
+  "license_notes": "All code in the main repository is Apache License 2.0. Vespa Cloud is a commercial managed service.",
+  "open_source": true,
+  "first_release_year": 2017,
+  "latest_version": "8.797.12",
+  "latest_release_date": "2026-12-03",
+  "deployment": [
+    "self-hosted",
+    "managed"
+  ],
+  "wire_compatibility": [
+    "http-rest"
+  ],
+  "query_languages": [
+    "YQL"
+  ],
+  "written_in": [
+    "Java",
+    "C++"
+  ],
+  "website": "https://vespa.ai/",
+  "github_repo": "https://github.com/vespa-engine/vespa",
+  "docs_url": "https://docs.vespa.ai/",
+  "radar_ring": "trial",
+  "radar_updated": "2026-12-07",
+  "alternatives": [
+    "elasticsearch",
+    "opensearch",
+    "apache-solr",
+    "weaviate",
+    "milvus",
+    "qdrant"
+  ],
+  "sources": [
+    "https://vespa.ai/",
+    "https://docs.vespa.ai/en/features.html",
+    "https://docs.vespa.ai/en/learn/releases.html",
+    "https://raw.githubusercontent.com/vespa-engine/vespa/master/README.md",
+    "https://hub.docker.com/r/vespaengine/vespa/tags",
+    "https://blog.vespa.ai/announcing-our-series-a-funding/",
+    "https://techcrunch.com/2023/11/01/yahoo-spin-out-vespa-lands-31m-investment-from-blossom"
+  ],
+  "last_verified": "2026-12-11",
+  "free_access": {
+    "model": "fully-free-open-source",
+    "limits_summary": "Vespa core engine: Apache 2.0, released as monthly snapshot builds (community support, no SLA). Vespa Cloud: $300 trial credit, no card needed, no time limit; cluster tears down when the credit runs out.",
+    "sources": [
+      {
+        "title": "Vespa pricing",
+        "url": "https://vespa.ai/pricing/",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The open-source release is a monthly snapshot build without a hardened image. Cloud access is covered by the trial credit only."
+  },
+  "profile_url": "https://databaseradar.com/databases/vespa/"
+}

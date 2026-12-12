@@ -1,0 +1,78 @@
+{
+  "slug": "redis",
+  "name": "Redis",
+  "aliases": [
+    "Redis Open Source",
+    "Redis Stack",
+    "Redis Cloud",
+    "Redis Software"
+  ],
+  "company_slug": "redis-ltd",
+  "categories": [
+    "in-memory-kv"
+  ],
+  "status": "active",
+  "license": "AGPL-3.0-only OR SSPL-1.0 OR LicenseRef-RSALv2",
+  "license_notes": "Since Redis 8.0 (May 2025) Redis Open Source is tri-licensed: AGPLv3, RSALv2 or SSPLv1 at the user's choice. Version 7.4 (change announced March 2024) was only RSALv2/SSPLv1; 7.2 and earlier are BSD-3-Clause. The 2024 change prompted the Valkey fork.",
+  "open_source": true,
+  "first_release_year": 2009,
+  "latest_version": "8.12.2",
+  "latest_release_date": "2026-12-08",
+  "deployment": [
+    "self-hosted",
+    "managed"
+  ],
+  "wire_compatibility": [
+    "redis"
+  ],
+  "query_languages": [
+    "Redis commands",
+    "Lua"
+  ],
+  "written_in": [
+    "C"
+  ],
+  "website": "https://redis.io",
+  "github_repo": "https://github.com/redis/redis",
+  "docs_url": "https://redis.io/docs/latest/",
+  "wikidata": "Q2136322",
+  "wikipedia": "https://en.wikipedia.org/wiki/Redis",
+  "radar_ring": "adopt",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "valkey",
+    "memcached",
+    "hazelcast",
+    "aerospike"
+  ],
+  "sources": [
+    "https://raw.githubusercontent.com/redis/redis/8.12.2/00-RELEASENOTES",
+    "https://raw.githubusercontent.com/redis/redis/8.12.1/00-RELEASENOTES",
+    "https://raw.githubusercontent.com/redis/redis/8.12.0/00-RELEASENOTES",
+    "https://raw.githubusercontent.com/redis/redis/3.0/00-RELEASENOTES",
+    "https://redis.io/docs/latest/operate/oss_and_stack/stack-with-enterprise/release-notes/redisce/redisos-8.12-release-notes/",
+    "https://redis.io/docs/latest/operate/oss_and_stack/install/version-mgmt/",
+    "https://raw.githubusercontent.com/redis/redis/unstable/LICENSE.txt",
+    "https://redis.io/blog/redis-8-ga/",
+    "https://redis.io/docs/latest/develop/whats-new/",
+    "https://en.wikipedia.org/wiki/Redis",
+    "https://redis.io/blog/redis-adopts-dual-source-available-licensing/"
+  ],
+  "last_verified": "2026-12-09",
+  "tags": [
+    "vector-search"
+  ],
+  "free_access": {
+    "model": "free-tier-permanent",
+    "limits_summary": "Redis Cloud free plan (always, $0): up to 30 MB, shared cloud deployment, single 30 MB database, best-effort SLA, community support. Pro tier offers a first $200 credit (a credit offer, not a free plan).",
+    "sources": [
+      {
+        "title": "Redis pricing",
+        "url": "https://redis.io/pricing/",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The page does not say whether Redis open-source self-hosting is free or name its license. Redis 8 licensing is not confirmed here."
+  },
+  "profile_url": "https://databaseradar.com/databases/redis/"
+}

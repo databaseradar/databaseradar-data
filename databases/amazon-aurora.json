@@ -1,0 +1,73 @@
+{
+  "slug": "amazon-aurora",
+  "name": "Amazon Aurora",
+  "aliases": [
+    "Aurora",
+    "Aurora MySQL",
+    "Aurora PostgreSQL"
+  ],
+  "company_slug": "amazon-web-services",
+  "categories": [
+    "relational-oltp"
+  ],
+  "status": "active",
+  "license": "LicenseRef-Proprietary",
+  "open_source": false,
+  "first_release_year": 2015,
+  "latest_version": "rolling",
+  "latest_release_date": null,
+  "deployment": [
+    "managed",
+    "serverless"
+  ],
+  "wire_compatibility": [
+    "mysql",
+    "postgres"
+  ],
+  "query_languages": [
+    "SQL",
+    "PL/pgSQL"
+  ],
+  "written_in": [],
+  "website": "https://aws.amazon.com/rds/aurora/",
+  "docs_url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/",
+  "wikidata": "Q18754151",
+  "wikipedia": "https://en.wikipedia.org/wiki/Amazon_Aurora",
+  "radar_ring": "adopt",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "azure-sql-database",
+    "neon",
+    "planetscale",
+    "amazon-aurora-dsql",
+    "cockroachdb",
+    "postgresql"
+  ],
+  "sources": [
+    "https://aws.amazon.com/blogs/aws/celebrating-10-years-of-amazon-aurora-innovation",
+    "https://aws.amazon.com/about-aws/whats-new/2015/07/amazon-aurora-mysql-compatible-database-now-generally-available",
+    "https://press.aboutamazon.com/2014/11/amazon-web-services-announces-amazon-aurora",
+    "https://aws.amazon.com/about-aws/whats-new/2024/11/amazon-aurora-serverless-v2-scaling-zero-capacity",
+    "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-serverless-v2-auto-pause.html",
+    "https://aws.amazon.com/blogs/aws/amazon-aurora-backtrack-turn-back-time",
+    "https://aws.amazon.com/about-aws/whats-new/2018/11/announcing-amazon-aurora-global-database"
+  ],
+  "last_verified": "2026-12-03",
+  "tags": [
+    "serverless",
+    "cloud-native"
+  ],
+  "free_access": {
+    "model": "free-credits",
+    "limits_summary": "Aurora PostgreSQL Serverless free plan: up to 4 ACUs and 1 GiB storage per cluster (duration not stated). Sign-up credits: $100 plus an additional $100 (total $200) for up to 12 months. Data API: one million requests/month for the first year.",
+    "sources": [
+      {
+        "title": "Amazon Aurora pricing",
+        "url": "https://aws.amazon.com/rds/aurora/pricing/",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "Provisioned Aurora instances have no free monthly amount on this page. The free plan's duration is not stated, so the credit-based class is used."
+  },
+  "profile_url": "https://databaseradar.com/databases/amazon-aurora/"
+}

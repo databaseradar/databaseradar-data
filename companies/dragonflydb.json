@@ -1,0 +1,61 @@
+{
+  "slug": "dragonflydb",
+  "name": "DragonflyDB Ltd.",
+  "org_type": "company",
+  "website": "https://www.dragonflydb.io",
+  "hq": {
+    "city": "Tel Aviv",
+    "region": null,
+    "country": "IL"
+  },
+  "offices": [
+    "San Francisco, US"
+  ],
+  "founded_year": 2022,
+  "founders": [
+    {
+      "name": "Oded Poncz",
+      "role": "Co-founder & CEO"
+    },
+    {
+      "name": "Roman Gershman",
+      "role": "Co-founder"
+    }
+  ],
+  "ownership": "private",
+  "products": [
+    "dragonfly"
+  ],
+  "funding_total_usd": 21000000,
+  "funding_notes": "Reported total: the March 2023 announcement gives $21M across a seed round led by Redpoint and a Series A led by Quiet Capital, without splitting the amount between rounds. No later round has been publicly announced as of December 2026.",
+  "funding_rounds": [
+    {
+      "date": "2023-03-21",
+      "round": "Series A",
+      "amount_usd": null,
+      "lead_investors": [
+        "Quiet Capital"
+      ],
+      "source": "https://www.businesswire.com/news/home/20230321005067/en/5408812/DragonflyDB-Announces-21m-in-New-Funding-and-General-Availability"
+    },
+    {
+      "date": "2023-03-21",
+      "round": "Seed",
+      "amount_usd": null,
+      "lead_investors": [
+        "Redpoint Ventures"
+      ],
+      "source": "https://www.businesswire.com/news/home/20230321005067/en/5408812/DragonflyDB-Announces-21m-in-New-Funding-and-General-Availability"
+    }
+  ],
+  "sources": [
+    "https://www.dragonflydb.io/blog/2022-recap",
+    "https://www.businesswire.com/news/home/20230321005067/en/5408812/DragonflyDB-Announces-21m-in-New-Funding-and-General-Availability",
+    "https://techcrunch.com/2023/03/21/dragonfly-a-database-startup-developing-a-drop-in-replacement-for-redis-raises-21m",
+    "https://github.com/dragonflydb/dragonfly",
+    "https://www.dragonflydb.io/docs/cloud",
+    "https://www.dragonflydb.io/docs/about/license"
+  ],
+  "last_verified": "2026-12-07",
+  "profile_url": "https://databaseradar.com/companies/dragonflydb/"
+}

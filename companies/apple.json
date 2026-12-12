@@ -1,0 +1,42 @@
+{
+  "slug": "apple",
+  "name": "Apple Inc.",
+  "org_type": "company",
+  "website": "https://www.apple.com",
+  "hq": {
+    "city": "Cupertino",
+    "region": "CA",
+    "country": "US"
+  },
+  "founded_year": 1976,
+  "ownership": "public",
+  "ticker": "NASDAQ:AAPL",
+  "products": [
+    "foundationdb"
+  ],
+  "acquisitions": [
+    {
+      "date": "2015-03-24",
+      "target_name": "FoundationDB",
+      "summary": "Bought the startup behind the FoundationDB transactional key-value store, which Apple later open-sourced in 2018.",
+      "amount_usd": null,
+      "source": "https://siliconangle.com/blog/2015/03/24/apple-acquires-nosql-database-startup-foundationdb/"
+    },
+    {
+      "date": "2025-10",
+      "target_name": "Kùzu",
+      "summary": "Acquired Kùzu Inc., the Waterloo startup behind the Kùzu embedded graph database; the open-source repository was archived the same month.",
+      "amount_usd": null,
+      "source": "https://cs.uwaterloo.ca/news/waterloo-based-graph-database-start-up-kuzu-acquired-apple"
+    }
+  ],
+  "sources": [
+    "https://www.apple.com",
+    "https://github.com/apple/foundationdb",
+    "https://siliconangle.com/blog/2015/03/24/apple-acquires-nosql-database-startup-foundationdb/",
+    "https://www.macrumors.com/2015/03/24/apple-acquires-foundationdb/",
+    "https://siliconangle.com/blog/2018/04/19/apple-makes-foundationdb-database-open-source/"
+  ],
+  "last_verified": "2026-12-11",
+  "profile_url": "https://databaseradar.com/companies/apple/"
+}

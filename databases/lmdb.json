@@ -1,0 +1,66 @@
+{
+  "slug": "lmdb",
+  "name": "LMDB",
+  "aliases": [
+    "Lightning Memory-Mapped Database",
+    "Symas LMDB",
+    "liblmdb"
+  ],
+  "company_slug": "symas",
+  "categories": [
+    "embedded-kv"
+  ],
+  "tags": [
+    "embedded"
+  ],
+  "status": "active",
+  "license": "OLDAP-2.8",
+  "license_notes": "OpenLDAP Public License 2.8, an OSI-approved permissive license. Developed by Symas within the OpenLDAP Project; the 0.9 maintenance line and the 1.0 series (which adds page-level encryption and checksum support) are released in parallel.",
+  "open_source": true,
+  "first_release_year": 2011,
+  "latest_version": "1.0.3",
+  "latest_release_date": "2026-10-21",
+  "deployment": [
+    "embedded"
+  ],
+  "wire_compatibility": [],
+  "query_languages": [],
+  "written_in": [
+    "C"
+  ],
+  "website": "https://www.symas.com/lmdb",
+  "github_repo": "https://github.com/LMDB/lmdb",
+  "docs_url": "https://www.symas.com/symas-lmdb-tech-info",
+  "wikidata": "Q20725152",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lightning_Memory-Mapped_Database",
+  "radar_ring": "trial",
+  "radar_updated": "2026-12-07",
+  "alternatives": [
+    "rocksdb",
+    "leveldb"
+  ],
+  "sources": [
+    "https://www.symas.com/lmdb",
+    "https://www.symas.com/symas-lmdb-tech-info",
+    "https://lists.openldap.org/hyperkitty/list/openldap-announce@openldap.org/latest",
+    "https://lists.openldap.org/hyperkitty/list/openldap-announce@openldap.org/latest?page=2",
+    "https://lists.openldap.org/hyperkitty/list/openldap-announce@openldap.org/thread/NALMGAVWIBY7YR4RT4JQERKIX72JNTFH/",
+    "https://lists.openldap.org/hyperkitty/list/openldap-announce@openldap.org/thread/MSTQ4QG6TJ7K25GCBOXGCOEHWOHLB3ZH/",
+    "https://nxr.netbsd.org/xref/src/external/bsd/openldap/dist/libraries/liblmdb/LICENSE",
+    "https://www.symas.com/about-symas"
+  ],
+  "last_verified": "2026-12-11",
+  "free_access": {
+    "model": "unknown",
+    "limits_summary": "",
+    "sources": [
+      {
+        "title": "LMDB (Symas)",
+        "url": "https://www.symas.com/lmdb",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The page names no license and does not state whether LMDB is free to use or self-host; it links to an open source licenses page without quoting the terms. Data file lists OLDAP-2.8, not confirmed by this page."
+  },
+  "profile_url": "https://databaseradar.com/databases/lmdb/"
+}

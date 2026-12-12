@@ -1,0 +1,65 @@
+{
+  "slug": "codenotary",
+  "name": "Codenotary, Inc.",
+  "org_type": "company",
+  "website": "https://codenotary.com/",
+  "hq": {
+    "city": "Houston",
+    "region": "TX",
+    "country": "US"
+  },
+  "founded_year": 2018,
+  "founders": [
+    {
+      "name": "Moshe Bar",
+      "role": "Co-founder & CEO"
+    },
+    {
+      "name": "Dennis Zimmer",
+      "role": "Co-founder & CTO"
+    }
+  ],
+  "ownership": "private",
+  "products": [
+    "immudb"
+  ],
+  "funding_total_usd": 40500000,
+  "funding_notes": "Computed: the company reported $24M raised in total as of September 2022 (a $5.5M Series A in July 2020, a $12.5M Series B and a $6M extension), plus $16.5M announced in November 2025 without a named round type or lead investor.",
+  "funding_rounds": [
+    {
+      "date": "2025-11-25",
+      "round": "Undisclosed",
+      "amount_usd": 16500000,
+      "source": "https://www.businesswire.com/news/home/20251125375655/en/"
+    },
+    {
+      "date": "2022-09-06",
+      "round": "Series B",
+      "amount_usd": 6000000,
+      "lead_investors": [
+        "Arrize xTec"
+      ],
+      "source": "https://www.businesswire.com/news/home/20220906005220/en/Supply-Chain-Security-Company-Codenotary-Raises-Additional-Capital-to-Scale-Business-Operations"
+    },
+    {
+      "date": "2022-01-20",
+      "round": "Series B",
+      "amount_usd": 12500000,
+      "investors": [
+        "Bluwat",
+        "Elaia"
+      ],
+      "source": "https://www.businesswire.com/news/home/20220120005099/en/"
+    }
+  ],
+  "sources": [
+    "https://codenotary.com/",
+    "https://www.businesswire.com/news/home/20220120005099/en/",
+    "https://www.businesswire.com/news/home/20220906005220/en/Supply-Chain-Security-Company-Codenotary-Raises-Additional-Capital-to-Scale-Business-Operations",
+    "https://www.businesswire.com/news/home/20251125375655/en/",
+    "https://codenotary.com/blog/codenotary-raises-16m-to-accelerate-global-expansion-of-intelligent-cybersecurity-trust-automation",
+    "https://www.helpnetsecurity.com/2022/01/22/codenotary-funding/"
+  ],
+  "last_verified": "2026-12-07",
+  "profile_url": "https://databaseradar.com/companies/codenotary/"
+}

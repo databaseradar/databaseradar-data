@@ -1,0 +1,117 @@
+{
+  "slug": "yugabyte",
+  "name": "Yugabyte, Inc.",
+  "org_type": "company",
+  "website": "https://www.yugabyte.com",
+  "hq": {
+    "city": "Sunnyvale",
+    "region": "CA",
+    "country": "US"
+  },
+  "founded_year": 2016,
+  "founders": [
+    {
+      "name": "Kannan Muthukkaruppan",
+      "role": "Co-founder & President"
+    },
+    {
+      "name": "Karthik Ranganathan",
+      "role": "Co-founder & CTO"
+    },
+    {
+      "name": "Mikhail Bautin",
+      "role": "Co-founder & Software Architect"
+    }
+  ],
+  "ownership": "private",
+  "products": [
+    "yugabytedb"
+  ],
+  "funding_total_usd": 290000000,
+  "funding_notes": "The company reported more than $290M raised in total at the Series C. That matches the sum of disclosed rounds ($8M, $16M, $30M, $48M, $188M). The 2016 round is sourced only from Wikipedia. The 2018 round was not given a series label in press coverage. No new rounds were found through December 2026. In April 2026 it announced a strategic collaboration agreement with AWS.",
+  "funding_rounds": [
+    {
+      "date": "2021-10-28",
+      "round": "Series C",
+      "amount_usd": 188000000,
+      "valuation_usd": 1300000000,
+      "lead_investors": [
+        "Sapphire Ventures"
+      ],
+      "investors": [
+        "Alkeon Capital",
+        "Meritech Capital",
+        "Wells Fargo Strategic Capital",
+        "Lightspeed Venture Partners",
+        "8VC",
+        "Dell Technologies Capital",
+        "Wipro Ventures"
+      ],
+      "source": "https://www.yugabyte.com/blog/yugabyte-raises-188-million-series-c-to-make-distributed-sql-ubiquitous/"
+    },
+    {
+      "date": "2021-03-03",
+      "round": "Series B",
+      "amount_usd": 48000000,
+      "lead_investors": [
+        "Lightspeed Venture Partners"
+      ],
+      "investors": [
+        "Greenspring Associates",
+        "Dell Technologies Capital",
+        "Wipro Ventures",
+        "8VC"
+      ],
+      "source": "https://yourstory.com/2021/03/yugabyte-raises-48-million-funding-lightspeed-venture-partners/amp"
+    },
+    {
+      "date": "2020-06-09",
+      "round": "Series B",
+      "amount_usd": 30000000,
+      "lead_investors": [
+        "8VC"
+      ],
+      "investors": [
+        "Wipro Ventures",
+        "Lightspeed Venture Partners",
+        "Dell Technologies Capital"
+      ],
+      "source": "https://www.yugabyte.com/blog/yugabyte-raises-30-million-series-b/"
+    },
+    {
+      "date": "2018-06-12",
+      "round": "Undisclosed",
+      "amount_usd": 16000000,
+      "lead_investors": [
+        "Dell Technologies Capital",
+        "Lightspeed Venture Partners"
+      ],
+      "source": "https://techcrunch.com/2018/06/12/yugabytes-new-database-software-rakes-in-16-million-so-developers-can-move-to-any-cloud"
+    },
+    {
+      "date": "2016-02-10",
+      "round": "Series A",
+      "amount_usd": 8000000,
+      "lead_investors": [
+        "Lightspeed Venture Partners"
+      ],
+      "investors": [
+        "Jeff Rothschild"
+      ],
+      "source": "https://en.wikipedia.org/wiki/YugabyteDB"
+    }
+  ],
+  "sources": [
+    "https://www.yugabyte.com/blog/yugabyte-raises-188-million-series-c-to-make-distributed-sql-ubiquitous/",
+    "https://www.businesswire.com/news/home/20211028005349/en",
+    "https://techcrunch.com/2021/10/28/yugabyte-stores-up-188m-more-for-its-open-source-distributed-sql-database-model-now-valued-at-1-3b/amp/",
+    "https://www.yugabyte.com/blog/yugabyte-raises-30-million-series-b/",
+    "https://yourstory.com/2021/03/yugabyte-raises-48-million-funding-lightspeed-venture-partners/amp",
+    "https://techcrunch.com/2018/06/12/yugabytes-new-database-software-rakes-in-16-million-so-developers-can-move-to-any-cloud",
+    "https://www.businesswire.com/news/home/20260422268506/en/Yugabyte-Signs-Strategic-Collaboration-Agreement-with-AWS-to-Deliver-Enterprise-PostgreSQL-Modernization",
+    "https://en.wikipedia.org/wiki/YugabyteDB",
+    "https://yourstory.com/2022/10/from-building-distributed-system-meta-netflix-yugabyte/amp"
+  ],
+  "last_verified": "2026-12-03",
+  "profile_url": "https://databaseradar.com/companies/yugabyte/"
+}

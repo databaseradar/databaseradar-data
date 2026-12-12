@@ -1,0 +1,74 @@
+{
+  "slug": "surrealdb-ltd",
+  "name": "SurrealDB Ltd",
+  "org_type": "company",
+  "website": "https://surrealdb.com",
+  "hq": {
+    "city": "London",
+    "region": null,
+    "country": "GB"
+  },
+  "founded_year": null,
+  "founders": [
+    {
+      "name": "Tobie Morgan Hitchcock",
+      "role": "Co-founder & CEO"
+    },
+    {
+      "name": "Jaime Morgan Hitchcock",
+      "role": "Co-founder"
+    }
+  ],
+  "ownership": "private",
+  "products": [
+    "surrealdb"
+  ],
+  "funding_total_usd": 44000000,
+  "funding_notes": "Reported by the company in February 2026: $44M raised in total, of which $38M is Series A after a $23M extension. Earlier coverage reported a $6M seed round led by FirstMark (January 2023) and a $20M round led by FirstMark and Georgian (June 2024, with $26M raised to date at that point); how the 2024 round splits between round types is not stated.",
+  "funding_rounds": [
+    {
+      "date": "2026-02-18",
+      "round": "Series A",
+      "amount_usd": 23000000,
+      "lead_investors": [],
+      "investors": [
+        "Chalfen Ventures",
+        "Begin Capital",
+        "FirstMark",
+        "Georgian"
+      ],
+      "source": "https://surrealdb.com/blog/surrealdb-raises-23m-series-a-extension-to-power-the-ai-native-database-era"
+    },
+    {
+      "date": "2024-06-18",
+      "round": "Series A",
+      "amount_usd": 20000000,
+      "lead_investors": [
+        "FirstMark",
+        "Georgian"
+      ],
+      "investors": [
+        "Crew Capital",
+        "Alumni Ventures"
+      ],
+      "source": "https://siliconangle.com/2024/06/18/multi-model-database-startup-surrealdb-raises-20m-announces-cloud-beta-access/"
+    },
+    {
+      "date": "2023-01-04",
+      "round": "Seed",
+      "amount_usd": 6000000,
+      "lead_investors": [
+        "FirstMark"
+      ],
+      "source": "https://techcrunch.com/2023/01/04/surrealdb-raises-6m-startup-funding-database-as-a-service"
+    }
+  ],
+  "sources": [
+    "https://surrealdb.com/blog/surrealdb-raises-23m-series-a-extension-to-power-the-ai-native-database-era",
+    "https://siliconangle.com/2024/06/18/multi-model-database-startup-surrealdb-raises-20m-announces-cloud-beta-access/",
+    "https://techcrunch.com/2023/01/04/surrealdb-raises-6m-startup-funding-database-as-a-service",
+    "https://github.com/surrealdb/surrealdb/blob/main/LICENSE"
+  ],
+  "last_verified": "2026-12-11",
+  "profile_url": "https://databaseradar.com/companies/surrealdb-ltd/"
+}

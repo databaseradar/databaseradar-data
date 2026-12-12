@@ -1,0 +1,24 @@
+{
+  "slug": "osgeo",
+  "name": "Open Source Geospatial Foundation (OSGeo)",
+  "org_type": "foundation",
+  "website": "https://www.osgeo.org",
+  "hq": {
+    "city": null,
+    "region": null,
+    "country": "US"
+  },
+  "founded_year": 2006,
+  "ownership": "non-profit",
+  "products": [
+    "postgis"
+  ],
+  "funding_notes": "Governance: elected members and a board of nine directors including the president; membership is drawn from active contributors to foundation projects. Each project such as PostGIS keeps its own project steering committee. Founded in Chicago; it marked its 20th anniversary in February 2026.",
+  "sources": [
+    "https://www.osgeo.org/foundation-news/happy-birthday-osgeo-",
+    "https://lists.osgeo.org/pipermail/announce/2026-February/000665.html",
+    "https://en.wikipedia.org/wiki/Open_Source_Geospatial_Foundation"
+  ],
+  "last_verified": "2026-12-03",
+  "profile_url": "https://databaseradar.com/companies/osgeo/"
+}

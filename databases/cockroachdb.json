@@ -1,0 +1,73 @@
+{
+  "slug": "cockroachdb",
+  "name": "CockroachDB",
+  "aliases": [
+    "CockroachDB Cloud",
+    "CRDB"
+  ],
+  "company_slug": "cockroach-labs",
+  "categories": [
+    "distributed-oltp",
+    "geospatial"
+  ],
+  "status": "active",
+  "license": "LicenseRef-CockroachDB-Software-License",
+  "license_notes": "Since v24.3 (November 2024) all self-hosted builds use the proprietary CockroachDB Software License with a single Enterprise edition; an Enterprise Free tier is offered to companies under USD 10M annual revenue, students and individuals. The Core edition was retired; earlier versions used BSL 1.1 plus the CockroachDB Community License (from 2019) and Apache 2.0 before that. Source code remains publicly viewable.",
+  "open_source": false,
+  "first_release_year": 2017,
+  "latest_version": "26.4.1",
+  "latest_release_date": "2026-11-18",
+  "deployment": [
+    "self-hosted",
+    "managed",
+    "serverless"
+  ],
+  "wire_compatibility": [
+    "postgres"
+  ],
+  "query_languages": [
+    "SQL"
+  ],
+  "written_in": [
+    "Go"
+  ],
+  "website": "https://www.cockroachlabs.com",
+  "github_repo": "https://github.com/cockroachdb/cockroach",
+  "docs_url": "https://www.cockroachlabs.com/docs/",
+  "wikidata": "Q98731903",
+  "wikipedia": "https://en.wikipedia.org/wiki/CockroachDB",
+  "radar_ring": "trial",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "yugabytedb",
+    "google-cloud-spanner",
+    "tidb",
+    "amazon-aurora-dsql",
+    "oceanbase",
+    "postgresql"
+  ],
+  "sources": [
+    "https://www.cockroachlabs.com/docs/releases/v26.4",
+    "https://www.cockroachlabs.com/docs/releases/",
+    "https://www.cockroachlabs.com/blog/enterprise-license-announcement/",
+    "https://github.com/cockroachdb/cockroach"
+  ],
+  "last_verified": "2026-12-04",
+  "tags": [
+    "geo-distributed",
+    "vector-search"
+  ],
+  "free_access": {
+    "model": "free-trial-time-limited",
+    "limits_summary": "New cloud organizations: 30-day free trial with $400 credit, ending after 30 days or when credit is used. Clusters paused afterward with a 30-day grace period before deletion. No ongoing free tier stated.",
+    "sources": [
+      {
+        "title": "CockroachDB pricing",
+        "url": "https://www.cockroachlabs.com/pricing/",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "Community Edition self-hosting is not mentioned on the pricing page, so no self-host open-source claim is recorded."
+  },
+  "profile_url": "https://databaseradar.com/databases/cockroachdb/"
+}

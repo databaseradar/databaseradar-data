@@ -1,0 +1,70 @@
+{
+  "slug": "tdengine",
+  "name": "TDengine",
+  "aliases": [
+    "TDengine TSDB",
+    "TDengine OSS"
+  ],
+  "company_slug": "taosdata",
+  "categories": [
+    "general-tsdb"
+  ],
+  "tags": [
+    "iot",
+    "stream-processing",
+    "cloud-native"
+  ],
+  "status": "active",
+  "license": "AGPL-3.0-only",
+  "license_notes": "The TDengine OSS edition, including clustering, is under AGPL v3. TDengine Enterprise and TDengine Cloud are commercial offerings built on the same code base, and the community and enterprise editions cannot join the same cluster.",
+  "open_source": true,
+  "first_release_year": 2019,
+  "latest_version": "3.4.4.2",
+  "latest_release_date": "2026-11-30",
+  "deployment": [
+    "self-hosted",
+    "managed"
+  ],
+  "wire_compatibility": [
+    "http-rest",
+    "influxdb-line",
+    "prometheus-remote-write"
+  ],
+  "query_languages": [
+    "SQL"
+  ],
+  "written_in": [
+    "C"
+  ],
+  "website": "https://tdengine.com",
+  "github_repo": "https://github.com/taosdata/TDengine",
+  "docs_url": "https://docs.tdengine.com",
+  "alternatives": [
+    "influxdb",
+    "timescaledb",
+    "questdb"
+  ],
+  "sources": [
+    "https://tdengine.com/open-source/",
+    "https://www.github.com/Taosdata/TDengine",
+    "https://whatsnew.fyi/product/tdengine",
+    "https://docs.tdengine.com/release-history/notes/3.4.0.0/",
+    "https://www.github.com/taosdata/TDengine/releases?page=1",
+    "https://docs.tdengine.com/reference/components/taosadapter/",
+    "https://segmentfault.com/a/1190000040052160/en"
+  ],
+  "last_verified": "2026-12-11",
+  "free_access": {
+    "model": "free-tier-permanent",
+    "limits_summary": "TDengine All-in-One self-hosted use is free for fewer than 5,000 tags (the page is inconsistent and also says 'free forever for up to 5,000 tags'). Free-tier deployments have no standard support by default.",
+    "sources": [
+      {
+        "title": "TDengine pricing",
+        "url": "https://tdengine.com/pricing/",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The page names no open-source license (AGPL is in the repository data only). Cloud plans are paid, starting at $970/month for 5,000 tags. No trial expiry stated for the free tier."
+  },
+  "profile_url": "https://databaseradar.com/databases/tdengine/"
+}

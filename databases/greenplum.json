@@ -1,0 +1,68 @@
+{
+  "slug": "greenplum",
+  "name": "Greenplum",
+  "aliases": [
+    "Greenplum Database",
+    "VMware Tanzu Greenplum",
+    "Tanzu Greenplum",
+    "GPDB"
+  ],
+  "company_slug": "broadcom",
+  "categories": [
+    "mpp-warehouse"
+  ],
+  "status": "active",
+  "license": "LicenseRef-Proprietary",
+  "license_notes": "The engine was open source under Apache 2.0 from 2015, but in May 2024 Broadcom archived the public GitHub repository and moved development to closed source. Apache Cloudberry (incubating) is a community fork of the open code.",
+  "open_source": false,
+  "first_release_year": 2005,
+  "latest_version": "7.8.2",
+  "latest_release_date": "2026-06-22",
+  "deployment": [
+    "self-hosted"
+  ],
+  "wire_compatibility": [
+    "postgres"
+  ],
+  "query_languages": [
+    "SQL",
+    "PL/pgSQL"
+  ],
+  "written_in": [
+    "C"
+  ],
+  "website": "https://www.vmware.com/products/app-platform/tanzu-data-intelligence/greenplum",
+  "docs_url": "https://docs.vmware.com/en/VMware-Greenplum/7/greenplum-database/relnotes-release-notes.html",
+  "radar_ring": "hold",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "vertica",
+    "teradata",
+    "netezza",
+    "amazon-redshift",
+    "azure-synapse-analytics"
+  ],
+  "sources": [
+    "https://www.vmware.com/products/app-platform/tanzu-data-intelligence/greenplum",
+    "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/37753",
+    "https://blogs.vmware.com/tanzu/announcing-the-latest-tanzu-greenplum-updates-cloud-like-elasticity-federal-security-and-enhanced-enterprise-analytics/",
+    "https://cloudberry.apache.org/docs/introduction/cloudberry-history",
+    "https://docs.vmware.com/en/VMware-Greenplum/7/greenplum-database/relnotes-release-notes.html",
+    "https://en.wikipedia.org/wiki/Greenplum",
+    "https://en.wikipedia.org/wiki/Pivotal_Software"
+  ],
+  "last_verified": "2026-12-03",
+  "free_access": {
+    "model": "unknown",
+    "limits_summary": "",
+    "sources": [
+      {
+        "title": "Greenplum homepage",
+        "url": "https://greenplum.org/",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The page names no license and does not state whether self-hosting is free. Needs a re-check."
+  },
+  "profile_url": "https://databaseradar.com/databases/greenplum/"
+}

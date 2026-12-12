@@ -1,0 +1,89 @@
+slug,name,org_type,ownership,ticker,parent_company_slug,founded_year,hq_city,hq_country,funding_total_usd,products,website,last_verified,profile_url
+aerospike,"Aerospike, Inc.",company,private,,,2009,Mountain View,US,161000000,aerospike,https://aerospike.com,2026-12-03,https://databaseradar.com/companies/aerospike/
+algolia,Algolia,company,private,,,2012,San Francisco,US,315000000,algolia,https://www.algolia.com,2026-12-03,https://databaseradar.com/companies/algolia/
+amazon-web-services,Amazon Web Services,cloud-provider,subsidiary,,,2006,Seattle,US,,amazon-dynamodb|amazon-redshift|amazon-aurora|amazon-neptune|amazon-aurora-dsql|amazon-documentdb|amazon-elasticache,https://aws.amazon.com,2026-12-03,https://databaseradar.com/companies/amazon-web-services/
+apache-software-foundation,The Apache Software Foundation,foundation,non-profit,,,1999,,US,,apache-cassandra|apache-hive|apache-iceberg|apache-kafka|apache-solr|apache-spark-sql|apache-hbase|apache-impala|apache-couchdb|apache-druid|apache-pinot|apache-pulsar|apache-zookeeper|apache-doris,https://www.apache.org,2026-12-03,https://databaseradar.com/companies/apache-software-foundation/
+apple,Apple Inc.,company,public,NASDAQ:AAPL,,1976,Cupertino,US,,foundationdb,https://www.apple.com,2026-12-11,https://databaseradar.com/companies/apple/
+arangodb,Arango (ArangoDB Inc.),company,private,,,2014,San Francisco,US,47000000,arangodb,https://arango.ai,2026-12-03,https://databaseradar.com/companies/arangodb/
+broadcom,Broadcom Inc.,company,public,NASDAQ:AVGO,,1961,Palo Alto,US,,greenplum,https://www.broadcom.com,2026-12-03,https://databaseradar.com/companies/broadcom/
+chroma,Chroma,company,private,,,2022,San Francisco,US,18000000,chroma,https://www.trychroma.com,2026-12-03,https://databaseradar.com/companies/chroma/
+clickhouse-inc,"ClickHouse, Inc.",company,private,,,2021,San Francisco Bay Area,US,1050000000,clickhouse|chdb,https://clickhouse.com,2026-12-03,https://databaseradar.com/companies/clickhouse-inc/
+cloud-native-computing-foundation,Cloud Native Computing Foundation (CNCF),foundation,non-profit,,linux-foundation,2015,,US,,prometheus|etcd|vitess,https://www.cncf.io,2026-12-03,https://databaseradar.com/companies/cloud-native-computing-foundation/
+cloudflare,"Cloudflare, Inc.",company,public,NYSE:NET,,2009,San Francisco,US,,cloudflare-d1|cloudflare-workers-kv,https://www.cloudflare.com,2026-12-03,https://databaseradar.com/companies/cloudflare/
+cockroach-labs,Cockroach Labs,company,private,,,2015,New York,US,633000000,cockroachdb,https://www.cockroachlabs.com,2026-12-03,https://databaseradar.com/companies/cockroach-labs/
+codenotary,"Codenotary, Inc.",company,private,,,2018,Houston,US,40500000,immudb,https://codenotary.com/,2026-12-07,https://databaseradar.com/companies/codenotary/
+convex-inc,"Convex, Inc.",company,private,,,2021,San Francisco,US,110500000,convex,https://www.convex.dev,2026-12-11,https://databaseradar.com/companies/convex-inc/
+couchbase-inc,"Couchbase, Inc.",company,acquired,,,2011,San Jose,US,,couchbase,https://www.couchbase.com,2026-12-03,https://databaseradar.com/companies/couchbase-inc/
+databricks,"Databricks, Inc.",company,private,,,2013,San Francisco,US,,databricks|neon,https://www.databricks.com,2026-12-03,https://databaseradar.com/companies/databricks/
+dragonflydb,DragonflyDB Ltd.,company,private,,,2022,Tel Aviv,IL,21000000,dragonfly,https://www.dragonflydb.io,2026-12-07,https://databaseradar.com/companies/dragonflydb/
+duckdb-foundation,Stichting DuckDB Foundation,foundation,non-profit,,,2021,Amsterdam,NL,,duckdb,https://duckdb.foundation/,2026-12-03,https://databaseradar.com/companies/duckdb-foundation/
+duckdb-labs,DuckDB Labs B.V. (DuckLabs),company,acquired,,amazon-web-services,2021,Amsterdam,NL,,duckdb,https://duckdblabs.com,2026-12-03,https://databaseradar.com/companies/duckdb-labs/
+elastic,Elastic N.V.,company,public,NYSE:ESTC,,2012,Amsterdam,NL,,elasticsearch,https://www.elastic.co,2026-12-03,https://databaseradar.com/companies/elastic/
+ferretdb-inc,FerretDB Inc.,company,private,,,2021,,US,,ferretdb,https://www.ferretdb.com,2026-12-07,https://databaseradar.com/companies/ferretdb-inc/
+firebird-foundation,Firebird Foundation,foundation,non-profit,,,2002,Prague,CZ,,firebird,https://firebirdsql.org/en/firebird-foundation/,2026-12-03,https://databaseradar.com/companies/firebird-foundation/
+gel-data,Gel Data Inc.,company,defunct,,,,,CA,,gel,https://www.geldata.com,2026-12-11,https://databaseradar.com/companies/gel-data/
+google,Google LLC,cloud-provider,subsidiary,,,1998,Mountain View,US,,google-bigquery|firebase-realtime-database|google-cloud-firestore|google-cloud-spanner|google-cloud-bigtable|leveldb,https://cloud.google.com/products/databases,2026-12-03,https://databaseradar.com/companies/google/
+hazelcast,"Hazelcast, Inc.",company,private,,,2012,Palo Alto,US,63500000,hazelcast,https://hazelcast.com,2026-12-03,https://databaseradar.com/companies/hazelcast/
+hwaci,"Hipp, Wyrick & Company, Inc. (Hwaci)",company,private,,,1992,Charlotte,US,,sqlite,https://hwaci.com,2026-12-03,https://databaseradar.com/companies/hwaci/
+ibm,International Business Machines Corporation (IBM),company,public,NYSE:IBM,,1911,Armonk,US,,ibm-db2|informix|netezza,https://www.ibm.com,2026-12-03,https://databaseradar.com/companies/ibm/
+influxdata,"InfluxData, Inc.",company,private,,,2012,San Francisco,US,171000000,influxdb,https://www.influxdata.com,2026-12-03,https://databaseradar.com/companies/influxdata/
+istari-digital,"Istari Digital, Inc.",company,private,,,,Arlington,US,,dgraph,https://www.istaridigital.com,2026-12-11,https://databaseradar.com/companies/istari-digital/
+kuzu-inc,Kùzu Inc.,company,acquired,,apple,2023,Waterloo,CA,,kuzu,https://kuzudb.github.io/docs,2026-12-11,https://databaseradar.com/companies/kuzu-inc/
+kx,KX,company,acquired,,,1993,New York,US,,kdb,https://kx.com,2026-12-03,https://databaseradar.com/companies/kx/
+lancedb,LanceDB,company,private,,,2022,San Francisco,US,98500000,lancedb,https://lancedb.com,2026-12-03,https://databaseradar.com/companies/lancedb/
+linux-foundation,The Linux Foundation,foundation,non-profit,,,2007,,US,,valkey|delta-lake|starrocks|janusgraph,https://www.linuxfoundation.org,2026-12-03,https://databaseradar.com/companies/linux-foundation/
+mariadb-plc,MariaDB plc,company,acquired,,,2010,Redwood City,US,,mariadb,https://mariadb.com,2026-12-03,https://databaseradar.com/companies/mariadb-plc/
+materialize-inc,"Materialize, Inc.",company,private,,,2019,New York,US,100000000,materialize,https://materialize.com,2026-12-03,https://databaseradar.com/companies/materialize-inc/
+meilisearch,Meilisearch,company,private,,,2018,Paris,FR,22000000,meilisearch,https://www.meilisearch.com,2026-12-03,https://databaseradar.com/companies/meilisearch/
+memgraph,Memgraph Ltd,company,private,,,2016,London,GB,9340000,memgraph,https://memgraph.com,2026-12-03,https://databaseradar.com/companies/memgraph/
+meta,"Meta Platforms, Inc.",company,public,NASDAQ:META,,2004,Menlo Park,US,,rocksdb,https://www.meta.com,2026-12-03,https://databaseradar.com/companies/meta/
+microsoft,Microsoft Corporation,cloud-provider,public,NASDAQ:MSFT,,1975,Redmond,US,,microsoft-sql-server|azure-sql-database|microsoft-access|azure-cosmos-db|azure-synapse-analytics|azure-ai-search|citus,https://www.microsoft.com,2026-12-03,https://databaseradar.com/companies/microsoft/
+mongodb-inc,"MongoDB, Inc.",company,public,NASDAQ:MDB,,2007,New York,US,,mongodb,https://www.mongodb.com,2026-12-03,https://databaseradar.com/companies/mongodb-inc/
+motherduck,MotherDuck,company,private,,,2022,Seattle,US,100000000,motherduck,https://motherduck.com,2026-12-11,https://databaseradar.com/companies/motherduck/
+neo4j-inc,"Neo4j, Inc.",company,private,,,2007,San Mateo,US,485000000,neo4j,https://neo4j.com,2026-12-03,https://databaseradar.com/companies/neo4j-inc/
+objectbox-ltd,ObjectBox Ltd,company,private,,,,,DE,,objectbox,https://objectbox.io,2026-12-11,https://databaseradar.com/companies/objectbox-ltd/
+oceanbase,"OceanBase (Beijing OceanBase Technology Co., Ltd.)",company,private,,,2020,Beijing,CN,,oceanbase,https://en.oceanbase.com,2026-12-03,https://databaseradar.com/companies/oceanbase/
+ontotext,Ontotext,company,private,,,2000,Sofia,BG,,graphdb,https://www.ontotext.com,2026-12-03,https://databaseradar.com/companies/ontotext/
+openlink-software,"OpenLink Software, Inc.",company,private,,,1992,Needham Heights,US,,virtuoso,https://www.openlinksw.com/,2026-12-07,https://databaseradar.com/companies/openlink-software/
+opensearch-software-foundation,OpenSearch Software Foundation,foundation,non-profit,,linux-foundation,2024,,US,,opensearch,https://opensearch.org,2026-12-03,https://databaseradar.com/companies/opensearch-software-foundation/
+opentext,Open Text Corporation (OpenText),company,public,NASDAQ:OTEX,,1991,Waterloo,CA,,,https://www.opentext.com,2026-12-03,https://databaseradar.com/companies/opentext/
+oracle,Oracle Corporation,company,public,NYSE:ORCL,,1977,Austin,US,,oracle-database|mysql,https://www.oracle.com,2026-12-03,https://databaseradar.com/companies/oracle/
+osgeo,Open Source Geospatial Foundation (OSGeo),foundation,non-profit,,,2006,,US,,postgis,https://www.osgeo.org,2026-12-03,https://databaseradar.com/companies/osgeo/
+pinecone-systems,"Pinecone Systems, Inc.",company,private,,,2019,New York,US,138000000,pinecone,https://www.pinecone.io,2026-12-03,https://databaseradar.com/companies/pinecone-systems/
+pingcap,PingCAP,company,private,,,2015,Sunnyvale,US,341600000,tidb,https://www.pingcap.com,2026-12-03,https://databaseradar.com/companies/pingcap/
+planetscale,"PlanetScale, Inc.",company,private,,,2018,San Francisco,US,105000000,planetscale,https://planetscale.com,2026-12-03,https://databaseradar.com/companies/planetscale/
+postgresql-global-development-group,PostgreSQL Global Development Group,community,non-profit,,,1996,,US,,postgresql,https://www.postgresql.org,2026-12-03,https://databaseradar.com/companies/postgresql-global-development-group/
+presto-foundation,Presto Foundation,foundation,non-profit,,linux-foundation,2019,,US,,presto,https://prestodb.io,2026-12-03,https://databaseradar.com/companies/presto-foundation/
+progress-software,Progress Software Corporation,company,public,NASDAQ:PRGS,,,Burlington,US,,marklogic,https://www.progress.com,2026-12-03,https://databaseradar.com/companies/progress-software/
+qdrant,Qdrant,company,private,,,2021,Berlin,DE,85500000,qdrant,https://qdrant.tech,2026-12-03,https://databaseradar.com/companies/qdrant/
+questdb,QuestDB,company,private,,,2019,London,GB,14300000,questdb,https://questdb.com,2026-12-03,https://databaseradar.com/companies/questdb/
+ravendb-ltd,RavenDB Ltd,company,private,,,,,IL,,ravendb,https://ravendb.net,2026-12-11,https://databaseradar.com/companies/ravendb-ltd/
+redis-ltd,Redis Ltd.,company,private,,,2011,San Francisco,US,347000000,redis,https://redis.io,2026-12-03,https://databaseradar.com/companies/redis-ltd/
+redpanda-data,"Redpanda Data, Inc.",company,private,,,2019,San Francisco,US,265500000,redpanda,https://www.redpanda.com,2026-12-07,https://databaseradar.com/companies/redpanda-data/
+risingwave-labs,RisingWave Labs,company,private,,,,San Francisco,US,36000000,risingwave,https://risingwave.com,2026-12-03,https://databaseradar.com/companies/risingwave-labs/
+rocket-software,"Rocket Software, Inc.",company,acquired,,,1990,Waltham,US,,vertica,https://www.rocketsoftware.com,2026-12-03,https://databaseradar.com/companies/rocket-software/
+sap,SAP SE,company,public,NYSE:SAP,,1972,Walldorf,DE,,sap-hana|sap-ase,https://www.sap.com,2026-12-03,https://databaseradar.com/companies/sap/
+scylladb,"ScyllaDB, Inc.",company,private,,,2012,Sunnyvale,US,103000000,scylladb,https://www.scylladb.com,2026-12-03,https://databaseradar.com/companies/scylladb/
+singlestore,"SingleStore, Inc.",company,acquired,,,2011,San Francisco,US,412000000,singlestore,https://www.singlestore.com,2026-12-03,https://databaseradar.com/companies/singlestore/
+snowflake-inc,Snowflake Inc.,company,public,NYSE:SNOW,,2012,Menlo Park,US,,snowflake,https://www.snowflake.com,2026-12-03,https://databaseradar.com/companies/snowflake-inc/
+splunk,Splunk LLC,company,acquired,,,2003,San Francisco,US,,splunk,https://www.splunk.com,2026-12-03,https://databaseradar.com/companies/splunk/
+supabase-inc,"Supabase, Inc.",company,private,,,2020,,SG,1146000000,supabase,https://supabase.com,2026-12-03,https://databaseradar.com/companies/supabase-inc/
+surrealdb-ltd,SurrealDB Ltd,company,private,,,,London,GB,44000000,surrealdb,https://surrealdb.com,2026-12-11,https://databaseradar.com/companies/surrealdb-ltd/
+symas,Symas Corporation,company,private,,,1999,Grand Junction,US,,lmdb,https://www.symas.com,2026-12-07,https://databaseradar.com/companies/symas/
+taosdata,TAOS Data,company,private,,,2017,Beijing,CN,70000000,tdengine,https://tdengine.com,2026-12-07,https://databaseradar.com/companies/taosdata/
+teradata,Teradata Corporation,company,public,NYSE:TDC,,1979,San Diego,US,,teradata,https://www.teradata.com,2026-12-03,https://databaseradar.com/companies/teradata/
+tiger-data,Tiger Data,company,private,,,2015,New York,US,180000000,timescaledb,https://www.tigerdata.com,2026-12-03,https://databaseradar.com/companies/tiger-data/
+tigerbeetle,"TigerBeetle, Inc.",company,private,,,2022,,,30400000,tigerbeetle,https://tigerbeetle.com,2026-12-03,https://databaseradar.com/companies/tigerbeetle/
+tigergraph-inc,"TigerGraph, Inc.",company,private,,,2012,Redwood City,US,170000000,tigergraph,https://www.tigergraph.com,2026-12-11,https://databaseradar.com/companies/tigergraph-inc/
+trino-software-foundation,Trino Software Foundation,foundation,non-profit,,,2019,,US,,trino,https://trino.io,2026-12-03,https://databaseradar.com/companies/trino-software-foundation/
+turbopuffer,turbopuffer,company,private,,,2023,Ottawa,CA,,turbopuffer,https://turbopuffer.com,2026-12-03,https://databaseradar.com/companies/turbopuffer/
+turso,Turso,company,private,,,2021,San Francisco,US,7000000,turso,https://turso.tech,2026-12-03,https://databaseradar.com/companies/turso/
+typesense-inc,"Typesense, Inc.",company,private,,,,Houston,US,,typesense,https://typesense.org,2026-12-11,https://databaseradar.com/companies/typesense-inc/
+upstash,Upstash,company,private,,,2020,,US,11900000,upstash-redis|upstash-vector|upstash-kafka,https://upstash.com,2026-12-07,https://databaseradar.com/companies/upstash/
+vesoft,Vesoft Inc.,company,private,,,2018,Cupertino,US,,nebulagraph,https://www.nebula-graph.io,2026-12-03,https://databaseradar.com/companies/vesoft/
+vespa-ai,Vespa.ai AS,company,private,,,2023,Trondheim,NO,31000000,vespa,https://vespa.ai/,2026-12-07,https://databaseradar.com/companies/vespa-ai/
+victoriametrics,VictoriaMetrics,company,private,,,2018,San Francisco,US,,victoriametrics,https://victoriametrics.com,2026-12-03,https://databaseradar.com/companies/victoriametrics/
+weaviate,Weaviate B.V.,company,private,,,2019,,NL,67700000,weaviate,https://weaviate.io,2026-12-03,https://databaseradar.com/companies/weaviate/
+xata,Xata,company,acquired,,clickhouse-inc,2021,Berlin,DE,35000000,xata,https://xata.io,2026-12-11,https://databaseradar.com/companies/xata/
+yugabyte,"Yugabyte, Inc.",company,private,,,2016,Sunnyvale,US,290000000,yugabytedb,https://www.yugabyte.com,2026-12-03,https://databaseradar.com/companies/yugabyte/
+zilliz,"Zilliz, Inc.",company,private,,,2017,Redwood City,US,113000000,milvus,https://zilliz.com,2026-12-03,https://databaseradar.com/companies/zilliz/

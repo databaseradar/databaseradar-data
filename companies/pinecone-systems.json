@@ -1,0 +1,78 @@
+{
+  "slug": "pinecone-systems",
+  "name": "Pinecone Systems, Inc.",
+  "org_type": "company",
+  "website": "https://www.pinecone.io",
+  "hq": {
+    "city": "New York",
+    "region": "NY",
+    "country": "US"
+  },
+  "offices": [
+    "San Francisco, US",
+    "Tel Aviv, IL"
+  ],
+  "founded_year": 2019,
+  "founders": [
+    {
+      "name": "Edo Liberty",
+      "role": "Founder; CEO until 2025, now Chief Scientist"
+    }
+  ],
+  "ownership": "private",
+  "products": [
+    "pinecone"
+  ],
+  "funding_total_usd": 138000000,
+  "funding_notes": "Pinecone reports $138M raised in total, which matches the sum of the three disclosed rounds (Seed $10M, Series A $28M, Series B $100M). No later round has been announced. In August 2025 The Information reported that the company had held early talks with bankers about a possible sale; no deal has been announced.",
+  "funding_rounds": [
+    {
+      "date": "2023-04-27",
+      "round": "Series B",
+      "amount_usd": 100000000,
+      "valuation_usd": 750000000,
+      "lead_investors": [
+        "Andreessen Horowitz"
+      ],
+      "investors": [
+        "ICONIQ Growth",
+        "Menlo Ventures",
+        "Wing Venture Capital"
+      ],
+      "source": "https://www.pinecone.io/newsroom/pinecone-raises-usd100m-in-series-b-funding-to-provide-long-term-memory-for-ai/"
+    },
+    {
+      "date": "2022-03-29",
+      "round": "Series A",
+      "amount_usd": 28000000,
+      "lead_investors": [
+        "Menlo Ventures"
+      ],
+      "investors": [
+        "Tiger Global",
+        "Wing Venture Capital"
+      ],
+      "source": "https://www.pinecone.io/newsroom/pinecone-announces-usd28m-series-a-financing-to-bring-search-into-ai-age/"
+    },
+    {
+      "date": "2021-01-27",
+      "round": "Seed",
+      "amount_usd": 10000000,
+      "lead_investors": [
+        "Wing Venture Capital"
+      ],
+      "source": "https://www.pinecone.io/newsroom/pinecone-leaves-stealth-with-usd10m-launches-first-serverless-vector-database-for-machine-learning/"
+    }
+  ],
+  "sources": [
+    "https://www.pinecone.io/company/",
+    "https://www.pinecone.io/newsroom/next-chapter/",
+    "https://www.pinecone.io/newsroom/pinecone-raises-usd100m-in-series-b-funding-to-provide-long-term-memory-for-ai/",
+    "https://www.pinecone.io/newsroom/pinecone-announces-usd28m-series-a-financing-to-bring-search-into-ai-age/",
+    "https://www.pinecone.io/newsroom/pinecone-leaves-stealth-with-usd10m-launches-first-serverless-vector-database-for-machine-learning/",
+    "https://techcrunch.com/2023/04/27/pinecone-drops-100m-investment-on-750m-valuation-as-vector-database-demand-grows/",
+    "https://www.calcalistech.com/ctechnews/article/rz31q82b5"
+  ],
+  "last_verified": "2026-12-03",
+  "profile_url": "https://databaseradar.com/companies/pinecone-systems/"
+}

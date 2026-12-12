@@ -1,0 +1,42 @@
+{
+  "slug": "victoriametrics",
+  "name": "VictoriaMetrics",
+  "org_type": "company",
+  "website": "https://victoriametrics.com",
+  "hq": {
+    "city": "San Francisco",
+    "region": "CA",
+    "country": "US"
+  },
+  "founded_year": 2018,
+  "founders": [
+    {
+      "name": "Aliaksandr Valialkin",
+      "role": "Co-founder & CTO"
+    },
+    {
+      "name": "Roman Khavronenko",
+      "role": "Co-founder"
+    },
+    {
+      "name": "Dzmitry Lazerka",
+      "role": "Co-founder"
+    },
+    {
+      "name": "Artem Navoiev",
+      "role": "Co-founder"
+    }
+  ],
+  "ownership": "private",
+  "products": [
+    "victoriametrics"
+  ],
+  "funding_notes": "Bootstrapped. The company has said it was started and grown without external investment. No funding rounds were found as of December 2026.",
+  "sources": [
+    "https://victoriametrics.com/about-us/",
+    "https://www.theregister.com/2023/12/11/victoriametrics_interview/",
+    "https://tech.eu/2024/05/03/how-victoriametrics-open-source-approach-led-to-mass-industry-adoption/"
+  ],
+  "last_verified": "2026-12-03",
+  "profile_url": "https://databaseradar.com/companies/victoriametrics/"
+}

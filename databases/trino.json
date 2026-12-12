@@ -1,0 +1,63 @@
+{
+  "slug": "trino",
+  "name": "Trino",
+  "aliases": [
+    "PrestoSQL"
+  ],
+  "company_slug": "trino-software-foundation",
+  "categories": [
+    "lakehouse-query-engines"
+  ],
+  "status": "active",
+  "license": "Apache-2.0",
+  "license_notes": "Apache-2.0; trademarks and governance held by the Trino Software Foundation.",
+  "open_source": true,
+  "first_release_year": 2020,
+  "latest_version": "484",
+  "latest_release_date": "2026-10-15",
+  "deployment": [
+    "self-hosted",
+    "managed"
+  ],
+  "wire_compatibility": [
+    "http-rest"
+  ],
+  "query_languages": [
+    "SQL"
+  ],
+  "written_in": [
+    "Java"
+  ],
+  "website": "https://trino.io",
+  "github_repo": "https://github.com/trinodb/trino",
+  "docs_url": "https://trino.io/docs/current/",
+  "radar_ring": "adopt",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "presto",
+    "apache-spark-sql",
+    "apache-impala",
+    "apache-hive",
+    "starrocks"
+  ],
+  "sources": [
+    "https://trino.io/docs/current/release.html",
+    "https://trino.io/foundation",
+    "https://trino.io/blog/2020/12/27/announcing-trino.html",
+    "https://github.com/trinodb/trino"
+  ],
+  "last_verified": "2026-12-05",
+  "free_access": {
+    "model": "fully-free-open-source",
+    "limits_summary": "Not applicable (open source under the Apache License 2.0).",
+    "sources": [
+      {
+        "title": "Trino homepage",
+        "url": "https://trino.io/",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The page names the Apache License 2.0 and describes on-premise deployment."
+  },
+  "profile_url": "https://databaseradar.com/databases/trino/"
+}

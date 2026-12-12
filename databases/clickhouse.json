@@ -1,0 +1,72 @@
+{
+  "slug": "clickhouse",
+  "name": "ClickHouse",
+  "aliases": [
+    "ClickHouse Cloud"
+  ],
+  "company_slug": "clickhouse-inc",
+  "categories": [
+    "real-time-olap",
+    "cloud-data-warehouse"
+  ],
+  "status": "active",
+  "license": "Apache-2.0",
+  "license_notes": "Core engine is Apache-2.0. ClickHouse Cloud adds proprietary features such as the SharedMergeTree engine.",
+  "open_source": true,
+  "first_release_year": 2016,
+  "latest_version": "26.11",
+  "latest_release_date": "2026-11-24",
+  "deployment": [
+    "self-hosted",
+    "managed",
+    "serverless"
+  ],
+  "wire_compatibility": [
+    "http-rest",
+    "mysql",
+    "postgres",
+    "grpc",
+    "arrow-flight"
+  ],
+  "query_languages": [
+    "SQL"
+  ],
+  "written_in": [
+    "C++"
+  ],
+  "website": "https://clickhouse.com",
+  "github_repo": "https://github.com/ClickHouse/ClickHouse",
+  "docs_url": "https://clickhouse.com/docs",
+  "wikidata": "Q27825826",
+  "wikipedia": "https://en.wikipedia.org/wiki/ClickHouse",
+  "radar_ring": "adopt",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "apache-druid",
+    "apache-pinot",
+    "starrocks",
+    "duckdb",
+    "snowflake",
+    "google-bigquery"
+  ],
+  "sources": [
+    "https://clickhouse.com/docs/whats-new/changelog",
+    "https://github.com/ClickHouse/ClickHouse",
+    "https://clickhouse.com/docs/interfaces/overview",
+    "https://clickhouse.com"
+  ],
+  "last_verified": "2026-12-03",
+  "free_access": {
+    "model": "fully-free-open-source",
+    "limits_summary": "The open-source distribution is described as forever free. Self-hosting limits are not stated.",
+    "sources": [
+      {
+        "title": "ClickHouse pricing",
+        "url": "https://clickhouse.com/pricing",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "Cloud has a 30-day trial: $300 in credits, ending at 30 days or when credits run out, then pay-as-you-go. No ongoing cloud free tier on the page."
+  },
+  "profile_url": "https://databaseradar.com/databases/clickhouse/"
+}

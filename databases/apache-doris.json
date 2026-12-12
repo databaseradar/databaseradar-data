@@ -1,0 +1,72 @@
+{
+  "slug": "apache-doris",
+  "name": "Apache Doris",
+  "aliases": [
+    "Doris",
+    "Palo"
+  ],
+  "company_slug": "apache-software-foundation",
+  "categories": [
+    "real-time-olap",
+    "lakehouse-query-engines"
+  ],
+  "tags": [
+    "lakehouse",
+    "vector-search",
+    "full-text-search",
+    "cloud-native"
+  ],
+  "status": "active",
+  "license": "Apache-2.0",
+  "license_notes": "Apache License 2.0 under the Apache Software Foundation. VeloDB (formerly SelectDB) sells a commercial distribution and cloud service built on Doris.",
+  "open_source": true,
+  "first_release_year": 2017,
+  "latest_version": "4.1.5",
+  "latest_release_date": "2026-10-16",
+  "deployment": [
+    "self-hosted",
+    "managed"
+  ],
+  "wire_compatibility": [
+    "mysql",
+    "http-rest"
+  ],
+  "query_languages": [
+    "SQL"
+  ],
+  "written_in": [
+    "C++",
+    "Java"
+  ],
+  "website": "https://doris.apache.org",
+  "github_repo": "https://github.com/apache/doris",
+  "docs_url": "https://doris.apache.org/docs/gettingStarted/what-is-apache-doris",
+  "wikidata": "Q89693793",
+  "alternatives": [
+    "starrocks",
+    "clickhouse",
+    "apache-druid",
+    "apache-pinot"
+  ],
+  "sources": [
+    "https://doris.apache.org/releases/core/",
+    "https://doris.apache.org/releases/v4.1/release-4.1.0/",
+    "https://doris.apache.org/docs/gettingStarted/what-is-apache-doris",
+    "https://news.apache.org/foundation/entry/the-apache-software-foundation-announces81",
+    "https://mail-archive.com/announce@apache.org/msg11138.html"
+  ],
+  "last_verified": "2026-12-11",
+  "free_access": {
+    "model": "fully-free-open-source",
+    "limits_summary": "Not applicable (Apache License 2.0 open-source analytics database).",
+    "sources": [
+      {
+        "title": "Apache Doris homepage",
+        "url": "https://doris.apache.org/",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The page names the Apache 2.0 license in the footer. No cloud free trial terms stated."
+  },
+  "profile_url": "https://databaseradar.com/databases/apache-doris/"
+}

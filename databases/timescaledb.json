@@ -1,0 +1,68 @@
+{
+  "slug": "timescaledb",
+  "name": "TimescaleDB",
+  "aliases": [
+    "Timescale",
+    "Tiger Cloud"
+  ],
+  "company_slug": "tiger-data",
+  "categories": [
+    "sql-time-series"
+  ],
+  "status": "active",
+  "license": "Apache-2.0",
+  "license_notes": "Dual-licensed: the Apache-2 Edition covers the core, while features such as compression and continuous aggregates are in the Community Edition under the source-available Timescale License (TSL), which bars offering it as a hosted database service. The maintainer Timescale renamed itself Tiger Data in June 2025.",
+  "open_source": true,
+  "first_release_year": 2017,
+  "latest_version": "2.32.2",
+  "latest_release_date": "2026-12-01",
+  "deployment": [
+    "self-hosted",
+    "managed"
+  ],
+  "wire_compatibility": [
+    "postgres"
+  ],
+  "query_languages": [
+    "SQL"
+  ],
+  "written_in": [
+    "C"
+  ],
+  "website": "https://www.tigerdata.com/timescaledb",
+  "github_repo": "https://github.com/timescale/timescaledb",
+  "docs_url": "https://www.tigerdata.com/docs",
+  "wikidata": "Q111012643",
+  "wikipedia": "https://en.wikipedia.org/wiki/TimescaleDB",
+  "radar_ring": "adopt",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "influxdb",
+    "questdb",
+    "clickhouse",
+    "kdb",
+    "victoriametrics"
+  ],
+  "sources": [
+    "https://github.com/timescale/timescaledb/releases",
+    "https://github.com/timescale/timescaledb/blob/2.32.2/CHANGELOG.md",
+    "https://www.tigerdata.com/docs/about/latest/changelog",
+    "https://www.tigerdata.com/legal/licenses",
+    "https://www.tigerdata.com/newsroom/timescale-becomes-tiger-data-defining-a-new-standard-as-the-fastest-postgresql-platform-for-modern-applications",
+    "https://i-programmer.info/news/84/10648.html"
+  ],
+  "last_verified": "2026-12-04",
+  "free_access": {
+    "model": "fully-free-open-source",
+    "limits_summary": "Not applicable (self-hosted open-source TimescaleDB is described as free).",
+    "sources": [
+      {
+        "title": "Tiger Data pricing",
+        "url": "https://www.tigerdata.com/pricing",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The page says 'Prefer to self-host? Use our open-source TimescaleDB, free' but does not name the license (Apache 2 or Timescale License). Cloud has no ongoing free tier: a 30-day free trial of the Performance plan (no credit card; up to 4 services; up to 8 CPU and 32 GB memory per service)."
+  },
+  "profile_url": "https://databaseradar.com/databases/timescaledb/"
+}

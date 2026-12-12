@@ -1,0 +1,61 @@
+{
+  "slug": "influxdata",
+  "name": "InfluxData, Inc.",
+  "org_type": "company",
+  "website": "https://www.influxdata.com",
+  "hq": {
+    "city": "San Francisco",
+    "region": "CA",
+    "country": "US"
+  },
+  "founded_year": 2012,
+  "founders": [
+    {
+      "name": "Paul Dix",
+      "role": "Co-founder & CTO"
+    }
+  ],
+  "ownership": "private",
+  "products": [
+    "influxdb"
+  ],
+  "funding_total_usd": 171000000,
+  "funding_notes": "Reported by the company: $171M in total equity funding after the Series E. The February 2023 announcement totalled $81M, of which $51M was equity and $30M a debt facility from Silicon Valley Bank (the debt is excluded from the total). Investors listed by the company include Battery Ventures, Mayfield, Sapphire Ventures, Norwest, Trinity Ventures, Citi Ventures and Princeville Capital. CEO is Evan Kaplan.",
+  "funding_rounds": [
+    {
+      "date": "2023-02-08",
+      "round": "Series E",
+      "amount_usd": 51000000,
+      "lead_investors": [
+        "Princeville Capital",
+        "Citi Ventures"
+      ],
+      "investors": [
+        "Battery Ventures",
+        "Mayfield Fund",
+        "Sapphire Ventures",
+        "Trinity Ventures",
+        "Norwest Venture Partners",
+        "Sorenson Capital",
+        "Harmony Partners"
+      ],
+      "source": "https://www.businesswire.com/news/home/20230208005295/en"
+    },
+    {
+      "date": "2023-02-08",
+      "round": "Debt",
+      "amount_usd": 30000000,
+      "lead_investors": [
+        "Silicon Valley Bank"
+      ],
+      "source": "https://www.businesswire.com/news/home/20230208005295/en"
+    }
+  ],
+  "sources": [
+    "https://www.influxdata.com/about/",
+    "https://www.businesswire.com/news/home/20230208005295/en",
+    "https://techcrunch.com/2023/02/13/influxdata-lands-51m-to-grow-its-time-series-database-offerings/"
+  ],
+  "last_verified": "2026-12-03",
+  "profile_url": "https://databaseradar.com/companies/influxdata/"
+}

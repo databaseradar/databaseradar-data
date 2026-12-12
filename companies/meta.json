@@ -1,0 +1,32 @@
+{
+  "slug": "meta",
+  "name": "Meta Platforms, Inc.",
+  "org_type": "company",
+  "website": "https://www.meta.com",
+  "hq": {
+    "city": "Menlo Park",
+    "region": "CA",
+    "country": "US"
+  },
+  "founded_year": 2004,
+  "founders": [
+    {
+      "name": "Mark Zuckerberg",
+      "role": "Co-founder, Chairman & CEO"
+    }
+  ],
+  "ownership": "public",
+  "ticker": "NASDAQ:META",
+  "products": [
+    "rocksdb"
+  ],
+  "employees_range": "5001+",
+  "sources": [
+    "https://rocksdb.org/",
+    "https://github.com/facebook/rocksdb/wiki/RocksDB-Overview",
+    "https://github.com/facebook/mysql-5.6",
+    "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Fourth-Quarter-and-Full-Year-2025-Results/default.aspx"
+  ],
+  "last_verified": "2026-12-03",
+  "profile_url": "https://databaseradar.com/companies/meta/"
+}

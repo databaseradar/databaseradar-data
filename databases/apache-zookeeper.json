@@ -1,0 +1,58 @@
+{
+  "slug": "apache-zookeeper",
+  "name": "Apache ZooKeeper",
+  "aliases": [
+    "ZooKeeper",
+    "ZK"
+  ],
+  "company_slug": "apache-software-foundation",
+  "categories": [
+    "distributed-kv"
+  ],
+  "status": "active",
+  "license": "Apache-2.0",
+  "open_source": true,
+  "first_release_year": 2008,
+  "latest_version": "3.10.0",
+  "latest_release_date": "2026-11-25",
+  "deployment": [
+    "self-hosted"
+  ],
+  "wire_compatibility": [],
+  "query_languages": [],
+  "written_in": [
+    "Java",
+    "C"
+  ],
+  "website": "https://zookeeper.apache.org",
+  "github_repo": "https://github.com/apache/zookeeper",
+  "docs_url": "https://zookeeper.apache.org/doc/current/",
+  "wikidata": "Q4778968",
+  "wikipedia": "https://en.wikipedia.org/wiki/Apache_ZooKeeper",
+  "radar_ring": "hold",
+  "radar_updated": "2026-12-07",
+  "alternatives": [
+    "etcd"
+  ],
+  "sources": [
+    "https://zookeeper.apache.org/releases/",
+    "https://zookeeper.apache.org/news/",
+    "https://zookeeper.apache.org/doc/r3.6.0/zookeeperOver.html",
+    "https://go.mail-archive.com/dev@zookeeper.apache.org/msg76637.html",
+    "https://en.wikipedia.org/wiki/Apache_ZooKeeper"
+  ],
+  "last_verified": "2026-12-11",
+  "free_access": {
+    "model": "fully-free-open-source",
+    "limits_summary": "Not applicable (open-source coordination service).",
+    "sources": [
+      {
+        "title": "Apache ZooKeeper homepage",
+        "url": "https://zookeeper.apache.org/",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The page calls ZooKeeper open source but does not name the license on the page, which links to apache.org/licenses only. Data-file license is Apache-2.0."
+  },
+  "profile_url": "https://databaseradar.com/databases/apache-zookeeper/"
+}

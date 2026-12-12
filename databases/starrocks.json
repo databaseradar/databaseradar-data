@@ -1,0 +1,66 @@
+{
+  "slug": "starrocks",
+  "name": "StarRocks",
+  "company_slug": "linux-foundation",
+  "categories": [
+    "real-time-olap",
+    "lakehouse-query-engines"
+  ],
+  "status": "active",
+  "license": "Apache-2.0",
+  "license_notes": "Moved from the Elastic License 2.0 to Apache-2.0 in December 2022 and was contributed by CelerData to the Linux Foundation in 2023. CelerData offers a commercial managed service.",
+  "open_source": true,
+  "first_release_year": 2020,
+  "latest_version": "4.1.8",
+  "latest_release_date": "2026-11-18",
+  "deployment": [
+    "self-hosted",
+    "managed"
+  ],
+  "wire_compatibility": [
+    "mysql",
+    "http-rest"
+  ],
+  "query_languages": [
+    "SQL"
+  ],
+  "written_in": [
+    "C++",
+    "Java"
+  ],
+  "website": "https://www.starrocks.io",
+  "github_repo": "https://github.com/StarRocks/starrocks",
+  "docs_url": "https://docs.starrocks.io",
+  "radar_ring": "trial",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "clickhouse",
+    "apache-pinot",
+    "apache-druid",
+    "trino",
+    "singlestore"
+  ],
+  "sources": [
+    "https://github.com/StarRocks/starrocks/releases",
+    "https://newreleases.io/project/github/StarRocks/starrocks/release/4.1.8",
+    "https://docs.starrocks.io/releasenotes/release-4.1/",
+    "https://raw.githubusercontent.com/StarRocks/starrocks/main/LICENSE.txt",
+    "https://www.storagenewsletter.com/2023/03/02/celerdata-contributes-starrocks-project-to-linux-foundation",
+    "https://www.hpcwire.com/bigdatawire/2023/02/14/celerdata-contributes-starrocks-to-the-linux-foundation/",
+    "https://db-engines.com/en/system/StarRocks"
+  ],
+  "last_verified": "2026-12-03",
+  "free_access": {
+    "model": "fully-free-open-source",
+    "limits_summary": "Not applicable (software licensed under the Apache License, Version 2.0).",
+    "sources": [
+      {
+        "title": "StarRocks homepage",
+        "url": "https://www.starrocks.io/",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The page names the Apache 2.0 license; no cloud free trial terms are stated."
+  },
+  "profile_url": "https://databaseradar.com/databases/starrocks/"
+}

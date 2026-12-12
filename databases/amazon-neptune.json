@@ -1,0 +1,76 @@
+{
+  "slug": "amazon-neptune",
+  "name": "Amazon Neptune",
+  "aliases": [
+    "Neptune",
+    "Neptune Database",
+    "Neptune Analytics"
+  ],
+  "company_slug": "amazon-web-services",
+  "categories": [
+    "property-graph",
+    "rdf-triple-store"
+  ],
+  "status": "active",
+  "license": "LicenseRef-Proprietary",
+  "open_source": false,
+  "first_release_year": 2018,
+  "latest_version": "1.5.0.1",
+  "latest_release_date": "2026-11-12",
+  "deployment": [
+    "managed",
+    "serverless"
+  ],
+  "wire_compatibility": [
+    "gremlin",
+    "bolt",
+    "sparql",
+    "http-rest"
+  ],
+  "query_languages": [
+    "Gremlin",
+    "openCypher",
+    "SPARQL"
+  ],
+  "written_in": [],
+  "website": "https://aws.amazon.com/neptune/",
+  "docs_url": "https://docs.aws.amazon.com/neptune/",
+  "wikidata": "Q48843359",
+  "wikipedia": "https://en.wikipedia.org/wiki/Amazon_Neptune",
+  "radar_ring": "trial",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "neo4j",
+    "memgraph",
+    "graphdb",
+    "nebulagraph",
+    "arangodb",
+    "azure-cosmos-db"
+  ],
+  "sources": [
+    "https://aws.amazon.com/neptune/features/",
+    "https://docs.aws.amazon.com/neptune/latest/userguide/engine-releases.html",
+    "https://docs.aws.amazon.com/neptune/latest/userguide/engine-releases-1.5.0.1.html",
+    "https://aws.amazon.com/about-aws/whats-new/2018/05/amazon-neptune-is-now-generally-available",
+    "https://aws.amazon.com/about-aws/whats-new/2022/04/aws-announces-general-availability-opencypher-support-amazon-neptune/",
+    "https://docs.aws.amazon.com/neptune/latest/userguide/bulk-load.html",
+    "https://docs.aws.amazon.com/neptune/latest/userguide/parameters.html",
+    "https://docs.aws.amazon.com/neptune/latest/userguide/limits.html",
+    "https://en.wikipedia.org/wiki/Blazegraph",
+    "https://docs.aws.amazon.com/neptune/latest/userguide/migrating-from-blazegraph.html"
+  ],
+  "last_verified": "2026-12-05",
+  "free_access": {
+    "model": "free-trial-time-limited",
+    "limits_summary": "30-day trial from first cluster creation: 750 hours of db.t3.medium or db.t4g.medium, 10 million I/O requests, 1 GB storage and 1 GB backup storage.",
+    "sources": [
+      {
+        "title": "Amazon Neptune pricing",
+        "url": "https://aws.amazon.com/neptune/pricing/",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "No ongoing monthly free amount for Neptune on this page. After the trial, usage continues at on-demand rates."
+  },
+  "profile_url": "https://databaseradar.com/databases/amazon-neptune/"
+}

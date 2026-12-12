@@ -1,0 +1,62 @@
+{
+  "slug": "cloudflare-d1",
+  "name": "Cloudflare D1",
+  "aliases": [
+    "D1"
+  ],
+  "company_slug": "cloudflare",
+  "categories": [
+    "embedded-relational"
+  ],
+  "status": "active",
+  "license": "LicenseRef-Proprietary",
+  "open_source": false,
+  "first_release_year": 2022,
+  "latest_version": "rolling",
+  "latest_release_date": null,
+  "deployment": [
+    "managed",
+    "serverless"
+  ],
+  "wire_compatibility": [
+    "http-rest"
+  ],
+  "query_languages": [
+    "SQL"
+  ],
+  "written_in": [],
+  "website": "https://developers.cloudflare.com/d1/",
+  "docs_url": "https://developers.cloudflare.com/d1/",
+  "radar_ring": "trial",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "turso",
+    "neon",
+    "planetscale",
+    "supabase"
+  ],
+  "sources": [
+    "https://developers.cloudflare.com/d1/",
+    "https://developers.cloudflare.com/d1/platform/release-notes/",
+    "https://blog.cloudflare.com/d1-open-alpha/",
+    "https://www.cloudflare.com/press-releases/2022/cloudflare-announces-d1-first-integrated-database"
+  ],
+  "last_verified": "2026-12-03",
+  "tags": [
+    "edge",
+    "serverless"
+  ],
+  "free_access": {
+    "model": "free-tier-permanent",
+    "limits_summary": "Workers Free plan: 5 million rows read per day, 100,000 rows written per day, 5 GB total storage, 10 databases. Exceeding daily read or write limits blocks queries until 00:00 UTC reset.",
+    "sources": [
+      {
+        "title": "Cloudflare D1 pricing",
+        "url": "https://developers.cloudflare.com/d1/platform/pricing/",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The FAQ states the Workers Free plan will always include D1 prototyping."
+  },
+  "profile_url": "https://databaseradar.com/databases/cloudflare-d1/"
+}

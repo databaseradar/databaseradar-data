@@ -1,0 +1,61 @@
+{
+  "slug": "ibm",
+  "name": "International Business Machines Corporation (IBM)",
+  "org_type": "company",
+  "website": "https://www.ibm.com",
+  "hq": {
+    "city": "Armonk",
+    "region": "NY",
+    "country": "US"
+  },
+  "founded_year": 1911,
+  "ownership": "public",
+  "ticker": "NYSE:IBM",
+  "products": [
+    "ibm-db2",
+    "informix",
+    "netezza"
+  ],
+  "acquisitions": [
+    {
+      "date": "2025-12-08",
+      "target_name": "Confluent",
+      "summary": "Bought the main commercial vendor of Apache Kafka for $31 per share in cash to add real-time data streaming to its AI platform; the deal closed on 2026-03-17.",
+      "amount_usd": 11000000000,
+      "source": "https://newsroom.ibm.com/2025-12-08-ibm-to-acquire-confluent-to-create-smart-data-platform-for-enterprise-generative-ai"
+    },
+    {
+      "date": "2025-02-25",
+      "target_name": "DataStax",
+      "summary": "Added the leading commercial Apache Cassandra vendor and its Astra DB vector-capable cloud database to watsonx; the deal closed in May 2025.",
+      "amount_usd": null,
+      "source": "https://newsroom.ibm.com/2025-02-25-ibm-to-acquire-datastax,-deepening-watsonx-capabilities-and-addressing-generative-ai-data-needs-for-the-enterprise"
+    },
+    {
+      "date": "2010-09-20",
+      "target_name": "Netezza",
+      "summary": "Added data warehouse appliances for analytics.",
+      "amount_usd": 1700000000,
+      "source": "https://fortune.com/2010/09/20/what-ibm-sees-in-netezza/"
+    },
+    {
+      "date": "2001-04-24",
+      "target_name": "Informix (database business)",
+      "summary": "Bought Informix's database operations to strengthen its position against Oracle.",
+      "amount_usd": 1000000000,
+      "source": "https://www.computerworld.com/article/1366329/ibm-to-buy-informix-database-operations-in-1b-deal.html"
+    }
+  ],
+  "sources": [
+    "https://www.boardroomalpha.com/sec/ibm-10-k-2026-02-24-0000051143-26-000010",
+    "https://newsroom.ibm.com/2025-12-08-ibm-to-acquire-confluent-to-create-smart-data-platform-for-enterprise-generative-ai",
+    "https://newsroom.ibm.com/2026-03-17-ibm-completes-acquisition-of-confluent,-making-real-time-data-the-engine-of-enterprise-ai-and-agents",
+    "https://newsroom.ibm.com/2025-02-25-ibm-to-acquire-datastax,-deepening-watsonx-capabilities-and-addressing-generative-ai-data-needs-for-the-enterprise",
+    "https://www.dbta.com/Editorial/News-Flashes/IBM-Officially-Closes-Acquisition-of-DataStax-169711.aspx",
+    "https://fortune.com/2010/09/20/what-ibm-sees-in-netezza/",
+    "https://www.computerworld.com/article/1366329/ibm-to-buy-informix-database-operations-in-1b-deal.html"
+  ],
+  "last_verified": "2026-12-03",
+  "employees_range": "5001+",
+  "profile_url": "https://databaseradar.com/companies/ibm/"
+}

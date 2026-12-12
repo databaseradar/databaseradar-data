@@ -1,0 +1,75 @@
+{
+  "slug": "tigergraph",
+  "name": "TigerGraph",
+  "aliases": [
+    "GraphSQL"
+  ],
+  "company_slug": "tigergraph-inc",
+  "categories": [
+    "distributed-graph",
+    "property-graph"
+  ],
+  "tags": [
+    "vector-search",
+    "cloud-native"
+  ],
+  "status": "active",
+  "license": "LicenseRef-Proprietary",
+  "license_notes": "Proprietary. A free Community Edition runs on a single server with up to 300 GB of combined graph and vector data (since 4.2.1) and community-only support; Enterprise features and clustering need a paid license. TigerGraph Savanna is the managed cloud.",
+  "open_source": false,
+  "first_release_year": 2017,
+  "latest_version": "4.2.7",
+  "latest_release_date": "2026-12-07",
+  "deployment": [
+    "self-hosted",
+    "managed"
+  ],
+  "wire_compatibility": [
+    "http-rest"
+  ],
+  "query_languages": [
+    "GSQL",
+    "openCypher"
+  ],
+  "written_in": [
+    "C++"
+  ],
+  "website": "https://www.tigergraph.com",
+  "github_repo": null,
+  "docs_url": "https://docs.tigergraph.com",
+  "wikipedia": "https://en.wikipedia.org/wiki/TigerGraph",
+  "free_access": {
+    "model": "free-tier-permanent",
+    "limits_summary": "Community Edition: free, single server, up to 300 GB of combined graph and vector data, some enterprise features excluded, community support only. Savanna cloud also has free-tier workspaces that auto-suspend.",
+    "sources": [
+      {
+        "title": "TigerGraph DB 4.2 release notes",
+        "url": "https://www.tigergraph.com/docs/tigergraph-server/4.2/release-notes/",
+        "checked": "2026-12-11"
+      },
+      {
+        "title": "TigerGraph Savanna release notes",
+        "url": "https://www.tigergraph.com/docs/savanna/main/overview/release-notes",
+        "checked": "2026-12-11"
+      }
+    ],
+    "notes": "Limits changed in 4.2.1 from 200 GB graph plus 100 GB vector to a shared 300 GB."
+  },
+  "alternatives": [
+    "neo4j",
+    "memgraph",
+    "janusgraph",
+    "nebulagraph",
+    "amazon-neptune"
+  ],
+  "sources": [
+    "https://www.tigergraph.com/docs/tigergraph-server/4.2/release-notes/",
+    "https://tigergraph.com/docs/tigergraph-server/4.3/release-notes/",
+    "https://www.tigergraph.com/docs/savanna/main/overview/release-notes",
+    "https://arxiv.org/abs/1901.08248",
+    "https://www.globenewswire.com/news-release/2017/09/19/1186633/0/en/TigerGraph-Emerges-With-31M-in-Series-A-Funding-Introduces-Real-Time-Graph-Platform.html",
+    "https://en.wikipedia.org/wiki/TigerGraph"
+  ],
+  "last_verified": "2026-12-11",
+  "profile_url": "https://databaseradar.com/databases/tigergraph/"
+}

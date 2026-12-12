@@ -1,0 +1,67 @@
+{
+  "slug": "janusgraph",
+  "name": "JanusGraph",
+  "company_slug": "linux-foundation",
+  "categories": [
+    "distributed-graph",
+    "property-graph"
+  ],
+  "tags": [
+    "pluggable-storage"
+  ],
+  "status": "active",
+  "license": "Apache-2.0",
+  "license_notes": "Code under Apache License 2.0; no commercial edition. The project is hosted by the Linux Foundation under LF AI & Data.",
+  "open_source": true,
+  "first_release_year": 2017,
+  "latest_version": "1.2.0",
+  "latest_release_date": "2026-10-28",
+  "deployment": [
+    "self-hosted"
+  ],
+  "wire_compatibility": [
+    "gremlin"
+  ],
+  "query_languages": [
+    "Gremlin"
+  ],
+  "written_in": [
+    "Java"
+  ],
+  "website": "https://janusgraph.org/",
+  "github_repo": "https://github.com/JanusGraph/janusgraph",
+  "docs_url": "https://docs.janusgraph.org/",
+  "wikidata": "Q56856628",
+  "wikipedia": "https://en.wikipedia.org/wiki/JanusGraph",
+  "radar_ring": "assess",
+  "radar_updated": "2026-12-07",
+  "alternatives": [
+    "nebulagraph",
+    "neo4j",
+    "amazon-neptune",
+    "arangodb",
+    "memgraph"
+  ],
+  "sources": [
+    "https://janusgraph.org/",
+    "https://docs.janusgraph.org/changelog",
+    "https://hub.docker.com/r/janusgraph/janusgraph/tags",
+    "https://www.linuxfoundation.org/blog/blog/the-linux-foundation-welcomes-janusgraph",
+    "https://opensource.googleblog.com/2017/01/janusgraph-connects-past-and-future-of-titan.html",
+    "https://en.wikipedia.org/wiki/JanusGraph"
+  ],
+  "last_verified": "2026-12-11",
+  "free_access": {
+    "model": "fully-free-open-source",
+    "limits_summary": "Not applicable (fully open source under the Apache 2.0 license; all functionality free, no commercial license needed).",
+    "sources": [
+      {
+        "title": "JanusGraph homepage",
+        "url": "https://janusgraph.org/",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The page says no commercial licenses need to be bought."
+  },
+  "profile_url": "https://databaseradar.com/databases/janusgraph/"
+}

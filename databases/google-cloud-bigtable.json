@@ -1,0 +1,61 @@
+{
+  "slug": "google-cloud-bigtable",
+  "name": "Google Cloud Bigtable",
+  "aliases": [
+    "Bigtable",
+    "Cloud Bigtable"
+  ],
+  "company_slug": "google",
+  "categories": [
+    "bigtable-style"
+  ],
+  "status": "active",
+  "license": "LicenseRef-Proprietary",
+  "license_notes": "Managed Google Cloud service billed by nodes, storage and network.",
+  "open_source": false,
+  "first_release_year": 2015,
+  "latest_version": "rolling",
+  "latest_release_date": null,
+  "deployment": [
+    "managed"
+  ],
+  "wire_compatibility": [
+    "grpc"
+  ],
+  "query_languages": [
+    "SQL"
+  ],
+  "written_in": [],
+  "website": "https://cloud.google.com/bigtable",
+  "docs_url": "https://cloud.google.com/bigtable/docs",
+  "wikidata": "Q72237",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bigtable",
+  "radar_ring": "trial",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "apache-hbase",
+    "apache-cassandra",
+    "scylladb",
+    "amazon-dynamodb"
+  ],
+  "sources": [
+    "https://docs.cloud.google.com/bigtable/docs/overview",
+    "https://docs.cloud.google.com/bigtable/docs/googlesql-overview",
+    "https://docs.cloud.google.com/bigtable/docs/release-notes",
+    "https://cloudplatform.googleblog.com/2015/05/introducing-Google-Cloud-Bigtable.html"
+  ],
+  "last_verified": "2026-12-03",
+  "free_access": {
+    "model": "unknown",
+    "limits_summary": "",
+    "sources": [
+      {
+        "title": "Cloud Bigtable pricing",
+        "url": "https://cloud.google.com/bigtable/pricing",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The page lists only paid rates. The only free-access text is site-wide navigation about general Google Cloud credits, which does not name Bigtable."
+  },
+  "profile_url": "https://databaseradar.com/databases/google-cloud-bigtable/"
+}

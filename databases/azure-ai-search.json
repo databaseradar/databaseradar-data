@@ -1,0 +1,63 @@
+{
+  "slug": "azure-ai-search",
+  "name": "Azure AI Search",
+  "aliases": [
+    "Foundry IQ",
+    "Azure Cognitive Search",
+    "Azure Search"
+  ],
+  "company_slug": "microsoft",
+  "categories": [
+    "full-text-search"
+  ],
+  "status": "active",
+  "license": "LicenseRef-Proprietary",
+  "open_source": false,
+  "first_release_year": 2015,
+  "latest_version": "rolling",
+  "latest_release_date": null,
+  "deployment": [
+    "managed",
+    "serverless"
+  ],
+  "wire_compatibility": [
+    "http-rest"
+  ],
+  "query_languages": [
+    "Lucene",
+    "OData"
+  ],
+  "written_in": [],
+  "website": "https://azure.microsoft.com/en-us/products/ai-services/ai-search",
+  "docs_url": "https://learn.microsoft.com/en-us/azure/search/",
+  "radar_ring": "trial",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "elasticsearch",
+    "opensearch",
+    "algolia",
+    "weaviate"
+  ],
+  "sources": [
+    "https://learn.microsoft.com/en-us/azure/search/whats-new",
+    "https://learn.microsoft.com/en-us/rest/api/searchservice/search-service-api-versions",
+    "https://learn.microsoft.com/azure/search/agentic-retrieval-overview"
+  ],
+  "last_verified": "2026-12-07",
+  "tags": [
+    "hybrid-search"
+  ],
+  "free_access": {
+    "model": "free-tier-permanent",
+    "limits_summary": "Free tier (Dedicated table): 50 MB storage, 3 indexes per service. Semantic ranker not available on the Dedicated Free tier.",
+    "sources": [
+      {
+        "title": "Azure AI Search pricing",
+        "url": "https://azure.microsoft.com/en-us/pricing/details/search/",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The fetched copy is dated 2026-10-27 by the tool, and the page was truncated; the free-tier row was read from the first part."
+  },
+  "profile_url": "https://databaseradar.com/databases/azure-ai-search/"
+}

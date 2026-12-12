@@ -1,0 +1,169 @@
+{
+  "slug": "supabase-inc",
+  "name": "Supabase, Inc.",
+  "org_type": "company",
+  "website": "https://supabase.com",
+  "hq": {
+    "city": null,
+    "region": null,
+    "country": "SG"
+  },
+  "founded_year": 2020,
+  "founders": [
+    {
+      "name": "Paul Copplestone",
+      "role": "Co-founder & CEO"
+    },
+    {
+      "name": "Ant Wilson",
+      "role": "Co-founder"
+    }
+  ],
+  "ownership": "private",
+  "products": [
+    "supabase"
+  ],
+  "funding_total_usd": 1146000000,
+  "funding_notes": "Computed: $116M through the 2022 Series B (as stated by Supabase) plus Series C $80M, Series D $200M, Series E $100M, Series F $500M and the October 2026 $150M round. Seed and Series A were led by Coatue (amounts not separately verified). The company operates remote-first; Singapore is given as its home in 2022 coverage.",
+  "funding_rounds": [
+    {
+      "date": "2026-10-02",
+      "round": "Undisclosed",
+      "amount_usd": 150000000,
+      "lead_investors": [
+        "GIC"
+      ],
+      "investors": [
+        "CapitalG",
+        "IronArc",
+        "Square Peg"
+      ],
+      "source": "https://siliconangle.com/2026/10/02/database-startup-supabase-raises-150m-acquires-turso/"
+    },
+    {
+      "date": "2026-06-04",
+      "round": "Series F",
+      "amount_usd": 500000000,
+      "valuation_usd": 10500000000,
+      "lead_investors": [
+        "GIC"
+      ],
+      "investors": [
+        "Accel",
+        "Y Combinator",
+        "Craft Ventures",
+        "Felicis",
+        "Peak XV",
+        "Coatue",
+        "Stripe",
+        "Salesforce Ventures",
+        "Georgian"
+      ],
+      "source": "https://supabase.com/blog/supabase-series-f"
+    },
+    {
+      "date": "2025-10-03",
+      "round": "Series E",
+      "amount_usd": 500000000,
+      "valuation_usd": 10000000000,
+      "lead_investors": [
+        "Accel",
+        "Peak XV"
+      ],
+      "investors": [
+        "Stripe",
+        "Salesforce Ventures",
+        "Georgian"
+      ],
+      "source": "https://techcrunch.com/2025/10/03/supabase-nabs-5b-valuation-four-months-after-hitting-2b/"
+    },
+    {
+      "date": "2025-04-22",
+      "round": "Series D",
+      "amount_usd": 100000000,
+      "valuation_usd": 5000000000,
+      "lead_investors": [
+        "Accel",
+        "Peak XV"
+      ],
+      "source": "https://techcrunch.com/2025/04/22/vibe-coding-helps-supabase-nab-200m-at-2b-valuation-just-seven-months-after-its-last-raise/",
+      "investors": [
+        "Coatue",
+        "Y Combinator",
+        "Craft Ventures",
+        "Felicis"
+      ]
+    },
+    {
+      "date": "2024-09-25",
+      "round": "Series C",
+      "amount_usd": 200000000,
+      "valuation_usd": 2000000000,
+      "lead_investors": [
+        "Peak XV",
+        "Craft Ventures"
+      ],
+      "investors": [
+        "Avra Capital",
+        "Coatue",
+        "Felicis",
+        "Y Combinator"
+      ],
+      "source": "https://techcrunch.com/2024/09/25/supabase-a-postgres-centric-developer-platform-raises-80m-series-c"
+    },
+    {
+      "date": "2022-05-10",
+      "round": "Series B",
+      "amount_usd": 80000000,
+      "lead_investors": [
+        "Felicis",
+        "Craft Ventures"
+      ],
+      "investors": [
+        "Coatue",
+        "Lightspeed",
+        "Square Peg Capital",
+        "Felicis",
+        "Y Combinator"
+      ],
+      "source": "https://supabase.com/blog/supabase-series-b"
+    },
+    {
+      "date": "2022-05-10",
+      "round": "Series B",
+      "amount_usd": 80000000,
+      "lead_investors": [
+        "Felicis"
+      ],
+      "investors": [
+        "Coatue",
+        "Lightspeed",
+        "Square Peg Capital"
+      ],
+      "source": "https://supabase.com/blog/supabase-series-b"
+    }
+  ],
+  "acquisitions": [
+    {
+      "date": "2026-10-02",
+      "target_name": "Turso",
+      "summary": "Adds Turso's open-source SQLite rewrite and diskless WAL-on-S3 architecture so Supabase can provision cheap per-agent databases, with a migration path to Postgres.",
+      "amount_usd": null,
+      "source": "https://siliconangle.com/2026/10/02/database-startup-supabase-raises-150m-acquires-turso/"
+    }
+  ],
+  "sources": [
+    "https://supabase.com/blog/supabase-series-f",
+    "https://supabase.com/blog/supabase-is-acquiring-turso",
+    "https://siliconangle.com/2026/10/02/database-startup-supabase-raises-150m-acquires-turso/",
+    "https://www.verdict.co.uk/supabase-150m-funding-turso-acquisition/",
+    "https://itbrief.com.au/story/supabase-raises-usd-500-million-in-series-f-round",
+    "https://techcrunch.com/2025/10/03/supabase-nabs-5b-valuation-four-months-after-hitting-2b/",
+    "https://techcrunch.com/2025/04/22/vibe-coding-helps-supabase-nab-200m-at-2b-valuation-just-seven-months-after-its-last-raise/",
+    "https://techcrunch.com/2024/09/25/supabase-a-postgres-centric-developer-platform-raises-80m-series-c",
+    "https://supabase.com/blog/supabase-series-b",
+    "https://technode.global/2022/05/12/singapores-supabase-announces-80m-series-b-funding-led-by-felicis/"
+  ],
+  "last_verified": "2026-12-03",
+  "profile_url": "https://databaseradar.com/companies/supabase-inc/"
+}

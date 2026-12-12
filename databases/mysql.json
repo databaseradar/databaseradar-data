@@ -1,0 +1,72 @@
+{
+  "slug": "mysql",
+  "name": "MySQL",
+  "aliases": [
+    "MySQL Community Server",
+    "MySQL Server",
+    "MySQL HeatWave"
+  ],
+  "company_slug": "oracle",
+  "categories": [
+    "relational-oltp"
+  ],
+  "status": "active",
+  "license": "GPL-2.0-only",
+  "license_notes": "Community Server is GPLv2; Oracle also sells commercial licenses (Enterprise Edition, OEM). In June 2026 Oracle moved MySQL to calendar versioning (YY.M): Innovation releases 26.7 and 26.10 follow the 9.7 LTS line, while existing LTS lines 8.4 and 9.7 keep their numbers.",
+  "open_source": true,
+  "first_release_year": 1995,
+  "latest_version": "26.10.0.1",
+  "latest_release_date": "2026-11-24",
+  "deployment": [
+    "self-hosted",
+    "managed"
+  ],
+  "wire_compatibility": [
+    "mysql"
+  ],
+  "query_languages": [
+    "SQL"
+  ],
+  "written_in": [
+    "C",
+    "C++"
+  ],
+  "website": "https://www.mysql.com",
+  "github_repo": "https://github.com/mysql/mysql-server",
+  "docs_url": "https://dev.mysql.com/doc/",
+  "wikidata": "Q850",
+  "wikipedia": "https://en.wikipedia.org/wiki/MySQL",
+  "radar_ring": "adopt",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "mariadb",
+    "postgresql",
+    "microsoft-sql-server",
+    "oracle-database",
+    "tidb",
+    "firebird"
+  ],
+  "sources": [
+    "https://dev.mysql.com/doc/relnotes/mysql/26.10/en/index.html",
+    "https://dev.mysql.com/doc/relnotes/mysql/26.10/en/news-26-10-0-1.html",
+    "https://blogs.oracle.com/mysql/mysql-october-2026-ga-releases-now-available",
+    "https://blogs.oracle.com/mysql/a-more-predictable-mysql-release-model-calendar-versions-lts-and-innovation",
+    "https://www.mysql.com/about/legal/licensing/oem/",
+    "https://dev.mysql.com/doc/refman/8.4/en/history.html",
+    "https://en.wikipedia.org/wiki/MySQL"
+  ],
+  "last_verified": "2026-12-03",
+  "free_access": {
+    "model": "fully-free-open-source",
+    "limits_summary": "Not applicable (GPL-licensed community software).",
+    "sources": [
+      {
+        "title": "MySQL Community Edition",
+        "url": "https://www.mysql.com/products/community/",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The page calls MySQL Community Edition freely downloadable and available under the GPL license. Commercial Oracle licences exist separately and are not on this page."
+  },
+  "profile_url": "https://databaseradar.com/databases/mysql/"
+}

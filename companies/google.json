@@ -1,0 +1,49 @@
+{
+  "slug": "google",
+  "name": "Google LLC",
+  "org_type": "cloud-provider",
+  "website": "https://cloud.google.com/products/databases",
+  "hq": {
+    "city": "Mountain View",
+    "region": "CA",
+    "country": "US"
+  },
+  "founded_year": 1998,
+  "founders": [
+    {
+      "name": "Larry Page",
+      "role": "Co-founder"
+    },
+    {
+      "name": "Sergey Brin",
+      "role": "Co-founder"
+    }
+  ],
+  "ownership": "subsidiary",
+  "products": [
+    "google-bigquery",
+    "firebase-realtime-database",
+    "google-cloud-firestore",
+    "google-cloud-spanner",
+    "google-cloud-bigtable",
+    "leveldb"
+  ],
+  "funding_notes": "Wholly owned subsidiary of Alphabet Inc. (NASDAQ:GOOGL, GOOG) since the 2015 reorganization; no separate funding.",
+  "acquisitions": [
+    {
+      "date": "2014-10-21",
+      "target_name": "Firebase",
+      "summary": "Added a real-time data sync and storage backend for mobile and web apps to Google Cloud Platform; it became the basis of the Firebase Realtime Database and later Firestore.",
+      "amount_usd": null,
+      "source": "https://developers.googleblog.com/2014/10/welcome-firebase-to-google-cloud.html"
+    }
+  ],
+  "employees_range": "5001+",
+  "sources": [
+    "https://cloud.google.com/products/databases",
+    "https://developers.googleblog.com/2014/10/welcome-firebase-to-google-cloud.html",
+    "https://en.wikipedia.org/wiki/Google"
+  ],
+  "last_verified": "2026-12-03",
+  "profile_url": "https://databaseradar.com/companies/google/"
+}

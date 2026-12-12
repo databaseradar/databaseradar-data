@@ -1,0 +1,58 @@
+{
+  "slug": "risingwave",
+  "name": "RisingWave",
+  "company_slug": "risingwave-labs",
+  "categories": [
+    "streaming-sql"
+  ],
+  "status": "active",
+  "license": "Apache-2.0",
+  "open_source": true,
+  "first_release_year": 2022,
+  "latest_version": "3.1.2",
+  "latest_release_date": "2026-11-23",
+  "deployment": [
+    "self-hosted",
+    "managed"
+  ],
+  "wire_compatibility": [
+    "postgres"
+  ],
+  "query_languages": [
+    "SQL"
+  ],
+  "written_in": [
+    "Rust"
+  ],
+  "website": "https://risingwave.com",
+  "github_repo": "https://github.com/risingwavelabs/risingwave",
+  "docs_url": "https://docs.risingwave.com",
+  "wikidata": "Q138776289",
+  "radar_ring": "trial",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "materialize",
+    "clickhouse"
+  ],
+  "sources": [
+    "https://github.com/risingwavelabs/risingwave",
+    "https://docs.risingwave.com/changelog/release-notes.md",
+    "https://github.com/risingwavelabs/risingwave/releases/tag/v3.1.2",
+    "https://risingwave.com/blog/announcing-risingwave-3-0-the-real-time-data-platform-for-agentic-ai/",
+    "https://www.newswire.com/news/risingwave-is-open-source-now-21684681"
+  ],
+  "last_verified": "2026-12-03",
+  "free_access": {
+    "model": "fully-free-open-source",
+    "limits_summary": "Self-managed under Apache 2.0 per the page. RisingWave Cloud: 7-day free trial; Basic plan is paid from $0.227 per RWU per hour with a stated ongoing limit of up to 64 cores.",
+    "sources": [
+      {
+        "title": "RisingWave pricing",
+        "url": "https://risingwave.com/pricing/",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The page does not say what happens when the cloud trial expires."
+  },
+  "profile_url": "https://databaseradar.com/databases/risingwave/"
+}

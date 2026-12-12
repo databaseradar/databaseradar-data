@@ -1,0 +1,53 @@
+{
+  "slug": "rocksdb",
+  "name": "RocksDB",
+  "company_slug": "meta",
+  "categories": [
+    "embedded-kv"
+  ],
+  "status": "active",
+  "license": "GPL-2.0-only OR Apache-2.0",
+  "license_notes": "Dual-licensed: users may choose GPL-2.0 or Apache-2.0.",
+  "open_source": true,
+  "first_release_year": 2013,
+  "latest_version": "11.15.1",
+  "latest_release_date": "2026-11-22",
+  "deployment": [
+    "embedded"
+  ],
+  "wire_compatibility": [],
+  "query_languages": [],
+  "written_in": [
+    "C++"
+  ],
+  "website": "https://rocksdb.org",
+  "github_repo": "https://github.com/facebook/rocksdb",
+  "docs_url": "https://github.com/facebook/rocksdb/wiki",
+  "wikidata": "Q22908356",
+  "wikipedia": "https://en.wikipedia.org/wiki/RocksDB",
+  "radar_ring": "adopt",
+  "radar_updated": "2026-12-03",
+  "sources": [
+    "https://raw.githubusercontent.com/facebook/rocksdb/main/HISTORY.md",
+    "https://github.com/facebook/rocksdb",
+    "https://github.com/facebook/rocksdb/releases",
+    "https://github.com/facebook/rocksdb/wiki/RocksDB-Overview",
+    "https://rocksdb.org",
+    "https://db-engines.com/en/system/RocksDB",
+    "https://engineering.fb.com/2013/11/21/core-data/under-the-hood-building-and-open-sourcing-rocksdb/"
+  ],
+  "last_verified": "2026-12-03",
+  "free_access": {
+    "model": "unknown",
+    "limits_summary": "",
+    "sources": [
+      {
+        "title": "RocksDB homepage",
+        "url": "https://rocksdb.org/",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The page names no license and does not state whether it is free to self-host. Needs a re-check."
+  },
+  "profile_url": "https://databaseradar.com/databases/rocksdb/"
+}

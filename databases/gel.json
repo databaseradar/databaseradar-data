@@ -1,0 +1,56 @@
+{
+  "slug": "gel",
+  "name": "Gel",
+  "aliases": [
+    "EdgeDB"
+  ],
+  "company_slug": "gel-data",
+  "categories": [
+    "relational-oltp"
+  ],
+  "tags": [
+    "graph-relational"
+  ],
+  "status": "discontinued",
+  "license": "Apache-2.0",
+  "license_notes": "Released under Apache 2.0. Gel Data Inc. announced on 2 December 2025 that it was shutting down; Gel Cloud stopped taking new instances and closed on 31 January 2026. The GitHub repository is not archived, but its last commits date from December 2025.",
+  "open_source": true,
+  "first_release_year": 2022,
+  "latest_version": "7.1",
+  "latest_release_date": "2025-12-03",
+  "deployment": [
+    "self-hosted"
+  ],
+  "wire_compatibility": [
+    "postgres",
+    "http-rest"
+  ],
+  "query_languages": [
+    "EdgeQL",
+    "SQL",
+    "GraphQL"
+  ],
+  "written_in": [
+    "Python",
+    "Rust",
+    "C"
+  ],
+  "website": "https://www.geldata.com",
+  "github_repo": "https://github.com/geldata/gel",
+  "docs_url": "https://docs.geldata.com",
+  "alternatives": [
+    "postgresql",
+    "surrealdb",
+    "supabase",
+    "neo4j"
+  ],
+  "sources": [
+    "https://github.com/geldata/gel",
+    "https://www.geldata.com/p/sunset",
+    "https://www.geldata.com/blog/edgedb-is-now-gel-and-postgres-is-the-future",
+    "https://dbdb.io/db/gel",
+    "https://github.com/geldata/gel/blob/master/docs/resources/changelog/7_x.rst"
+  ],
+  "last_verified": "2026-12-11",
+  "profile_url": "https://databaseradar.com/databases/gel/"
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "broadcom",
+  "name": "Broadcom Inc.",
+  "org_type": "company",
+  "website": "https://www.broadcom.com",
+  "hq": {
+    "city": "Palo Alto",
+    "region": "CA",
+    "country": "US"
+  },
+  "founded_year": 1961,
+  "ownership": "public",
+  "ticker": "NASDAQ:AVGO",
+  "products": [
+    "greenplum"
+  ],
+  "funding_notes": "Public company. founded_year reflects the HP Associates/Avago lineage; the Broadcom name dates from Avago's 2016 merger with Broadcom Corporation. Greenplum ownership chain: Greenplum Inc. was bought by EMC (announced 2010-07-06), moved to Pivotal Software, which VMware acquired on 2019-12-30 for about $2.7B, and came to Broadcom with VMware. Other database products: VMware Tanzu GemFire, Tanzu for Postgres/MySQL, CA Datacom and CA IDMS.",
+  "acquisitions": [
+    {
+      "date": "2023-11-22",
+      "target_name": "VMware",
+      "summary": "Very large infrastructure software acquisition, completed on this date, that brought Greenplum and the rest of VMware's Tanzu data services portfolio to Broadcom.",
+      "amount_usd": null,
+      "source": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-completes-acquisition-vmware"
+    },
+    {
+      "date": "2018-11-05",
+      "target_name": "CA Technologies",
+      "summary": "Mainframe and enterprise software acquisition, completed on this date, that included the CA Datacom and CA IDMS mainframe database products.",
+      "amount_usd": null,
+      "source": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-completes-acquisition-ca-technologies"
+    }
+  ],
+  "sources": [
+    "https://www.broadcom.com",
+    "https://investors.broadcom.com/news-releases/news-release-details/broadcom-completes-acquisition-vmware",
+    "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-completes-acquisition-ca-technologies",
+    "https://www.globenewswire.com/news-release/2019/12/30/1964966/0/en/VMware-Completes-Acquisition-of-Pivotal.html",
+    "https://www.prnewswire.com/news-releases/emc-to-acquire-greenplum-97881899.html",
+    "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/37753",
+    "https://www.broadcom.com/products/mainframe/databases/idms",
+    "https://docs.broadcom.com/doc/ca-datacom",
+    "https://cloudberry.apache.org/docs/introduction/cloudberry-history",
+    "https://en.wikipedia.org/wiki/Broadcom"
+  ],
+  "last_verified": "2026-12-03",
+  "employees_range": "5001+",
+  "profile_url": "https://databaseradar.com/companies/broadcom/"
+}

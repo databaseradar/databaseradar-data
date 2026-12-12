@@ -1,0 +1,61 @@
+{
+  "slug": "valkey",
+  "name": "Valkey",
+  "company_slug": "linux-foundation",
+  "categories": [
+    "in-memory-kv"
+  ],
+  "status": "active",
+  "license": "BSD-3-Clause",
+  "license_notes": "BSD 3-Clause. Forked from the last BSD-licensed Redis release (7.2.4) after Redis moved to RSALv2/SSPL in March 2024.",
+  "open_source": true,
+  "first_release_year": 2024,
+  "latest_version": "9.2.2",
+  "latest_release_date": "2026-12-09",
+  "deployment": [
+    "self-hosted",
+    "managed"
+  ],
+  "wire_compatibility": [
+    "redis"
+  ],
+  "query_languages": [
+    "Redis commands",
+    "Lua"
+  ],
+  "written_in": [
+    "C"
+  ],
+  "website": "https://valkey.io",
+  "github_repo": "https://github.com/valkey-io/valkey",
+  "docs_url": "https://valkey.io/docs/",
+  "wikidata": "Q125195483",
+  "wikipedia": "https://en.wikipedia.org/wiki/Valkey",
+  "radar_ring": "trial",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "redis",
+    "memcached",
+    "hazelcast"
+  ],
+  "sources": [
+    "https://valkey.io/download/",
+    "https://github.com/valkey-io/valkey/releases/tag/9.2.2",
+    "https://www.linuxfoundation.org/press/linux-foundation-launches-open-source-valkey-community",
+    "https://github.com/valkey-io/valkey"
+  ],
+  "last_verified": "2026-12-10",
+  "free_access": {
+    "model": "fully-free-open-source",
+    "limits_summary": "Not applicable (BSD open-source key/value datastore).",
+    "sources": [
+      {
+        "title": "Valkey homepage",
+        "url": "https://valkey.io/",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The page says Valkey is open source (BSD), that it includes BSD-3-Clause Redis code, and that it will remain open source forever."
+  },
+  "profile_url": "https://databaseradar.com/databases/valkey/"
+}

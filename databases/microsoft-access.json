@@ -1,0 +1,61 @@
+{
+  "slug": "microsoft-access",
+  "name": "Microsoft Access",
+  "aliases": [
+    "MS Access",
+    "Access"
+  ],
+  "company_slug": "microsoft",
+  "categories": [
+    "embedded-relational"
+  ],
+  "status": "active",
+  "license": "LicenseRef-Proprietary",
+  "license_notes": "Sold as part of Microsoft 365 subscriptions and as perpetual Access 2024 / Office LTSC 2024 licenses. Access Services in SharePoint (web apps) has been retired.",
+  "open_source": false,
+  "first_release_year": 1992,
+  "latest_version": "2024",
+  "latest_release_date": "2024-10-01",
+  "deployment": [
+    "embedded"
+  ],
+  "wire_compatibility": [
+    "odbc-jdbc-only"
+  ],
+  "query_languages": [
+    "SQL",
+    "VBA"
+  ],
+  "written_in": [
+    "C++"
+  ],
+  "website": "https://www.microsoft.com/microsoft-365/access",
+  "docs_url": "https://support.microsoft.com/access",
+  "wikidata": "Q80689",
+  "radar_ring": "hold",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "sqlite",
+    "firebird",
+    "h2"
+  ],
+  "sources": [
+    "https://learn.microsoft.com/lifecycle/products/access-2024",
+    "https://support.microsoft.com/en-gb/office/what-s-new-in-access-2024-a4643663-59a9-48e8-87ae-43cfdd9ba267",
+    "https://en.wikipedia.org/wiki/Microsoft_Access"
+  ],
+  "last_verified": "2026-12-03",
+  "free_access": {
+    "model": "free-trial-time-limited",
+    "limits_summary": "One-month free trial of Microsoft 365 (which includes Access). Access is also sold by Microsoft 365 subscription or as a one-time purchase (Access 2024); no free ongoing option.",
+    "sources": [
+      {
+        "title": "Microsoft Access",
+        "url": "https://www.microsoft.com/en-us/microsoft-365/access",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The page says Access is PC only. Trial applies to the Microsoft 365 subscription."
+  },
+  "profile_url": "https://databaseradar.com/databases/microsoft-access/"
+}

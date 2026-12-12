@@ -1,0 +1,67 @@
+{
+  "slug": "informix",
+  "name": "IBM Informix",
+  "aliases": [
+    "Informix",
+    "HCL Informix",
+    "Informix Dynamic Server"
+  ],
+  "company_slug": "ibm",
+  "categories": [
+    "enterprise-legacy-rdbms"
+  ],
+  "status": "active",
+  "license": "LicenseRef-Proprietary",
+  "open_source": false,
+  "first_release_year": 1981,
+  "latest_version": "15.0.1.18",
+  "latest_release_date": "2026-09-30",
+  "deployment": [
+    "self-hosted",
+    "managed"
+  ],
+  "wire_compatibility": [
+    "mongodb",
+    "http-rest"
+  ],
+  "query_languages": [
+    "SQL",
+    "SPL"
+  ],
+  "written_in": [],
+  "website": "https://www.ibm.com/products/informix",
+  "docs_url": "https://www.ibm.com/docs/en/informix-servers",
+  "wikidata": "Q1050734",
+  "wikipedia": "https://en.wikipedia.org/wiki/Informix",
+  "radar_ring": "hold",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "ibm-db2",
+    "oracle-database",
+    "microsoft-sql-server",
+    "sap-ase",
+    "postgresql"
+  ],
+  "sources": [
+    "https://www.ibm.com/support/pages/node/7290019",
+    "https://www.ibm.com/support/pages/defects-fix-list-informix-server-v150-releases",
+    "https://www.ibm.com/support/pages/fix-list-informix-server-15010-release",
+    "https://help.hcl-software.com/hclinformix/15.0/json/ids_json_004.html",
+    "https://en.wikipedia.org/wiki/IBM_Informix",
+    "https://en.wikipedia.org/wiki/Informix_Corporation"
+  ],
+  "last_verified": "2026-12-03",
+  "free_access": {
+    "model": "free-tier-permanent",
+    "limits_summary": "Developer Edition: no-cost server for individual development, testing and prototyping (no usage limits stated). Innovator-C Edition: free for development, testing and small production use, limited to two cores and 8 GB RAM.",
+    "sources": [
+      {
+        "title": "IBM Informix",
+        "url": "https://www.ibm.com/products/informix",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "Developer Edition is aimed at individual development use, so production use under that edition is not stated as free."
+  },
+  "profile_url": "https://databaseradar.com/databases/informix/"
+}

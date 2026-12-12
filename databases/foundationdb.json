@@ -1,0 +1,61 @@
+{
+  "slug": "foundationdb",
+  "name": "FoundationDB",
+  "aliases": [
+    "FDB"
+  ],
+  "company_slug": "apple",
+  "categories": [
+    "distributed-kv"
+  ],
+  "status": "active",
+  "license": "Apache-2.0",
+  "open_source": true,
+  "first_release_year": 2013,
+  "latest_version": "8.0.1",
+  "latest_release_date": "2026-11-17",
+  "deployment": [
+    "self-hosted"
+  ],
+  "wire_compatibility": [],
+  "query_languages": [],
+  "written_in": [
+    "C++"
+  ],
+  "website": "https://www.foundationdb.org",
+  "github_repo": "https://github.com/apple/foundationdb",
+  "docs_url": "https://apple.github.io/foundationdb/",
+  "wikidata": "Q14346046",
+  "wikipedia": "https://en.wikipedia.org/wiki/FoundationDB",
+  "radar_ring": "assess",
+  "radar_updated": "2026-12-07",
+  "alternatives": [
+    "tidb",
+    "cockroachdb"
+  ],
+  "sources": [
+    "https://github.com/apple/foundationdb",
+    "https://github.com/apple/foundationdb/releases/tag/8.0.1",
+    "https://apple.github.io/foundationdb/",
+    "https://apple.github.io/foundationdb/release-notes/release-notes-800.html",
+    "https://apple.github.io/foundationdb/release-notes/release-notes-730.html",
+    "https://endoflife.date/foundationdb",
+    "https://en.wikipedia.org/wiki/FoundationDB",
+    "https://siliconangle.com/2013/08/21/foundationdb-goes-public-releases-nosql-database-with-unique-acid-transactions/",
+    "https://siliconangle.com/blog/2018/04/19/apple-makes-foundationdb-database-open-source/"
+  ],
+  "last_verified": "2026-12-11",
+  "free_access": {
+    "model": "unknown",
+    "limits_summary": "",
+    "sources": [
+      {
+        "title": "FoundationDB site",
+        "url": "https://apple.github.io/foundationdb/",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The site names no license or open-source status; only a copyright line appears. The data file lists Apache-2.0, which is not confirmed by the fetched page. Free-access terms not stated."
+  },
+  "profile_url": "https://databaseradar.com/databases/foundationdb/"
+}

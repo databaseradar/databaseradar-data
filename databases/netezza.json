@@ -1,0 +1,67 @@
+{
+  "slug": "netezza",
+  "name": "IBM Netezza Performance Server",
+  "aliases": [
+    "Netezza",
+    "NPS",
+    "IBM PureData System for Analytics",
+    "Netezza SaaS"
+  ],
+  "company_slug": "ibm",
+  "categories": [
+    "mpp-warehouse",
+    "cloud-data-warehouse"
+  ],
+  "status": "active",
+  "license": "LicenseRef-Proprietary",
+  "open_source": false,
+  "first_release_year": 2019,
+  "latest_version": "11.3.1.3-IF6",
+  "latest_release_date": "2026-10-12",
+  "deployment": [
+    "self-hosted",
+    "managed"
+  ],
+  "wire_compatibility": [
+    "odbc-jdbc-only"
+  ],
+  "query_languages": [
+    "SQL"
+  ],
+  "written_in": [],
+  "website": "https://www.ibm.com/products/netezza",
+  "docs_url": "https://www.ibm.com/docs/en/netezza",
+  "radar_ring": "hold",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "teradata",
+    "vertica",
+    "greenplum",
+    "ibm-db2",
+    "amazon-redshift",
+    "snowflake"
+  ],
+  "sources": [
+    "https://www.ibm.com/products/netezza",
+    "https://www.ibm.com/new/announcements/netezza-in-2026-powering-the-future-of-enterprise-analytics",
+    "https://www.ibm.com/docs/en/SSTNZ3/get-started/relnotes/relnotes112.html",
+    "https://www.ibm.com/docs/en/SSTNZ3/get-started/relnotes/relnotes113.html",
+    "https://en.wikipedia.org/wiki/Netezza",
+    "https://www.ibm.com/support/pages/node/7292041"
+  ],
+  "last_verified": "2026-12-03",
+  "license_notes": "Commercial license. The latest_release_date is the publication date of the first IBM security bulletin naming 11.3.1.3-IF6 as the fixed release; IBM does not publish a separate release date for it.",
+  "free_access": {
+    "model": "unknown",
+    "limits_summary": "",
+    "sources": [
+      {
+        "title": "IBM Netezza",
+        "url": "https://www.ibm.com/products/netezza",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The page offers a 'Start free trial' into an IBM Cloud catalog service with no stated limits or expiry; pricing is subscription. Trial length not confirmed."
+  },
+  "profile_url": "https://databaseradar.com/databases/netezza/"
+}

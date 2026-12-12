@@ -1,0 +1,107 @@
+{
+  "slug": "redpanda-data",
+  "name": "Redpanda Data, Inc.",
+  "org_type": "company",
+  "website": "https://www.redpanda.com",
+  "hq": {
+    "city": "San Francisco",
+    "region": "CA",
+    "country": "US"
+  },
+  "founded_year": 2019,
+  "founders": [
+    {
+      "name": "Alex Gallego",
+      "role": "Founder & CEO"
+    }
+  ],
+  "ownership": "private",
+  "products": [
+    "redpanda"
+  ],
+  "funding_total_usd": 265500000,
+  "funding_notes": "Computed as the sum of disclosed rounds: seed $3M and Series A $12.5M (announced together in January 2021), Series B $50M, Series C $100M and Series D $100M. The company was originally named Vectorized.",
+  "funding_rounds": [
+    {
+      "date": "2025-04-03",
+      "round": "Series D",
+      "amount_usd": 100000000,
+      "valuation_usd": 1000000000,
+      "lead_investors": [
+        "GV"
+      ],
+      "source": "https://www.redpanda.com/press/redpanda-raises-100m-launches-enterprise-agentic-ai-platform"
+    },
+    {
+      "date": "2023-06-27",
+      "round": "Series C",
+      "amount_usd": 100000000,
+      "lead_investors": [
+        "Lightspeed Venture Partners",
+        "GV",
+        "Haystack VC"
+      ],
+      "source": "https://techcrunch.com/2023/06/27/redpanda-nabs-100m-series-c-as-streaming-service-gains-traction"
+    },
+    {
+      "date": "2022-02-23",
+      "round": "Series B",
+      "amount_usd": 50000000,
+      "investors": [
+        "GV",
+        "Lightspeed Venture Partners",
+        "Haystack VC"
+      ],
+      "source": "https://redpanda.com/press/redpanda-announces-50m-series-b-funding-from-gv-lightspeed-venture-partners-and-haystack-vc"
+    },
+    {
+      "date": "2021-01-26",
+      "round": "Series A",
+      "amount_usd": 12500000,
+      "lead_investors": [
+        "Lightspeed Venture Partners"
+      ],
+      "investors": [
+        "GV"
+      ],
+      "source": "https://techcrunch.com/2021/01/26/vectorized-announces-15-5m-investment-to-build-simpler-streaming-data-tool/"
+    },
+    {
+      "date": "2021-01-26",
+      "round": "Seed",
+      "amount_usd": 3000000,
+      "lead_investors": [
+        "Lightspeed Venture Partners"
+      ],
+      "source": "https://techcrunch.com/2021/01/26/vectorized-announces-15-5m-investment-to-build-simpler-streaming-data-tool/"
+    }
+  ],
+  "acquisitions": [
+    {
+      "date": "2025-10-28",
+      "target_name": "Oxla",
+      "summary": "Adds a distributed SQL query engine so AI agents and applications can query streaming and stored data through standard SQL.",
+      "amount_usd": null,
+      "source": "https://redpanda.com/press/redpanda-acquires-oxla-launches-new-agentic-data-plane-for-enterprise-data"
+    },
+    {
+      "date": "2024-05-30",
+      "target_name": "Benthos",
+      "summary": "Brings in an open-source stream processing and connector framework, relaunched as Redpanda Connect.",
+      "amount_usd": null,
+      "source": "https://techcrunch.com/2024/05/30/redpanda-acquires-benthos-to-expand-its-end-to-end-streaming-data-platform"
+    }
+  ],
+  "sources": [
+    "https://www.redpanda.com/press/redpanda-raises-100m-launches-enterprise-agentic-ai-platform",
+    "https://redpanda.com/press/redpanda-acquires-oxla-launches-new-agentic-data-plane-for-enterprise-data",
+    "https://redpanda.com/press/redpanda-announces-50m-series-b-funding-from-gv-lightspeed-venture-partners-and-haystack-vc",
+    "https://techcrunch.com/2023/06/27/redpanda-nabs-100m-series-c-as-streaming-service-gains-traction",
+    "https://techcrunch.com/2021/01/26/vectorized-announces-15-5m-investment-to-build-simpler-streaming-data-tool/",
+    "https://techcrunch.com/2024/05/30/redpanda-acquires-benthos-to-expand-its-end-to-end-streaming-data-platform",
+    "https://www.bloomberg.com/news/articles/2025-04-03/gv-lightspeed-funding-deal-lifts-redpanda-to-unicorn-valuation",
+    "https://www.redpanda.com/blog/open-source"
+  ],
+  "last_verified": "2026-12-07",
+  "profile_url": "https://databaseradar.com/companies/redpanda-data/"
+}

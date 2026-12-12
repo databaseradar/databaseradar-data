@@ -1,0 +1,73 @@
+{
+  "slug": "influxdb",
+  "name": "InfluxDB",
+  "aliases": [
+    "InfluxDB 3",
+    "InfluxDB 3 Core",
+    "InfluxDB 3 Enterprise"
+  ],
+  "company_slug": "influxdata",
+  "categories": [
+    "general-tsdb",
+    "metrics-monitoring"
+  ],
+  "status": "active",
+  "license": "MIT OR Apache-2.0",
+  "license_notes": "InfluxDB 3 Core is dual-licensed MIT or Apache-2.0 at the user's choice. InfluxDB 3 Enterprise and the InfluxDB Cloud services are commercial. Earlier 1.x and 2.x open-source lines (Go) remain in use; 2.x introduced the Flux language, which version 3 does not carry forward as a primary query language.",
+  "open_source": true,
+  "first_release_year": 2013,
+  "latest_version": "3.12.3",
+  "latest_release_date": "2026-11-20",
+  "deployment": [
+    "self-hosted",
+    "managed",
+    "serverless"
+  ],
+  "wire_compatibility": [
+    "influxdb-line",
+    "http-rest",
+    "arrow-flight"
+  ],
+  "query_languages": [
+    "SQL",
+    "InfluxQL"
+  ],
+  "written_in": [
+    "Rust"
+  ],
+  "website": "https://www.influxdata.com",
+  "github_repo": "https://github.com/influxdata/influxdb",
+  "docs_url": "https://docs.influxdata.com/",
+  "wikidata": "Q28127110",
+  "wikipedia": "https://en.wikipedia.org/wiki/InfluxDB",
+  "radar_ring": "trial",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "timescaledb",
+    "questdb",
+    "victoriametrics",
+    "prometheus",
+    "kdb",
+    "clickhouse"
+  ],
+  "sources": [
+    "https://github.com/influxdata/influxdb",
+    "https://github.com/influxdata/influxdb/releases/tag/v3.12.3",
+    "https://docs.influxdata.com/influxdb3/core/release-notes/",
+    "https://www.influxdata.com"
+  ],
+  "last_verified": "2026-12-03",
+  "free_access": {
+    "model": "fully-free-open-source",
+    "limits_summary": "InfluxDB 3 Core is free to self-host and open source with no license required, per the page. Cloud Serverless has a free tier with limited ingestion rates and 30-day retention (no numeric caps stated).",
+    "sources": [
+      {
+        "title": "InfluxData pricing",
+        "url": "https://www.influxdata.com/pricing/",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "Cloud Serverless free tier is described in the FAQ. The pricing section also offers $250 in free credit on upgrade to usage-based billing, which the page describes as applying to the first 30 days. InfluxDB 3 Enterprise has a 30-day free trial."
+  },
+  "profile_url": "https://databaseradar.com/databases/influxdb/"
+}

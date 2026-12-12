@@ -1,0 +1,53 @@
+{
+  "slug": "typesense",
+  "name": "Typesense",
+  "aliases": [
+    "Typesense Cloud"
+  ],
+  "company_slug": "typesense-inc",
+  "categories": [
+    "developer-search"
+  ],
+  "tags": [
+    "vector-search",
+    "hybrid-search"
+  ],
+  "status": "active",
+  "license": "GPL-3.0-only",
+  "license_notes": "Typesense Server is GPL-3.0; the official API client libraries are Apache 2.0. Typesense Cloud is a commercial managed service billed per cluster hour and bandwidth rather than per record or search.",
+  "open_source": true,
+  "first_release_year": 2018,
+  "latest_version": "30.2",
+  "latest_release_date": "2026-04-19",
+  "deployment": [
+    "self-hosted",
+    "managed"
+  ],
+  "wire_compatibility": [
+    "http-rest"
+  ],
+  "query_languages": [],
+  "written_in": [
+    "C++"
+  ],
+  "website": "https://typesense.org",
+  "github_repo": "https://github.com/typesense/typesense",
+  "docs_url": "https://typesense.org/docs/",
+  "alternatives": [
+    "algolia",
+    "meilisearch",
+    "elasticsearch",
+    "opensearch",
+    "azure-ai-search"
+  ],
+  "sources": [
+    "https://github.com/typesense/typesense",
+    "https://github.com/typesense/typesense/releases",
+    "https://typesense.org/about/",
+    "https://console.dev/qa/typesense-jason-bosco/",
+    "https://dev.to/kishorenc/announcing-typesense-an-open-source-alternative-to-algolia-7h3",
+    "https://typesense.org/docs/guide/search-ui-components.html"
+  ],
+  "last_verified": "2026-12-11",
+  "profile_url": "https://databaseradar.com/databases/typesense/"
+}

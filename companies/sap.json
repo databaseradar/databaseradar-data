@@ -1,0 +1,58 @@
+{
+  "slug": "sap",
+  "name": "SAP SE",
+  "org_type": "company",
+  "website": "https://www.sap.com",
+  "hq": {
+    "city": "Walldorf",
+    "region": "Baden-Württemberg",
+    "country": "DE"
+  },
+  "founded_year": 1972,
+  "founders": [
+    {
+      "name": "Dietmar Hopp",
+      "role": "Co-founder"
+    },
+    {
+      "name": "Hans-Werner Hector",
+      "role": "Co-founder"
+    },
+    {
+      "name": "Hasso Plattner",
+      "role": "Co-founder"
+    },
+    {
+      "name": "Klaus Tschira",
+      "role": "Co-founder"
+    },
+    {
+      "name": "Claus Wellenreuther",
+      "role": "Co-founder"
+    }
+  ],
+  "ownership": "public",
+  "ticker": "NYSE:SAP",
+  "products": [
+    "sap-hana",
+    "sap-ase"
+  ],
+  "funding_notes": "Public company, also listed in Frankfurt (FWB: SAP). SAP is a premier member of the OpenSearch Software Foundation.",
+  "acquisitions": [
+    {
+      "date": "2010-05-12",
+      "target_name": "Sybase",
+      "summary": "Bought the maker of Sybase ASE, IQ and SQL Anywhere plus mobile data management software, giving SAP its own database portfolio.",
+      "amount_usd": 5800000000,
+      "source": "https://www.sap.com/investors/en/financial-news/ad-hoc-news/2010/05/934992.html"
+    }
+  ],
+  "employees_range": "5001+",
+  "sources": [
+    "https://www.sap.com/investors/en/financial-news/ad-hoc-news/2010/05/934992.html",
+    "https://en.wikipedia.org/wiki/SAP",
+    "https://linuxfoundation.org/press/linux-foundation-announces-opensearch-software-foundation-to-foster-open-collaboration-in-search-and-analytics"
+  ],
+  "last_verified": "2026-12-03",
+  "profile_url": "https://databaseradar.com/companies/sap/"
+}

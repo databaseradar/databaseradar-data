@@ -1,0 +1,50 @@
+{
+  "slug": "teradata",
+  "name": "Teradata Corporation",
+  "org_type": "company",
+  "website": "https://www.teradata.com",
+  "hq": {
+    "city": "San Diego",
+    "region": "CA",
+    "country": "US"
+  },
+  "founded_year": 1979,
+  "ownership": "public",
+  "ticker": "NYSE:TDC",
+  "products": [
+    "teradata"
+  ],
+  "acquisitions": [
+    {
+      "date": "2023-07-24",
+      "target_name": "Stemma",
+      "summary": "Added AI-driven data catalog and discovery technology and staff to the VantageCloud platform.",
+      "amount_usd": null,
+      "source": "https://www.businesswire.com/news/home/20230724821000/en/Teradata-Acquires-Stemma-Adding-AI-Technology-and-Talent-to-Accelerate-Transformative-Analytics-Value-for-Customers/"
+    },
+    {
+      "date": "2011-03-03",
+      "target_name": "Aster Data Systems",
+      "summary": "Brought in a massively parallel analytic database with SQL-MapReduce to extend Teradata into big-data analytics.",
+      "amount_usd": 263000000,
+      "source": "https://www.csoonline.com/article/528922/build-ci-sdlc-teradata-buys-aster-data-boosts-big-data-wares.html"
+    },
+    {
+      "date": "2011-03-03",
+      "target_name": "Aster Data Systems",
+      "summary": "Brought in Aster's tools, which tied MapReduce to standard SQL, to extend Teradata into big-data analytics.",
+      "amount_usd": 263000000,
+      "source": "https://www.csoonline.com/article/528922/build-ci-sdlc-teradata-buys-aster-data-boosts-big-data-wares.html"
+    }
+  ],
+  "employees_range": "5001+",
+  "funding_notes": "Public company; spun off from NCR with shares trading from October 2007. Q3 2026 results (2026-11-05) reported total ARR of $1.512B; no strategic review or sale was disclosed.",
+  "sources": [
+    "https://www.sec.gov/Archives/edgar/data/0000816761/000162828026071034/tdc09302026exhibit991.htm",
+    "https://www.businesswire.com/news/home/20230724821000/en/Teradata-Acquires-Stemma-Adding-AI-Technology-and-Talent-to-Accelerate-Transformative-Analytics-Value-for-Customers/",
+    "https://www.csoonline.com/article/528922/build-ci-sdlc-teradata-buys-aster-data-boosts-big-data-wares.html",
+    "https://en.wikipedia.org/wiki/Teradata"
+  ],
+  "last_verified": "2026-12-03",
+  "profile_url": "https://databaseradar.com/companies/teradata/"
+}

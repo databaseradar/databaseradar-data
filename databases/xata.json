@@ -1,0 +1,59 @@
+{
+  "slug": "xata",
+  "name": "Xata",
+  "aliases": [
+    "Xata Cloud"
+  ],
+  "company_slug": "xata",
+  "categories": [
+    "relational-oltp"
+  ],
+  "tags": [
+    "serverless",
+    "branching",
+    "cloud-native"
+  ],
+  "status": "active",
+  "license": "Apache-2.0",
+  "license_notes": "The self-hostable platform on GitHub is Apache 2.0. Xata's proprietary storage engine (Xatastor), multi-region deployment code and some multi-tenant security features stay closed and are used in Xata Cloud and BYOC deployments.",
+  "open_source": true,
+  "first_release_year": 2022,
+  "latest_version": null,
+  "latest_release_date": null,
+  "deployment": [
+    "self-hosted",
+    "managed",
+    "serverless"
+  ],
+  "wire_compatibility": [
+    "postgres",
+    "http-rest"
+  ],
+  "query_languages": [
+    "SQL",
+    "PL/pgSQL"
+  ],
+  "written_in": [
+    "Go"
+  ],
+  "website": "https://xata.io",
+  "github_repo": "https://github.com/xataio/xata",
+  "docs_url": "https://xata.io/docs",
+  "alternatives": [
+    "neon",
+    "supabase",
+    "postgresql",
+    "planetscale"
+  ],
+  "sources": [
+    "https://github.com/xataio/xata",
+    "https://xata.io/blog/open-source-postgres-branching-copy-on-write",
+    "https://dealroom.co/news/170903-clickhouse-buys-xata-to-pull-ai-data-workloads-onto-one-platform/",
+    "https://itbrief.com.au/story/clickhouse-expands-with-xata-deal-into-postgres-ai",
+    "https://www.itpro.com/business/acquisition/clickhouse-expands-enterprise-platform-with-xata-acquisition",
+    "https://xata.io/blog/xata-series-a-announcement",
+    "https://xata.io/blog/hello-world"
+  ],
+  "last_verified": "2026-12-11",
+  "profile_url": "https://databaseradar.com/databases/xata/"
+}

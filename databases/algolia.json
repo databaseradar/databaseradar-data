@@ -1,0 +1,62 @@
+{
+  "slug": "algolia",
+  "name": "Algolia",
+  "company_slug": "algolia",
+  "categories": [
+    "developer-search"
+  ],
+  "status": "active",
+  "license": "LicenseRef-Proprietary",
+  "open_source": false,
+  "first_release_year": null,
+  "latest_version": "rolling",
+  "latest_release_date": null,
+  "deployment": [
+    "managed"
+  ],
+  "wire_compatibility": [
+    "http-rest"
+  ],
+  "query_languages": [],
+  "written_in": [
+    "C++"
+  ],
+  "website": "https://www.algolia.com",
+  "docs_url": "https://www.algolia.com/doc/",
+  "radar_ring": "trial",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "meilisearch",
+    "elasticsearch",
+    "opensearch",
+    "azure-ai-search"
+  ],
+  "sources": [
+    "https://www.algolia.com/about",
+    "https://www.algolia.com/doc/",
+    "https://stackshare.io/posts/how-algolia-built-their-realtime-search-as-a-service-product",
+    "https://www.algolia.com/about/news/algolia-appoints-stephen-lynch-as-chief-executive-officer",
+    "https://hpcwire.com/bigdatawire/this-just-in/algolia-acquires-velou-to-advance-ai-product-intelligence-across-every-search-recommendation-and-ai-agent/",
+    "https://en.wikipedia.org/wiki/Algolia",
+    "https://techcrunch.com/?p=944200",
+    "https://www.algolia.com/doc/guides/managing-results/optimize-search-results/typo-tolerance/",
+    "https://www.algolia.com/doc/guides/managing-results/refine-results/faceting/"
+  ],
+  "last_verified": "2026-12-03",
+  "tags": [
+    "hybrid-search"
+  ],
+  "free_access": {
+    "model": "free-tier-permanent",
+    "limits_summary": "Free plan: 10,000 search requests per month, 50,000 records (not stated as monthly), 5,000 recommendation requests per month, 5,000 crawls per month, up to 20 indices per application, 1 application. No credit card required.",
+    "sources": [
+      {
+        "title": "Algolia pricing",
+        "url": "https://www.algolia.com/pricing/",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "Earlier fetch of the pricing page was garbled; this plan detail came from the trailing-slash URL."
+  },
+  "profile_url": "https://databaseradar.com/databases/algolia/"
+}

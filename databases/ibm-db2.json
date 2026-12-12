@@ -1,0 +1,72 @@
+{
+  "slug": "ibm-db2",
+  "name": "IBM Db2",
+  "aliases": [
+    "Db2",
+    "DB2",
+    "Db2 LUW",
+    "Db2 for z/OS"
+  ],
+  "company_slug": "ibm",
+  "categories": [
+    "relational-oltp",
+    "enterprise-legacy-rdbms"
+  ],
+  "status": "active",
+  "license": "LicenseRef-Proprietary",
+  "license_notes": "Commercial licensing; a free Community Edition of Db2 LUW is available with resource limits.",
+  "open_source": false,
+  "first_release_year": 1983,
+  "latest_version": "12.1.6",
+  "latest_release_date": "2026-11-25",
+  "deployment": [
+    "self-hosted",
+    "managed"
+  ],
+  "wire_compatibility": [],
+  "query_languages": [
+    "SQL",
+    "SQL PL"
+  ],
+  "written_in": [
+    "C",
+    "C++"
+  ],
+  "website": "https://www.ibm.com/products/db2",
+  "docs_url": "https://www.ibm.com/docs/en/db2/12.1.x",
+  "wikidata": "Q431195",
+  "wikipedia": "https://en.wikipedia.org/wiki/IBM_Db2",
+  "radar_ring": "hold",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "oracle-database",
+    "microsoft-sql-server",
+    "postgresql",
+    "informix",
+    "sap-ase"
+  ],
+  "sources": [
+    "https://www.ibm.com/support/pages/db2-version-121-mod-6-fix-pack-0-linux-unix-and-windows",
+    "https://www.ibm.com/support/pages/download-db2-fix-packs-version-db2-linux-unix-and-windows",
+    "https://www.ibm.com/new/announcements/ibm-db2-12-1-6-smarter-queries-self-healing-clusters-and-stronger-security-for-the-ai-era",
+    "https://www.ibm.com/support/pages/node/7278094",
+    "https://en.wikipedia.org/wiki/IBM_Db2"
+  ],
+  "last_verified": "2026-12-03",
+  "tags": [
+    "vector-search"
+  ],
+  "free_access": {
+    "model": "free-tier-permanent",
+    "limits_summary": "Db2 SaaS Free plan (perpetually free product tier): up to 200 MB storage, 5 connections, single schema; no cross-AZ HA or cross-region DR. Db2 12.1 AI Community edition (download): 4 CPU cores and 16 GB memory, Community Support.",
+    "sources": [
+      {
+        "title": "IBM Db2 pricing",
+        "url": "https://www.ibm.com/products/db2/pricing",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "Free access is described as ongoing, with no expiry stated. Community edition storage limit not stated on the page."
+  },
+  "profile_url": "https://databaseradar.com/databases/ibm-db2/"
+}

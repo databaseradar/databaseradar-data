@@ -1,0 +1,57 @@
+{
+  "slug": "leveldb",
+  "name": "LevelDB",
+  "company_slug": "google",
+  "categories": [
+    "embedded-kv"
+  ],
+  "tags": [
+    "embedded"
+  ],
+  "status": "maintenance",
+  "license": "BSD-3-Clause",
+  "license_notes": "Permissive BSD 3-Clause license.",
+  "open_source": true,
+  "first_release_year": 2011,
+  "latest_version": "1.23",
+  "latest_release_date": "2021-02-23",
+  "deployment": [
+    "embedded"
+  ],
+  "wire_compatibility": [],
+  "query_languages": [],
+  "written_in": [
+    "C++"
+  ],
+  "website": "https://github.com/google/leveldb",
+  "github_repo": "https://github.com/google/leveldb",
+  "docs_url": "https://github.com/google/leveldb/blob/main/doc/index.md",
+  "wikidata": "Q630473",
+  "wikipedia": "https://en.wikipedia.org/wiki/LevelDB",
+  "radar_ring": "hold",
+  "radar_updated": "2026-12-07",
+  "alternatives": [
+    "rocksdb",
+    "lmdb"
+  ],
+  "sources": [
+    "https://github.com/google/leveldb",
+    "https://redirect.github.com/google/leveldb/releases/tag/1.23",
+    "https://sourceforge.net/projects/leveldb.mirror/files/v1.20",
+    "https://en.wikipedia.org/wiki/LevelDB"
+  ],
+  "last_verified": "2026-12-11",
+  "free_access": {
+    "model": "fully-free-open-source",
+    "limits_summary": "Not applicable (BSD 3-Clause license).",
+    "sources": [
+      {
+        "title": "LevelDB LICENSE (GitHub)",
+        "url": "https://github.com/google/leveldb/blob/main/LICENSE",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The LICENSE file is BSD 3-Clause, copyright The LevelDB Authors."
+  },
+  "profile_url": "https://databaseradar.com/databases/leveldb/"
+}

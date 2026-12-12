@@ -1,0 +1,63 @@
+{
+  "slug": "turso",
+  "name": "Turso",
+  "org_type": "company",
+  "website": "https://turso.tech",
+  "hq": {
+    "city": "San Francisco",
+    "region": "CA",
+    "country": "US"
+  },
+  "founded_year": 2021,
+  "founders": [
+    {
+      "name": "Glauber Costa",
+      "role": "Co-founder & CEO"
+    },
+    {
+      "name": "Pekka Enberg",
+      "role": "Co-founder & CTO"
+    }
+  ],
+  "ownership": "private",
+  "products": [
+    "turso"
+  ],
+  "funding_total_usd": 7000000,
+  "funding_notes": "Computed from disclosed rounds only: the $7M seed round of July 2022, raised under the ChiselStrike name. Turso's about page lists further investors (including Firestreak, Preston-Werner Ventures, Tokyo Black and Upside Partnership) but no later round amounts were found. The company describes itself as remote-first and 'technically' based in San Francisco. Supabase agreed to acquire Turso on 2026-10-02 for an undisclosed sum, announced alongside Supabase's $150M raise; both announcements describe the deal as in progress and no closing confirmation was found as of 2026-12-03, so ownership is still recorded as private.",
+  "funding_rounds": [
+    {
+      "date": "2022-07-27",
+      "round": "Seed",
+      "amount_usd": 7000000,
+      "lead_investors": [
+        "Norwest Venture Partners"
+      ],
+      "investors": [
+        "Blumberg Capital",
+        "Jamstack Innovation Fund",
+        "Essence VC",
+        "First Star Ventures",
+        "Mango Capital"
+      ],
+      "source": "https://prnewswire.com/news-releases/chiselstrike-raises-7-million-in-seed-funding-to-advance-open-source-backend-development-platform-301593869.html"
+    }
+  ],
+  "acquired_by": {
+    "company_slug": "supabase-inc",
+    "date": "2026-10-02",
+    "status": "announced",
+    "amount_usd": null,
+    "source": "https://supabase.com/blog/supabase-is-acquiring-turso"
+  },
+  "sources": [
+    "https://turso.tech/about",
+    "https://turso.tech/blog/turso-is-joining-supabase",
+    "https://supabase.com/blog/supabase-is-acquiring-turso",
+    "https://siliconangle.com/2026/10/02/database-startup-supabase-raises-150m-acquires-turso/",
+    "https://prnewswire.com/news-releases/chiselstrike-raises-7-million-in-seed-funding-to-advance-open-source-backend-development-platform-301593869.html",
+    "https://turso.tech/blog/announcing-chiselstrike-turso-164472456b29"
+  ],
+  "last_verified": "2026-12-03",
+  "profile_url": "https://databaseradar.com/companies/turso/"
+}

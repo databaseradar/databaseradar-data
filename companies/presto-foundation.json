@@ -1,0 +1,27 @@
+{
+  "slug": "presto-foundation",
+  "name": "Presto Foundation",
+  "org_type": "foundation",
+  "website": "https://prestodb.io",
+  "hq": {
+    "city": null,
+    "region": null,
+    "country": "US"
+  },
+  "founded_year": 2019,
+  "project_origin_year": 2012,
+  "ownership": "non-profit",
+  "parent_company_slug": "linux-foundation",
+  "products": [
+    "presto"
+  ],
+  "sources": [
+    "https://www.linuxfoundation.org/press/press-release/facebook-uber-twitter-and-alibaba-form-presto-foundation-to-tackle-distributed-data-processing-at-scale",
+    "https://prestodb.io/blog/2019/09/23/linux-foundation/",
+    "https://prestodb.io/members-presto-foundation/",
+    "https://www.uber.com/blog/presto-foundation/",
+    "https://businesswire.com/news/home/20230606005992/en/Presto-Foundation-Announces-IBM-Membership-and-Community-Momentum-as-Annual-PrestoCon-Day-Approaches"
+  ],
+  "last_verified": "2026-12-03",
+  "profile_url": "https://databaseradar.com/companies/presto-foundation/"
+}

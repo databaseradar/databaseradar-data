@@ -1,0 +1,27 @@
+{
+  "slug": "opensearch-software-foundation",
+  "name": "OpenSearch Software Foundation",
+  "org_type": "foundation",
+  "website": "https://opensearch.org",
+  "hq": {
+    "city": null,
+    "region": null,
+    "country": "US"
+  },
+  "founded_year": 2024,
+  "project_origin_year": 2021,
+  "ownership": "non-profit",
+  "parent_company_slug": "linux-foundation",
+  "products": [
+    "opensearch"
+  ],
+  "funding_notes": "Governance: funded by tiered memberships under the Linux Foundation; technical direction is set by a technical steering committee. Launch premier members were AWS, SAP and Uber; IBM later joined as a premier member, and new general members were added through 2026. On 22 September 2026, at OpenSearchCon North America, the foundation named Adelean, Intel and Sidecar as new general members.",
+  "sources": [
+    "https://linuxfoundation.org/press/linux-foundation-announces-opensearch-software-foundation-to-foster-open-collaboration-in-search-and-analytics",
+    "https://techcrunch.com/2024/09/16/aws-brings-opensearch-under-the-linux-foundation-umbrella",
+    "https://www.linuxfoundation.org/press/opensearch-software-foundation-welcomes-ibm-as-a-premier-member",
+    "https://www.linuxfoundation.org/press/opensearch-software-foundation-expands-enterprise-ecosystem-with-new-members"
+  ],
+  "last_verified": "2026-12-03",
+  "profile_url": "https://databaseradar.com/companies/opensearch-software-foundation/"
+}

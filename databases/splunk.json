@@ -1,0 +1,62 @@
+{
+  "slug": "splunk",
+  "name": "Splunk",
+  "aliases": [
+    "Splunk Enterprise",
+    "Splunk Cloud Platform"
+  ],
+  "company_slug": "splunk",
+  "categories": [
+    "log-search"
+  ],
+  "status": "active",
+  "license": "LicenseRef-Proprietary",
+  "license_notes": "Commercial software licensed by ingest volume or workload; a limited free tier exists. Splunk has been part of Cisco since March 2024.",
+  "open_source": false,
+  "first_release_year": 2005,
+  "latest_version": "10.6.2",
+  "latest_release_date": "2026-11-19",
+  "deployment": [
+    "self-hosted",
+    "managed"
+  ],
+  "wire_compatibility": [
+    "http-rest"
+  ],
+  "query_languages": [
+    "SPL",
+    "SPL2"
+  ],
+  "written_in": [],
+  "website": "https://www.splunk.com",
+  "docs_url": "https://help.splunk.com/",
+  "wikidata": "Q125525849",
+  "radar_ring": "trial",
+  "radar_updated": "2026-12-03",
+  "alternatives": [
+    "elasticsearch",
+    "opensearch",
+    "clickhouse"
+  ],
+  "sources": [
+    "https://help.splunk.com/en/splunk-enterprise/release-notes-and-updates/release-notes/10.6/whats-new",
+    "https://www.splunk.com/en_us/blog/platform/announcing-splunk-cloud-platform-10-6-and-splunk-enterprise-10-6.html",
+    "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2024/m03/cisco-completes-acquisition-of-splunk.html",
+    "https://visualstudiomagazine.com/Articles/2005/11/15/Profile-In-Search-of-Better-DataCenter-Management.aspx",
+    "https://en.wikipedia.org/wiki/Splunk"
+  ],
+  "last_verified": "2026-12-03",
+  "free_access": {
+    "model": "free-tier-permanent",
+    "limits_summary": "Observability Cloud Free Edition: up to 15 hosts with no time limit (log monitoring marked coming soon). Other Splunk products have free trials with no length stated.",
+    "sources": [
+      {
+        "title": "Splunk pricing",
+        "url": "https://www.splunk.com/en_us/products/pricing.html",
+        "checked": "2026-12-09"
+      }
+    ],
+    "notes": "The free tier is for Observability Cloud, not the Splunk Cloud Platform or Enterprise, which have trials only."
+  },
+  "profile_url": "https://databaseradar.com/databases/splunk/"
+}

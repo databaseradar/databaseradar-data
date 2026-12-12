@@ -1,6 +1,6 @@
 # DatabaseRadar open data
 
-The structured facts behind [databaseradar.com](https://databaseradar.com): 134 database systems and 88 companies. Each record has its license, versions and release dates, deployment options, wire compatibility, ownership, funding and acquisitions, and the source links used to verify it.
+The structured facts behind [databaseradar.com](https://databaseradar.com): every database system and company in the catalog, updated automatically whenever the site changes. Each record has its license, versions and release dates, deployment options, wire compatibility, ownership, funding and acquisitions, and the source links used to verify it.
 
 | File | What it holds |
 |---|---|

@@ -46,7 +46,7 @@ jobs:
         if: steps.commit.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
-          HF_REPO: mehmetakar17/databaseradar-open-data
+          HF_REPO: mehmetakar/databaseradar-open-data
         run: |
           if [ -z "$HF_TOKEN" ]; then echo "HF_TOKEN not set; skipping."; exit 0; fi
           pip install --quiet huggingface_hub

@@ -32,7 +32,7 @@ Every record links back to its profile through `profile_url`. An empty field mea
 
 - Updated daily from [github.com/databaseradar/databaseradar-data](https://github.com/databaseradar/databaseradar-data)
 - Citable snapshots on Zenodo: [doi:10.5281/zenodo.25143358](https://doi.org/10.5281/zenodo.25143358)
-- Also on [Hugging Face](https://huggingface.co/datasets/mehmetakar17/databaseradar-open-data) and [Kaggle](https://www.kaggle.com/datasets/mehmetakar17/databaseradar-open-data)
+- Also on [Hugging Face](https://huggingface.co/datasets/mehmetakar/databaseradar-open-data) and [Kaggle](https://www.kaggle.com/datasets/mehmetakar17/databaseradar-open-data)
 
 ## License
 

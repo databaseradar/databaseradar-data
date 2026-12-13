@@ -13,6 +13,12 @@ The structured facts behind [databaseradar.com](https://databaseradar.com): ever
 
 The field reference is in the site's [methodology](https://databaseradar.com/methodology/). Every record links back to its page through `profile_url`.
 
+## Commit and merge message rule
+
+Every commit message and squash-merge message ends with this line, so the commits count on the owner's GitHub profile:
+
+    Co-authored-by: Mehmet <166406477+mehmetakar17@users.noreply.github.com>
+
 ## License
 
 The data is under [CC BY 4.0](LICENSE). You may reuse it, commercially or not, with credit:

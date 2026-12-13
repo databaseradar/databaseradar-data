@@ -68,5 +68,7 @@
     ],
     "notes": "The page names the Apache 2.0 license in the footer. No cloud free trial terms stated."
   },
+  "radar_ring": "trial",
+  "radar_updated": "2026-12-13",
   "profile_url": "https://databaseradar.com/databases/apache-doris/"
 }

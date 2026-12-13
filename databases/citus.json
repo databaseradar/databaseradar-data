@@ -70,5 +70,7 @@
     ],
     "notes": "The license is not named on the page. A managed Azure service is described with no free trial or free tier stated."
   },
+  "radar_ring": "trial",
+  "radar_updated": "2026-12-13",
   "profile_url": "https://databaseradar.com/databases/citus/"
 }

@@ -16,6 +16,32 @@
   "first_release_year": 2016,
   "latest_version": "26.11",
   "latest_release_date": "2026-11-24",
+  "releases": [
+    {
+      "version": "26.11",
+      "date": "2026-11-24",
+      "source": "https://clickhouse.com/docs/whats-new/changelog",
+      "added": [
+        "Reading and writing the Vortex columnar format.",
+        "INSERT ... RETURNING (SELECT ...) over the inserted data.",
+        "filesystem_isolation server setting to run in a restricted mount namespace.",
+        "Quotas over any profile event, and Parquet GEOMETRY and GEOGRAPHY types read as ClickHouse geo types."
+      ],
+      "changed": [
+        "clickhouse-local keeps data in a per-user directory by default; --tmp restores the old behavior.",
+        "KILL QUERY and KILL MUTATION throw when nothing matches.",
+        "Outbound TLS connections verify that the certificate names the host.",
+        "Handler management moved to a new HANDLER ADMIN privilege group."
+      ],
+      "deprecated": [],
+      "removed": [
+        "detectCharset and detectLanguageUnknown; use detectLanguage.",
+        "Replicated and KeeperMap engines for temporary tables."
+      ],
+      "security": [],
+      "breaking": true
+    }
+  ],
   "deployment": [
     "self-hosted",
     "managed",

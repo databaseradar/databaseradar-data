@@ -16,6 +16,27 @@
   "first_release_year": 2009,
   "latest_version": "13.1.2",
   "latest_release_date": "2026-11-23",
+  "releases": [
+    {
+      "version": "13.1.2",
+      "date": "2026-11-23",
+      "source": "https://mariadb.com/docs/release-notes/community-server/13.1/13.1.2",
+      "added": [
+        "DENY clauses for negative grants, removed with REVOKE DENY.",
+        "JSON -> and ->> operators.",
+        "Automatic partition creation with INTERVAL for RANGE COLUMNS tables.",
+        "XXH3 and XXH32 hash functions and a VECTOR_INDEXES information schema table."
+      ],
+      "changed": [
+        "utf8 now means utf8mb4 unless UTF8_IS_UTF8MB3 is set in old_mode.",
+        "mariadb-dump no longer writes generated column values by default."
+      ],
+      "deprecated": [],
+      "removed": [],
+      "security": [],
+      "breaking": true
+    }
+  ],
   "deployment": [
     "self-hosted",
     "managed"

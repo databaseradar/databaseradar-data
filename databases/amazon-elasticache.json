@@ -72,5 +72,7 @@
     ],
     "notes": "Free usage does not accumulate month to month. The older Free Tier excludes ElastiCache Serverless."
   },
+  "radar_ring": "trial",
+  "radar_updated": "2026-12-13",
   "profile_url": "https://databaseradar.com/databases/amazon-elasticache/"
 }

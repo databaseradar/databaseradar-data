@@ -1,0 +1,73 @@
+{
+  "slug": "libsql",
+  "name": "libSQL",
+  "aliases": [
+    "sqld",
+    "libsql-server"
+  ],
+  "company_slug": "turso",
+  "categories": [
+    "embedded-relational"
+  ],
+  "status": "active",
+  "license": "MIT",
+  "license_notes": "The libSQL code is MIT-licensed. The SQLite code it is forked from is in the public domain.",
+  "open_source": true,
+  "first_release_year": 2022,
+  "latest_version": "0.10.0 (Rust crate)",
+  "latest_release_date": "2026-10-13",
+  "deployment": [
+    "embedded",
+    "self-hosted"
+  ],
+  "wire_compatibility": [
+    "http-rest"
+  ],
+  "query_languages": [
+    "SQL"
+  ],
+  "written_in": [
+    "C",
+    "Rust"
+  ],
+  "website": "https://github.com/tursodatabase/libsql",
+  "github_repo": "https://github.com/tursodatabase/libsql",
+  "docs_url": "https://github.com/tursodatabase/libsql/tree/main/docs",
+  "wikidata": null,
+  "notable_users": null,
+  "radar_ring": "trial",
+  "radar_updated": "2026-12-13",
+  "alternatives": [
+    "turso",
+    "sqlite",
+    "cloudflare-d1"
+  ],
+  "tags": [
+    "embedded",
+    "edge"
+  ],
+  "sources": [
+    "https://github.com/tursodatabase/libsql",
+    "https://github.com/tursodatabase/libsql/blob/main/LICENSE.md",
+    "https://github.com/tursodatabase/libsql/blob/main/libsql-sqlite3/VERSION",
+    "https://github.com/tursodatabase/libsql/blob/main/libsql-sqlite3/doc/libsql_extensions.md",
+    "https://github.com/tursodatabase/libsql/blob/main/libsql-server/README.md",
+    "https://github.com/tursodatabase/libsql/blob/main/docs/CONSISTENCY_MODEL.md",
+    "https://crates.io/crates/libsql/0.10.0",
+    "https://www.devclass.com/development/2022/10/05/sqlite-not-open-enough-and-needs-modernization-complains-project-which-forks-it/1630721"
+  ],
+  "last_verified": "2026-12-13",
+  "free_access": {
+    "model": "fully-free-open-source",
+    "limits_summary": "MIT-licensed source code with no usage limits.",
+    "sources": [
+      {
+        "title": "libSQL LICENSE.md",
+        "url": "https://github.com/tursodatabase/libsql/blob/main/LICENSE.md",
+        "checked": "2026-12-13"
+      }
+    ],
+    "notes": null
+  },
+  "profile_url": "https://databaseradar.com/databases/libsql/"
+}

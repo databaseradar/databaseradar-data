@@ -15,6 +15,7 @@
     "offline-first"
   ],
   "status": "maintenance",
+  "end_of_life": "2025-09-30",
   "license": "Apache-2.0",
   "license_notes": "Realm Core and the SDKs are Apache 2.0. MongoDB's Atlas Device Sync, App Services authentication and Data API ended on 30 September 2025; community branches of each SDK remove the sync code. Releases since 2026 are not code signed because Realm is no longer officially distributed by MongoDB.",
   "open_source": true,
@@ -50,5 +51,6 @@
     "https://www.mongodb.com/press/mongodb-strengthens-mobile-offerings-with-acquisition-of-realm"
   ],
   "last_verified": "2026-12-11",
+  "radar_not_placed_reason": "MongoDB deprecated the Realm SDKs and Device Sync in September 2024 and ended them on 30 September 2025.",
   "profile_url": "https://databaseradar.com/databases/realm/"
 }

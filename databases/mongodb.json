@@ -16,8 +16,75 @@
   "license_notes": "Community Server has been under the Server Side Public License since October 16, 2018 (earlier versions were AGPL-3.0). SSPL is not OSI-approved. Enterprise Advanced and Atlas are commercial.",
   "open_source": false,
   "first_release_year": 2009,
-  "latest_version": "9.0.8",
-  "latest_release_date": "2026-11-10",
+  "latest_version": "9.0.9",
+  "latest_release_date": "2026-12-08",
+  "releases": [
+    {
+      "version": "9.0.9",
+      "date": "2026-12-08",
+      "source": "https://www.mongodb.com/docs/manual/release-notes/9.0/",
+      "added": [],
+      "changed": [],
+      "deprecated": [],
+      "removed": [],
+      "security": [
+        "Fixes 36 CVEs, including most of CVE-2026-141604 through CVE-2026-141647 and CVE-2026-147580."
+      ],
+      "breaking": false
+    },
+    {
+      "version": "9.0.7",
+      "date": "2026-11-10",
+      "source": "https://www.mongodb.com/docs/manual/release-notes/9.0/",
+      "added": [],
+      "changed": [],
+      "deprecated": [],
+      "removed": [],
+      "security": [
+        "Fixes 25 CVEs, including CVE-2026-118383 and CVE-2026-120803 through CVE-2026-120828."
+      ],
+      "breaking": false
+    },
+    {
+      "version": "9.0.4",
+      "date": "2026-10-13",
+      "source": "https://www.mongodb.com/docs/manual/release-notes/9.0/",
+      "added": [],
+      "changed": [],
+      "deprecated": [],
+      "removed": [],
+      "security": [
+        "Fixes CVE-2026-96297, CVE-2026-96299, CVE-2026-103965, CVE-2026-104004 and CVE-2026-104005."
+      ],
+      "breaking": false
+    },
+    {
+      "version": "9.0.0",
+      "date": "2026-09-28",
+      "source": "https://www.mongodb.com/docs/manual/release-notes/9.0/",
+      "added": [
+        "Server-side JavaScript ($accumulator, $function, $where) is no longer deprecated and runs on a WebAssembly-based engine.",
+        "New schema validation level \"constraint\".",
+        "Per-query-shape settings: querySettings on find, distinct and aggregate, queryKnobs, and maxTimeMS via setQuerySettings.",
+        "Queryable Encryption prefix, suffix and substring queries are generally available.",
+        "Time series collections can be renamed with renameCollection."
+      ],
+      "changed": [
+        "A single query operation now has a memory limit; operations over it fail with ExceededMemoryLimit.",
+        "All ingested BSON objects are validated by default.",
+        "The server limits concurrently open multi-document transactions for external clients."
+      ],
+      "deprecated": [
+        "net.wireObjectCheck and the --objcheck and --noobjcheck options.",
+        "mongocryptd; use the Automatic Encryption Shared Library instead."
+      ],
+      "removed": [
+        "The ShardCatalogCacheCollectionMetadataMismatch inconsistency type."
+      ],
+      "security": [],
+      "breaking": true
+    }
+  ],
   "deployment": [
     "self-hosted",
     "managed"

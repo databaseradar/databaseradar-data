@@ -60,5 +60,7 @@
     ],
     "notes": "The page does not state an end date for the free plan; the daily limits recur, which implies ongoing use, but the duration is not stated explicitly."
   },
+  "radar_ring": "trial",
+  "radar_updated": "2026-12-13",
   "profile_url": "https://databaseradar.com/databases/cloudflare-workers-kv/"
 }

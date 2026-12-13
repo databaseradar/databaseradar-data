@@ -18,6 +18,121 @@
   "first_release_year": 2009,
   "latest_version": "8.12.2",
   "latest_release_date": "2026-12-08",
+  "releases": [
+    {
+      "version": "8.12.2",
+      "date": "2026-12-08",
+      "source": "https://raw.githubusercontent.com/redis/redis/8.12.2/00-RELEASENOTES",
+      "added": [],
+      "changed": [],
+      "deprecated": [],
+      "removed": [],
+      "security": [
+        "Lua debugger (SCRIPT DEBUG) I/O was bound to a global connection, which could allow access across ACL users and a use-after-free.",
+        "Sentinel wrote run IDs or addresses from hello messages to sentinel.conf unquoted, which could allow config injection and remote code execution.",
+        "Commands still running after a user was deleted or its authentication revoked ran as the default user.",
+        "Deeply nested JSON in Vector Set queries could crash the server."
+      ],
+      "breaking": false
+    },
+    {
+      "version": "8.10.5",
+      "date": "2026-12-08",
+      "source": "https://raw.githubusercontent.com/redis/redis/8.10.5/00-RELEASENOTES",
+      "added": [],
+      "changed": [],
+      "deprecated": [],
+      "removed": [],
+      "security": [
+        "Commands still running after a user was deleted or its authentication revoked ran as the default user."
+      ],
+      "breaking": false
+    },
+    {
+      "version": "8.12.0",
+      "date": "2026-11-22",
+      "source": "https://raw.githubusercontent.com/redis/redis/8.12.0/00-RELEASENOTES",
+      "added": [
+        "Compressed bitmaps: redis-roaring is now part of Redis core, with the new BITRANGEINTARRAY command.",
+        "Per-member expiration for Sets (SEXPIRE, STTL, SETPERSIST and related commands).",
+        "BLESS command to protect chosen keys from eviction.",
+        "ZMOVE, BZMOVE and ZMOVEMEMBER for atomic moves between sorted sets.",
+        "Opt-in SQ8 compression for HNSW vector indexes."
+      ],
+      "changed": [
+        "New B+ tree encoding substantially reduces memory for large sorted sets.",
+        "CLUSTER MIGRATION STATUS reports progress for both snapshot and incremental phases."
+      ],
+      "deprecated": [],
+      "removed": [],
+      "security": [],
+      "breaking": false
+    },
+    {
+      "version": "8.10.3",
+      "date": "2026-10-26",
+      "source": "https://raw.githubusercontent.com/redis/redis/8.10.3/00-RELEASENOTES",
+      "added": [],
+      "changed": [],
+      "deprecated": [],
+      "removed": [],
+      "security": [
+        "Heap buffer overflow when propagating a PUBLISH or SPUBLISH message larger than 4GB over the cluster bus."
+      ],
+      "breaking": false
+    },
+    {
+      "version": "8.10.2",
+      "date": "2026-09-17",
+      "source": "https://raw.githubusercontent.com/redis/redis/8.10.2/00-RELEASENOTES",
+      "added": [
+        "cluster-bus-port-protected-mode option; nodes warn at startup when the cluster bus port is unauthenticated."
+      ],
+      "changed": [],
+      "deprecated": [],
+      "removed": [],
+      "security": [
+        "Queued transaction commands could still access keys whose ACL permissions were revoked.",
+        "Crash fixes in TimeSeries (malformed RDB), RedisSearch (long vector field names) and Vector Sets (deeply nested JSON)."
+      ],
+      "breaking": false
+    },
+    {
+      "version": "8.10.1",
+      "date": "2026-08-17",
+      "source": "https://raw.githubusercontent.com/redis/redis/8.10.1/00-RELEASENOTES",
+      "added": [],
+      "changed": [],
+      "deprecated": [],
+      "removed": [],
+      "security": [
+        "CVE-2026-62356: miscalculated buffer size in CMSketch RDB loading could lead to a heap out-of-bounds write.",
+        "TLS client certificate authentication bypass via a Common Name with an embedded NUL byte.",
+        "A malicious RDB payload with an out-of-range SLOT_INFO slot id could lead to remote code execution.",
+        "Several use-after-free and out-of-bounds fixes in Vector Sets, TopK, TLS and blocked clients."
+      ],
+      "breaking": false
+    },
+    {
+      "version": "8.10.0",
+      "date": "2026-07-29",
+      "source": "https://raw.githubusercontent.com/redis/redis/8.10.0/00-RELEASENOTES",
+      "added": [
+        "Compact hashes: a new encoding that stores field names once for hashes that share a schema, plus HIMPORT for bulk insertion.",
+        "TLS certificate-based server-to-server authentication.",
+        "LMOVEM, BLMOVEM, SUNIONCARD and SDIFFCARD commands.",
+        "BACKUP command for node-side backup and restore based on multi-part AOF.",
+        "TS.NRANGE, TS.READ and TS.QUERYLABELS time series commands."
+      ],
+      "changed": [
+        "XREAD and XREADGROUP accept MAXCOUNT and MAXSIZE to cap reply size."
+      ],
+      "deprecated": [],
+      "removed": [],
+      "security": [],
+      "breaking": false
+    }
+  ],
   "deployment": [
     "self-hosted",
     "managed"

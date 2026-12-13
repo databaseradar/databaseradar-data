@@ -66,5 +66,9 @@
     ],
     "notes": "The page states no free developer edition, trial or free tier, and gives no limits. The absence on this page is not proof that no free option exists."
   },
+  "editors_take": {
+    "text": "Few teams choose SAP HANA as a standalone database; it usually comes with SAP itself, since S/4HANA requires it. In that setting, the useful questions are on-premises versus HANA Cloud and how to plan around the new two-year release cycle. If you are not running SAP applications, the in-memory column store is impressive, but the license cost and lock-in rarely make sense against open-source analytics engines.",
+    "date": "2026-12-13"
+  },
   "profile_url": "https://databaseradar.com/databases/sap-hana/"
 }

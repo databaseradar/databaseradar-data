@@ -11,6 +11,75 @@
   "first_release_year": 2021,
   "latest_version": "1.20.3",
   "latest_release_date": "2026-12-01",
+  "releases": [
+    {
+      "version": "1.20.0",
+      "date": "2026-10-22",
+      "source": "https://github.com/qdrant/qdrant/releases/tag/v1.20.0",
+      "added": [
+        "BM25 scoring directly on the full-text payload index.",
+        "TurboQuant turbo8 and turbo16 vector datatypes.",
+        "Substring filter condition (full scan only)."
+      ],
+      "changed": [
+        "Internal auth is enforced by default when an API key is configured (service.enforce_internal_auth defaults to true)."
+      ],
+      "deprecated": [],
+      "removed": [],
+      "security": [
+        "Vector names that escape the segment directory, including . and .., are rejected."
+      ],
+      "breaking": false
+    },
+    {
+      "version": "1.19.2",
+      "date": "2026-10-05",
+      "source": "https://github.com/qdrant/qdrant/releases/tag/v1.19.2",
+      "added": [
+        "GCS and Azure Blob Storage for collection snapshots."
+      ],
+      "changed": [],
+      "deprecated": [],
+      "removed": [],
+      "security": [
+        "The internal gRPC API accepts only read-write API keys."
+      ],
+      "breaking": false
+    },
+    {
+      "version": "1.19.1",
+      "date": "2026-09-04",
+      "source": "https://github.com/qdrant/qdrant/releases/tag/v1.19.1",
+      "added": [],
+      "changed": [],
+      "deprecated": [],
+      "removed": [],
+      "security": [
+        "Collection names containing . or .. are rejected."
+      ],
+      "breaking": false
+    },
+    {
+      "version": "1.19.0",
+      "date": "2026-08-05",
+      "source": "https://github.com/qdrant/qdrant/releases/tag/v1.19.0",
+      "added": [
+        "TurboQuant 4-bit as a primary vector storage datatype.",
+        "Global quota API.",
+        "Slice filtering condition for sliced scroll and deterministic sampling."
+      ],
+      "changed": [],
+      "deprecated": [
+        "max_resident_memory_percent in strict mode, in favor of the global quota API.",
+        "Old search endpoints in gRPC; they are removed from the OpenAPI spec."
+      ],
+      "removed": [],
+      "security": [
+        "Path traversal fix in S3-based snapshots."
+      ],
+      "breaking": false
+    }
+  ],
   "deployment": [
     "self-hosted",
     "managed"

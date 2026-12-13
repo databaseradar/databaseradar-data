@@ -10,6 +10,7 @@
     "rest-api"
   ],
   "status": "discontinued",
+  "end_of_life": "2025-03-11",
   "license": "LicenseRef-Proprietary",
   "license_notes": "A proprietary hosted service built to accept Apache Kafka clients; no self-hosted edition was offered. Upstash published a TypeScript client (@upstash/kafka) on npm, which has since been marked deprecated.",
   "open_source": false,
@@ -53,5 +54,6 @@
     ],
     "notes": "The page does not say whether the free plan is permanent; it is shown as an ongoing $0 tier, which is an inference. Audit logs kept for 7 days on Free."
   },
+  "radar_not_placed_reason": "Upstash discontinued the service on 11 March 2025, after a six-month wind-down.",
   "profile_url": "https://databaseradar.com/databases/upstash-kafka/"
 }

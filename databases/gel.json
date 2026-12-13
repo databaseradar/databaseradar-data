@@ -12,6 +12,7 @@
     "graph-relational"
   ],
   "status": "discontinued",
+  "end_of_life": "2026-01-31",
   "license": "Apache-2.0",
   "license_notes": "Released under Apache 2.0. Gel Data Inc. announced on 2 December 2025 that it was shutting down; Gel Cloud stopped taking new instances and closed on 31 January 2026. The GitHub repository is not archived, but its last commits date from December 2025.",
   "open_source": true,
@@ -52,5 +53,6 @@
     "https://github.com/geldata/gel/blob/master/docs/resources/changelog/7_x.rst"
   ],
   "last_verified": "2026-12-11",
+  "radar_not_placed_reason": "Gel Data Inc. shut down and its team joined Vercel; Gel Cloud closed on 31 January 2026.",
   "profile_url": "https://databaseradar.com/databases/gel/"
 }

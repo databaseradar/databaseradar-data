@@ -12,6 +12,133 @@
   "first_release_year": 2024,
   "latest_version": "9.2.2",
   "latest_release_date": "2026-12-09",
+  "releases": [
+    {
+      "version": "9.2.2",
+      "date": "2026-12-09",
+      "source": "https://github.com/valkey-io/valkey/releases/tag/9.2.2",
+      "added": [],
+      "changed": [],
+      "deprecated": [],
+      "removed": [],
+      "security": [
+        "CVE-2026-125944 and CVE-2026-125945: Sentinel hello messages could disclose the primary's password, redirect monitoring, or inject configuration.",
+        "CVE-2026-125941 and CVE-2026-125943: heap buffer overflows in the argument splitter (via FUNCTION RESTORE) and in the script debugger.",
+        "CVE-2026-125940 and CVE-2026-125947: use-after-free fixes in RESTORE of hashes and in Lua functions calling CLUSTER REPLICATE NO ONE.",
+        "CVE-2026-125946: integer overflow in the HSETEX field count."
+      ],
+      "breaking": false
+    },
+    {
+      "version": "9.1.5",
+      "date": "2026-12-09",
+      "source": "https://github.com/valkey-io/valkey/releases/tag/9.1.5",
+      "added": [],
+      "changed": [],
+      "deprecated": [],
+      "removed": [],
+      "security": [
+        "Backports the 9.2.2 fixes: CVE-2026-125940, CVE-2026-125941, CVE-2026-125943, CVE-2026-125944, CVE-2026-125945, CVE-2026-125946 and CVE-2026-125947."
+      ],
+      "breaking": false
+    },
+    {
+      "version": "9.2.0",
+      "date": "2026-11-18",
+      "source": "https://github.com/valkey-io/valkey/releases/tag/9.2.0",
+      "added": [
+        "Forkless full sync to replicas and opt-in forkless RDB snapshots.",
+        "Path Hash, a new radix-tree data type with PH* commands for prefix lookups.",
+        "ACL roles (ACL SETROLE and related commands) and ACL DIGEST.",
+        "New commands DELEX, INCREX, XACKDEL and XDELEX; server-side hot key detection with HOTKEYS.",
+        "Zstd and whole-stream LZ4 compression for RDB persistence and replication."
+      ],
+      "changed": [
+        "ZRANGEBYSCORE, ZREVRANGEBYSCORE, ZCOUNT and ZRANGESTORE now reject a bare \"(\" or an empty string as a score bound instead of treating it as 0.",
+        "Active expiration now increments the dirty counter, so save points and BGSAVE may trigger more often."
+      ],
+      "deprecated": [],
+      "removed": [],
+      "security": [],
+      "breaking": true
+    },
+    {
+      "version": "9.1.4",
+      "date": "2026-11-18",
+      "source": "https://github.com/valkey-io/valkey/releases/tag/9.1.4",
+      "added": [],
+      "changed": [],
+      "deprecated": [],
+      "removed": [],
+      "security": [
+        "CVE-2026-130822: use-after-free crash in client eviction when maxmemory-clients is enabled."
+      ],
+      "breaking": false
+    },
+    {
+      "version": "9.1.3",
+      "date": "2026-10-26",
+      "source": "https://github.com/valkey-io/valkey/releases/tag/9.1.3",
+      "added": [],
+      "changed": [],
+      "deprecated": [],
+      "removed": [],
+      "security": [
+        "GHSA-f4q9-j22m-xqq9: heap buffer overflow in cluster Pub/Sub message construction from an oversized published message."
+      ],
+      "breaking": false
+    },
+    {
+      "version": "9.1.2",
+      "date": "2026-08-31",
+      "source": "https://github.com/valkey-io/valkey/releases/tag/9.1.2",
+      "added": [],
+      "changed": [
+        "Listpacks are always validated on RDB load and RESTORE; sanitize-dump-payload becomes a no-op."
+      ],
+      "deprecated": [],
+      "removed": [],
+      "security": [
+        "GHSA-fq2f-crmw-q97r: unauthenticated use-after-free of the Lua interpreter state in the script debugger.",
+        "GHSA-jcj7-v34w-v9vv: use-after-free in RDMA connection handling (RDMA builds only)."
+      ],
+      "breaking": false
+    },
+    {
+      "version": "9.1.1",
+      "date": "2026-07-21",
+      "source": "https://github.com/valkey-io/valkey/releases/tag/9.1.1",
+      "added": [],
+      "changed": [],
+      "deprecated": [],
+      "removed": [],
+      "security": [
+        "CVE-2026-56684: use-after-free in TLS connection handling that could allow remote code execution via CLIENT KILL.",
+        "CVE-2026-63639: corrupt stream RDB files with a shared NACK across consumers are rejected."
+      ],
+      "breaking": false
+    },
+    {
+      "version": "9.1.0",
+      "date": "2026-05-19",
+      "source": "https://github.com/valkey-io/valkey/releases/tag/9.1.0",
+      "added": [
+        "Database-level access control.",
+        "Automatic TLS reload and TLS authentication using SAN URI.",
+        "CLUSTERSCAN for cluster-wide key scanning, plus HGETDEL and MSETEX commands."
+      ],
+      "changed": [
+        "The Lua scripting engine moved into a Valkey module.",
+        "Lower memory use for sorted sets and small strings."
+      ],
+      "deprecated": [],
+      "removed": [],
+      "security": [
+        "CVE-2026-23479, CVE-2026-25243 and CVE-2026-23631: use-after-free and invalid memory access fixes."
+      ],
+      "breaking": false
+    }
+  ],
   "deployment": [
     "self-hosted",
     "managed"
@@ -56,6 +183,10 @@
       }
     ],
     "notes": "The page says Valkey is open source (BSD), that it includes BSD-3-Clause Redis code, and that it will remain open source forever."
+  },
+  "editors_take": {
+    "text": "Valkey is the safe default for teams that want a Redis-compatible server under a permissive license and neutral governance. It is the Redis 7.2 codebase continued by a broad group of maintainers, so most applications move to it by changing the endpoint. What you give up is the extra capabilities that Redis 8 now bundles, such as the built-in query engine; check whether you rely on them before switching.\n\nDisclosure: I work at Upstash, which runs a Redis-compatible service.",
+    "date": "2026-12-13"
   },
   "profile_url": "https://databaseradar.com/databases/valkey/"
 }

@@ -61,5 +61,9 @@
     ],
     "notes": "The page shows no SQL Database-specific free offer and blank prices. Only a general Azure account credit ($200 for 30 days) is mentioned, which is not specific to this service."
   },
+  "editors_take": {
+    "text": "If your application already speaks T-SQL and your company runs on Azure, Azure SQL Database is usually the path of least resistance: same engine as SQL Server, with patching, backups and high availability handled for you. The serverless tier and the free offer make it reasonable for small projects too. Outside the Microsoft stack, I'd compare it with managed PostgreSQL first, because the licensing and portability trade-offs are very different.",
+    "date": "2026-12-13"
+  },
   "profile_url": "https://databaseradar.com/databases/azure-sql-database/"
 }

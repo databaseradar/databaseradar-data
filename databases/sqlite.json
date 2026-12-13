@@ -15,6 +15,41 @@
   "first_release_year": 2000,
   "latest_version": "3.55.0",
   "latest_release_date": "2026-12-07",
+  "releases": [
+    {
+      "version": "3.55.0",
+      "date": "2026-12-07",
+      "source": "https://sqlite.org/releaselog/3_55_0.html",
+      "added": [],
+      "changed": [
+        "Mostly bug fixes with a few general-use enhancements.",
+        "abs(X) now converts -0.0 to +0.0, and json_valid() catches more errors in JSONB inputs.",
+        "A chain of about 4,000 nested generated columns no longer overflows the CPU stack."
+      ],
+      "deprecated": [],
+      "removed": [],
+      "security": [],
+      "breaking": false
+    },
+    {
+      "version": "3.54.0",
+      "date": "2026-10-09",
+      "source": "https://sqlite.org/releaselog/3_54_0.html",
+      "added": [
+        "Significant CLI enhancements, including a .diskused command.",
+        "Query planner and performance improvements."
+      ],
+      "changed": [],
+      "deprecated": [
+        "The sqlite3_analyzer utility; its functionality moved to the CLI's .diskused command."
+      ],
+      "removed": [
+        "Support for Windows versions before Vista."
+      ],
+      "security": [],
+      "breaking": false
+    }
+  ],
   "deployment": [
     "embedded"
   ],
@@ -36,7 +71,8 @@
     "h2",
     "firebird",
     "turso",
-    "microsoft-access"
+    "microsoft-access",
+    "libsql"
   ],
   "sources": [
     "https://sqlite.org/",

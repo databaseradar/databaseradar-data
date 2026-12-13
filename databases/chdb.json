@@ -56,5 +56,7 @@
     ],
     "notes": "The page calls chDB an open-source library but names no license and makes no explicit free-use claim. The free trials it mentions are for other ClickHouse products."
   },
+  "radar_ring": "trial",
+  "radar_updated": "2026-12-13",
   "profile_url": "https://databaseradar.com/databases/chdb/"
 }

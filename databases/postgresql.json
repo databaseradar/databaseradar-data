@@ -16,6 +16,48 @@
   "first_release_year": 1996,
   "latest_version": "19.0",
   "latest_release_date": "2026-11-19",
+  "releases": [
+    {
+      "version": "19.0",
+      "date": "2026-11-19",
+      "source": "https://www.postgresql.org/about/news/postgresql-19-released-3449/",
+      "added": [
+        "REPACK (CONCURRENTLY) rewrites a table without blocking reads or writes.",
+        "pg_plan_advice and pg_stash_advice extensions to stabilize plan choices.",
+        "INSERT ... ON CONFLICT DO SELECT, COPY output as JSON, and IGNORE NULLS for window functions.",
+        "Logical replication of sequence values, CREATE PUBLICATION ... EXCEPT, and the WAIT FOR LSN command.",
+        "Parallel index vacuuming in autovacuum and new monitoring views pg_stat_lock, pg_stat_recovery and pg_stat_autovacuum_scores."
+      ],
+      "changed": [
+        "JIT compilation is now disabled by default.",
+        "With LZ4 support built in, the default TOAST compression method is now lz4.",
+        "io_min_workers and io_max_workers replace the io_workers setting.",
+        "A warning is issued after successful md5 password authentication."
+      ],
+      "deprecated": [
+        "md5 password authentication remains deprecated and will be removed in a future release; use SCRAM."
+      ],
+      "removed": [
+        "RADIUS authentication support."
+      ],
+      "security": [],
+      "breaking": true
+    },
+    {
+      "version": "18.7",
+      "date": "2026-11-12",
+      "source": "https://www.postgresql.org/about/news/postgresql-1871712161615201425-19-rc-2-3442/",
+      "added": [],
+      "changed": [],
+      "deprecated": [],
+      "removed": [],
+      "security": [
+        "Fixes 52 CVEs, many allowing arbitrary code execution, including CVE-2026-6460, CVE-2026-14661 and CVE-2026-120145.",
+        "Same-day releases 17.12, 16.16 and 15.20 carry the fixes; 14.25 is the final PostgreSQL 14 release (end of life)."
+      ],
+      "breaking": false
+    }
+  ],
   "deployment": [
     "self-hosted",
     "managed"

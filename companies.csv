@@ -77,7 +77,7 @@ tigerbeetle,"TigerBeetle, Inc.",company,private,,,2022,,,30400000,tigerbeetle,ht
 tigergraph-inc,"TigerGraph, Inc.",company,private,,,2012,Redwood City,US,170000000,tigergraph,https://www.tigergraph.com,2026-12-11,https://databaseradar.com/companies/tigergraph-inc/
 trino-software-foundation,Trino Software Foundation,foundation,non-profit,,,2019,,US,,trino,https://trino.io,2026-12-03,https://databaseradar.com/companies/trino-software-foundation/
 turbopuffer,turbopuffer,company,private,,,2023,Ottawa,CA,,turbopuffer,https://turbopuffer.com,2026-12-03,https://databaseradar.com/companies/turbopuffer/
-turso,Turso,company,private,,,2021,San Francisco,US,7000000,turso,https://turso.tech,2026-12-03,https://databaseradar.com/companies/turso/
+turso,Turso,company,private,,,2021,San Francisco,US,7000000,turso|libsql,https://turso.tech,2026-12-03,https://databaseradar.com/companies/turso/
 typesense-inc,"Typesense, Inc.",company,private,,,,Houston,US,,typesense,https://typesense.org,2026-12-11,https://databaseradar.com/companies/typesense-inc/
 upstash,Upstash,company,private,,,2020,,US,11900000,upstash-redis|upstash-vector|upstash-kafka,https://upstash.com,2026-12-07,https://databaseradar.com/companies/upstash/
 vesoft,Vesoft Inc.,company,private,,,2018,Cupertino,US,,nebulagraph,https://www.nebula-graph.io,2026-12-03,https://databaseradar.com/companies/vesoft/

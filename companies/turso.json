@@ -21,7 +21,8 @@
   ],
   "ownership": "private",
   "products": [
-    "turso"
+    "turso",
+    "libsql"
   ],
   "funding_total_usd": 7000000,
   "funding_notes": "Computed from disclosed rounds only: the $7M seed round of July 2022, raised under the ChiselStrike name. Turso's about page lists further investors (including Firestreak, Preston-Werner Ventures, Tokyo Black and Upside Partnership) but no later round amounts were found. The company describes itself as remote-first and 'technically' based in San Francisco. Supabase agreed to acquire Turso on 2026-10-02 for an undisclosed sum, announced alongside Supabase's $150M raise; both announcements describe the deal as in progress and no closing confirmation was found as of 2026-12-03, so ownership is still recorded as private.",

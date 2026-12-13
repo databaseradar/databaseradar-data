@@ -65,5 +65,11 @@
     ],
     "notes": "Adding a credit card upgrades the database to pay-as-you-go and removes free-allowance limits. The page lists no end date for the free plan."
   },
+  "editors_take": {
+    "text": "Disclosure first: I work at Upstash. With that on the table: Upstash Redis fits workloads that are spiky or idle much of the time, such as serverless functions, edge apps and side projects, because you pay for requests and storage rather than for a server that is always on. It speaks the Redis protocol and adds an HTTP API for environments that cannot keep TCP connections open. If you need high steady throughput, predictable latency on every key or full Redis feature parity, a provisioned Redis or Valkey deployment can be the better and cheaper choice.",
+    "date": "2026-12-13"
+  },
+  "radar_ring": "trial",
+  "radar_updated": "2026-12-13",
   "profile_url": "https://databaseradar.com/databases/upstash-redis/"
 }

@@ -17,6 +17,45 @@
   "first_release_year": 1995,
   "latest_version": "26.10.0.1",
   "latest_release_date": "2026-11-24",
+  "releases": [
+    {
+      "version": "26.10.0.1",
+      "date": "2026-11-24",
+      "source": "https://dev.mysql.com/doc/relnotes/mysql/26.10/en/news-26-10-0-1.html",
+      "added": [],
+      "changed": [],
+      "deprecated": [],
+      "removed": [],
+      "security": [
+        "Critical Security Patch Update; CVE details are in Oracle's November 2026 Critical Security Patch Update Advisory."
+      ],
+      "breaking": false
+    },
+    {
+      "version": "26.10.0",
+      "date": "2026-10-20",
+      "source": "https://dev.mysql.com/doc/relnotes/mysql/26.10/en/news-26-10-0.html",
+      "added": [
+        "MySQL REST Service as a server component, serving HTTPS endpoints without MySQL Router.",
+        "Health Monitor and the authentication_webauthn plugin in Community Edition.",
+        "Four-part release numbers (MAJOR.MINOR.PATCH.UPDATE)."
+      ],
+      "changed": [
+        "optimizer_switch and optimizer_trace require exact flag values.",
+        "ALTER TABLE ... EXCHANGE PARTITION now checks rows against the destination's CHECK constraints."
+      ],
+      "deprecated": [
+        "PSI_THREAD_VERSION values 4 through 6 for plugins."
+      ],
+      "removed": [
+        "Support for OpenSSL versions older than 1.1.1."
+      ],
+      "security": [
+        "Fixes in client-side SHA-2 RSA key handling, WebAuthn challenge parsing and keyring UDF validation."
+      ],
+      "breaking": true
+    }
+  ],
   "deployment": [
     "self-hosted",
     "managed"

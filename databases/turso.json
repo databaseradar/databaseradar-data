@@ -40,7 +40,8 @@
     "cloudflare-d1",
     "sqlite",
     "neon",
-    "supabase"
+    "supabase",
+    "libsql"
   ],
   "sources": [
     "https://turso.tech/",

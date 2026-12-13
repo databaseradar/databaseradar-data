@@ -64,5 +64,9 @@
     ],
     "notes": "The page names no license and does not state whether self-hosting is free. Needs a re-check."
   },
+  "editors_take": {
+    "text": "Greenplum's story changed in May 2024, when Broadcom moved it to closed source. Existing deployments still work, but anyone planning a new MPP warehouse on PostgreSQL should look at Apache Cloudberry, the community fork of the last open code, alongside cloud warehouses. If you run Greenplum today, I'd at least map out an exit path before your next major upgrade.",
+    "date": "2026-12-13"
+  },
   "profile_url": "https://databaseradar.com/databases/greenplum/"
 }

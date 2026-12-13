@@ -68,5 +68,7 @@
     ],
     "notes": "The Community edition is described as source-available; its license and usage terms are not on the page. Ongoing status of the 100 vCPU free allowance is not stated explicitly."
   },
+  "radar_ring": "trial",
+  "radar_updated": "2026-12-13",
   "profile_url": "https://databaseradar.com/databases/dragonfly/"
 }

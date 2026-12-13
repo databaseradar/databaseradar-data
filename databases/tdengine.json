@@ -66,5 +66,7 @@
     ],
     "notes": "The page names no open-source license (AGPL is in the repository data only). Cloud plans are paid, starting at $970/month for 5,000 tags. No trial expiry stated for the free tier."
   },
+  "radar_ring": "trial",
+  "radar_updated": "2026-12-13",
   "profile_url": "https://databaseradar.com/databases/tdengine/"
 }

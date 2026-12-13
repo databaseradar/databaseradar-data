@@ -11,6 +11,34 @@
   "first_release_year": 2019,
   "latest_version": "2.0.1",
   "latest_release_date": "2026-11-20",
+  "releases": [
+    {
+      "version": "2.0.0",
+      "date": "2026-10-21",
+      "source": "https://github.com/duckdb/duckdb/releases/tag/v2.0.0",
+      "added": [
+        "NEAREST BY joins and FETCH FIRST/NEXT syntax.",
+        "JSON functions json_set(), json_insert(), json_replace() and json_remove().",
+        "CONNECT '<uri>' as an ephemeral attach, and a Spark dialect compatibility mode.",
+        "Asynchronous Parquet writes and async I/O for local files."
+      ],
+      "changed": [
+        "DECIMAL values are automatically promoted past the BIGINT boundary.",
+        "HUGEINT SUM and AVG now throw on overflow.",
+        "Time zone and calendar functions no longer depend on ICU."
+      ],
+      "deprecated": [
+        "Implicit conversion of table-function identifiers to strings."
+      ],
+      "removed": [
+        "The Julia client in the main repository, in favor of DuckDB.jl."
+      ],
+      "security": [
+        "Bounded multi-byte UTF-8 reads, several out-of-bounds read fixes, and new validation of storage metadata and Parquet bloom filters."
+      ],
+      "breaking": true
+    }
+  ],
   "deployment": [
     "embedded",
     "self-hosted",

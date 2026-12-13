@@ -15,6 +15,7 @@
     "vector-search"
   ],
   "status": "discontinued",
+  "end_of_life": "2025-10-10",
   "license": "MIT",
   "license_notes": "Released under the MIT license. The GitHub repository was archived in October 2025 and existing releases remain usable; community forks exist.",
   "open_source": true,
@@ -46,5 +47,6 @@
     "https://cs.uwaterloo.ca/news/waterloo-based-graph-database-start-up-kuzu-acquired-apple"
   ],
   "last_verified": "2026-12-11",
+  "radar_not_placed_reason": "The project was archived in October 2025 when Apple agreed to acquire Kùzu Inc.",
   "profile_url": "https://databaseradar.com/databases/kuzu/"
 }

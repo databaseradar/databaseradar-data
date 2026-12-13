@@ -40,3 +40,26 @@ jobs:
           echo "$OUT"
           # The CLI exits 0 on API errors, so check its output.
           if echo "$OUT" | grep -qi "error"; then exit 1; fi
+      # Mirror to Hugging Face. Runs only when the repo has the HF_TOKEN secret
+      # (a write token). Creates the dataset repo on the first run.
+      - name: Push to Hugging Face
+        if: steps.commit.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          HF_REPO: mehmetakar17/databaseradar-open-data
+        run: |
+          if [ -z "$HF_TOKEN" ]; then echo "HF_TOKEN not set; skipping."; exit 0; fi
+          pip install --quiet huggingface_hub
+          mkdir -p /tmp/hf
+          cp -r databases companies databases.csv companies.csv taxonomy.json LICENSE CITATION.cff /tmp/hf/
+          cp hf/README.md /tmp/hf/README.md
+          python3 - <<'PY'
+          import os
+          from huggingface_hub import HfApi
+          api = HfApi(token=os.environ["HF_TOKEN"])
+          repo = os.environ["HF_REPO"]
+          api.create_repo(repo, repo_type="dataset", exist_ok=True)
+          api.upload_folder(folder_path="/tmp/hf", repo_id=repo, repo_type="dataset",
+                            commit_message="Sync from databaseradar.com", delete_patterns=["databases/*", "companies/*"])
+          print("Pushed to https://huggingface.co/datasets/" + repo)
+          PY

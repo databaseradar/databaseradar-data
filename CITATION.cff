@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "DatabaseRadar open data: database systems and companies"
+abstract: "Structured, source-linked facts about database systems and the companies behind them: licenses, open-source status, categories, versions, deployment options, compatibility, ownership and last-verified dates. Rebuilt daily from databaseradar.com."
+authors:
+  - name: "DatabaseRadar"
+    website: "https://databaseradar.com"
+repository-code: "https://github.com/databaseradar/databaseradar-data"
+url: "https://databaseradar.com/open-data/"
+license: CC-BY-4.0
+keywords:
+  - databases
+  - database licensing
+  - open data
+  - dataset

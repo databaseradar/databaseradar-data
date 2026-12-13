@@ -1,0 +1,8 @@
+{
+  "id": "mehmetakar17/databaseradar-open-data",
+  "title": "DatabaseRadar: Database Systems and Companies",
+  "subtitle": "Licenses, versions and owners of 130+ databases, source-linked",
+  "description": "Structured, source-linked facts about database systems and the companies behind them, from [databaseradar.com](https://databaseradar.com): license (SPDX), open-source status, categories, latest version and release date, deployment options, compatibility, owning company and last-verified date.\n\nOne JSON file per record plus CSV tables (`databases.csv`, `companies.csv`) and `taxonomy.json`. Updated automatically every day from [github.com/databaseradar/databaseradar-data](https://github.com/databaseradar/databaseradar-data). Citable snapshots on Zenodo: [doi:10.5281/zenodo.25143358](https://doi.org/10.5281/zenodo.25143358).\n\nLicensed CC BY 4.0: credit \"DatabaseRadar\" and link databaseradar.com. Editorial text from the site is not included.",
+  "licenses": [{"name": "CC-BY-4.0"}],
+  "keywords": ["computer science", "programming", "software", "tabular", "business"]
+}

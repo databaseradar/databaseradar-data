@@ -21,7 +21,7 @@ jobs:
             commit -m "Sync from databaseradar.com ($(date -u +%F))"
           git push
       # Mirror to Kaggle. Runs only when the repo has the KAGGLE_API_TOKEN secret
-      # (Settings > Secrets and variables > Actions).
+      # (Settings > Secrets and variables > Actions). Creates the dataset on the first run.
       - name: Push new version to Kaggle
         if: steps.commit.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
         env:
@@ -30,6 +30,13 @@ jobs:
           if [ -z "$KAGGLE_API_TOKEN" ]; then echo "KAGGLE_API_TOKEN not set; skipping."; exit 0; fi
           pip install --quiet "kaggle>=1.8.0"
           mkdir -p /tmp/kaggle
-          cp -r databases companies databases.csv companies.csv taxonomy.json README.md LICENSE CITATION.cff /tmp/kaggle/
-          printf '{"id": "mehmetakar17/databaseradar-database-systems-and-companies"}\n' > /tmp/kaggle/dataset-metadata.json
-          kaggle datasets version -p /tmp/kaggle -m "Sync from databaseradar.com ($(date -u +%F))" --dir-mode zip
+          cp -r databases companies databases.csv companies.csv taxonomy.json README.md LICENSE CITATION.cff kaggle/dataset-metadata.json /tmp/kaggle/
+          ID=$(python3 -c "import json;print(json.load(open('kaggle/dataset-metadata.json'))['id'])")
+          if kaggle datasets status "$ID" >/dev/null 2>&1; then
+            OUT=$(kaggle datasets version -p /tmp/kaggle -m "Sync from databaseradar.com ($(date -u +%F))" --dir-mode zip 2>&1)
+          else
+            OUT=$(kaggle datasets create -p /tmp/kaggle --public --dir-mode zip 2>&1)
+          fi
+          echo "$OUT"
+          # The CLI exits 0 on API errors, so check its output.
+          if echo "$OUT" | grep -qi "error"; then exit 1; fi

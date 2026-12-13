@@ -6,6 +6,8 @@ abstract: "Structured, source-linked facts about database systems and the compan
 authors:
   - name: "DatabaseRadar"
     website: "https://databaseradar.com"
+  - family-names: "Akar"
+    given-names: "Mehmet"
 repository-code: "https://github.com/databaseradar/databaseradar-data"
 url: "https://databaseradar.com/open-data/"
 doi: 10.5281/zenodo.25143358

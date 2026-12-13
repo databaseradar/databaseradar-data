@@ -8,6 +8,7 @@ authors:
     website: "https://databaseradar.com"
 repository-code: "https://github.com/databaseradar/databaseradar-data"
 url: "https://databaseradar.com/open-data/"
+doi: 10.5281/zenodo.25143358
 license: CC-BY-4.0
 keywords:
   - databases

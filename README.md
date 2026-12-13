@@ -1,5 +1,7 @@
 # DatabaseRadar open data
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25143358.svg)](https://doi.org/10.5281/zenodo.25143358)
+
 The structured facts behind [databaseradar.com](https://databaseradar.com): every database system and company in the catalog, updated automatically whenever the site changes. Each record has its license, versions and release dates, deployment options, wire compatibility, ownership, funding and acquisitions, and the source links used to verify it.
 
 | File | What it holds |

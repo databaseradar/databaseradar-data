@@ -1,0 +1,41 @@
+{
+  "slug": "apache-hudi",
+  "name": "Apache Hudi",
+  "aliases": [
+    "Hudi"
+  ],
+  "company_slug": "apache-software-foundation",
+  "categories": [
+    "open-table-formats"
+  ],
+  "status": "active",
+  "license": "Apache-2.0",
+  "open_source": true,
+  "first_release_year": 2016,
+  "latest_version": "1.2",
+  "latest_release_date": "2026-06-07",
+  "deployment": [
+    "embedded",
+    "managed"
+  ],
+  "wire_compatibility": [],
+  "query_languages": [
+    "SQL"
+  ],
+  "written_in": [
+    "Java"
+  ],
+  "website": "https://hudi.apache.org",
+  "github_repo": "https://github.com/apache/hudi",
+  "docs_url": "https://hudi.apache.org/docs/overview",
+  "alternatives": [
+    "apache-iceberg",
+    "delta-lake"
+  ],
+  "sources": [
+    "https://hudi.apache.org/blog/2026/06/07/apache-hudi-release-1-2-announcement",
+    "https://hudi.apache.org/blog"
+  ],
+  "last_verified": "2026-12-14",
+  "profile_url": "https://databaseradar.com/databases/apache-hudi/"
+}

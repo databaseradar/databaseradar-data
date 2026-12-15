@@ -13,7 +13,7 @@
   "open_source": true,
   "first_release_year": 2017,
   "latest_version": "1.12.0",
-  "latest_release_date": "2026-09-29",
+  "latest_release_date": "2026-09-30",
   "deployment": [
     "embedded",
     "managed"
@@ -42,7 +42,7 @@
     "https://en.wikipedia.org/wiki/Apache_Iceberg",
     "https://incubator.apache.org/projects/iceberg.html"
   ],
-  "last_verified": "2026-12-03",
+  "last_verified": "2026-12-14",
   "free_access": {
     "model": "fully-free-open-source",
     "limits_summary": "Not applicable (Apache License 2.0 open-source table format).",

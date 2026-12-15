@@ -1,0 +1,39 @@
+{
+  "slug": "amazon-timestream",
+  "name": "Amazon Timestream for LiveAnalytics",
+  "aliases": [
+    "Timestream"
+  ],
+  "company_slug": "amazon-web-services",
+  "categories": [
+    "general-tsdb"
+  ],
+  "status": "active",
+  "license": "proprietary",
+  "open_source": false,
+  "first_release_year": 2020,
+  "latest_version": "rolling",
+  "latest_release_date": null,
+  "deployment": [
+    "managed",
+    "serverless"
+  ],
+  "wire_compatibility": [],
+  "query_languages": [
+    "SQL"
+  ],
+  "written_in": [],
+  "website": "https://aws.amazon.com/timestream/",
+  "docs_url": "https://docs.aws.amazon.com/timestream/latest/developerguide/what-is-timestream.html",
+  "alternatives": [
+    "influxdb",
+    "timescaledb",
+    "questdb"
+  ],
+  "sources": [
+    "https://docs.aws.amazon.com/timestream/latest/developerguide/AmazonTimestreamForLiveAnalytics-availability-change.html",
+    "https://docs.aws.amazon.com/timestream/latest/developerguide/doc-history.html"
+  ],
+  "last_verified": "2026-12-14",
+  "profile_url": "https://databaseradar.com/databases/amazon-timestream/"
+}

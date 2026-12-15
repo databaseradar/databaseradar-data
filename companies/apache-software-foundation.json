@@ -24,7 +24,8 @@
     "apache-pinot",
     "apache-pulsar",
     "apache-zookeeper",
-    "apache-doris"
+    "apache-doris",
+    "apache-hudi"
   ],
   "sources": [
     "https://www.apache.org/foundation/",

@@ -1,0 +1,42 @@
+{
+  "slug": "amazon-keyspaces",
+  "name": "Amazon Keyspaces (for Apache Cassandra)",
+  "aliases": [
+    "Keyspaces"
+  ],
+  "company_slug": "amazon-web-services",
+  "categories": [
+    "dynamo-style"
+  ],
+  "status": "active",
+  "license": "proprietary",
+  "open_source": false,
+  "first_release_year": 2019,
+  "latest_version": "rolling",
+  "latest_release_date": null,
+  "deployment": [
+    "managed",
+    "serverless"
+  ],
+  "wire_compatibility": [
+    "cassandra-cql"
+  ],
+  "query_languages": [
+    "CQL"
+  ],
+  "written_in": [],
+  "website": "https://aws.amazon.com/keyspaces/",
+  "docs_url": "https://docs.aws.amazon.com/keyspaces/latest/devguide/",
+  "alternatives": [
+    "apache-cassandra",
+    "scylladb",
+    "amazon-dynamodb"
+  ],
+  "sources": [
+    "https://docs.aws.amazon.com/keyspaces/latest/devguide/doc-history.html",
+    "https://aws.amazon.com/keyspaces/features",
+    "https://aws.amazon.com/about-aws/whats-new/2026/01/amazon-keyspaces-apache-cassandra-pre-warming-warmthroughput-tables/"
+  ],
+  "last_verified": "2026-12-14",
+  "profile_url": "https://databaseradar.com/databases/amazon-keyspaces/"
+}

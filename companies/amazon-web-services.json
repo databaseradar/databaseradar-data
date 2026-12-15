@@ -12,7 +12,9 @@
     "amazon-neptune",
     "amazon-aurora-dsql",
     "amazon-documentdb",
-    "amazon-elasticache"
+    "amazon-elasticache",
+    "amazon-keyspaces",
+    "amazon-timestream"
   ],
   "funding_notes": "Wholly owned by Amazon.com, Inc. (NASDAQ:AMZN); no separate funding. AWS offered web services from July 2002 and launched its cloud infrastructure offering in March 2006.",
   "acquisitions": [

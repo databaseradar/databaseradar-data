@@ -22,8 +22,32 @@
   ],
   "sources": [
     "https://www.postgresql.org/about/history/",
-    "https://www.postgresql.org/developer/core/"
+    "https://www.postgresql.org/developer/core/",
+    "https://en.wikipedia.org/wiki/PostgreSQL"
   ],
   "last_verified": "2026-12-03",
+  "founded_year_source": "https://en.wikipedia.org/wiki/PostgreSQL",
+  "founded_year_note": "The project took the name PostgreSQL in 1996; after the 6.0 release in January 1997 volunteers have maintained it as the PostgreSQL Global Development Group.",
+  "founders_source": "https://en.wikipedia.org/wiki/PostgreSQL",
+  "origin": [
+    {
+      "year": 1986,
+      "event": "project_start",
+      "text": "Michael Stonebraker's POSTGRES project at UC Berkeley publishes its first papers (work began in 1985).",
+      "source": "https://en.wikipedia.org/wiki/PostgreSQL"
+    },
+    {
+      "year": 1995,
+      "event": "first_release",
+      "text": "Andrew Yu and Jolly Chen release Postgres95 1.0 (September 5, 1995).",
+      "source": "https://en.wikipedia.org/wiki/PostgreSQL"
+    },
+    {
+      "year": 1996,
+      "event": "renamed",
+      "text": "Postgres95 is renamed PostgreSQL.",
+      "source": "https://en.wikipedia.org/wiki/PostgreSQL"
+    }
+  ],
   "profile_url": "https://databaseradar.com/companies/postgresql-global-development-group/"
 }

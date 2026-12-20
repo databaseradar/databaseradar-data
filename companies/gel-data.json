@@ -4,11 +4,11 @@
   "org_type": "company",
   "website": "https://www.geldata.com",
   "hq": {
-    "city": null,
-    "region": null,
-    "country": "CA"
+    "city": "San Francisco",
+    "region": "CA",
+    "country": "US"
   },
-  "founded_year": null,
+  "founded_year": 2019,
   "founders": [
     {
       "name": "Yury Selivanov",
@@ -26,8 +26,33 @@
   "sources": [
     "https://www.geldata.com/p/sunset",
     "https://dbdb.io/db/gel",
-    "https://www.geldata.com/blog/edgedb-is-now-gel-and-postgres-is-the-future"
+    "https://www.geldata.com/blog/edgedb-is-now-gel-and-postgres-is-the-future",
+    "https://www.geldata.com/blog/building-a-production-database-in-ten-years-or-less",
+    "https://techcrunch.com/2022/04/22/edgedb-wants-to-modernize-databases-for-cutting-edge-apps/"
   ],
   "last_verified": "2026-12-11",
+  "founded_year_source": "https://www.geldata.com/blog/building-a-production-database-in-ten-years-or-less",
+  "founded_year_note": "EdgeDB Inc. was incorporated in the US in late 2019 and later renamed Gel Data Inc.",
+  "founders_source": "https://techcrunch.com/2022/04/22/edgedb-wants-to-modernize-databases-for-cutting-edge-apps/",
+  "origin": [
+    {
+      "year": 2008,
+      "event": "incorporated",
+      "text": "Yury Selivanov and Elvis Pranskevichus start MagicStack, the software shop where EdgeDB was later built.",
+      "source": "https://www.geldata.com/blog/building-a-production-database-in-ten-years-or-less"
+    },
+    {
+      "year": 2014,
+      "event": "idea",
+      "text": "The founders decide their Caos framework could become a new kind of database.",
+      "source": "https://www.geldata.com/blog/building-a-production-database-in-ten-years-or-less"
+    },
+    {
+      "year": 2015,
+      "event": "project_start",
+      "text": "Work starts on turning Caos into a full database server, later named EdgeDB.",
+      "source": "https://www.geldata.com/blog/building-a-production-database-in-ten-years-or-less"
+    }
+  ],
   "profile_url": "https://databaseradar.com/companies/gel-data/"
 }

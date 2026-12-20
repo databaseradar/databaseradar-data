@@ -65,9 +65,27 @@
     "https://www.tigerbeetle.com/company",
     "https://tigerbeetle.com/blog/2023-01-30-series-seed-announcement/",
     "https://techcrunch.com/2024/07/23/tigerbeetle-is-building-database-software-optimized-for-financial-transactions",
-    "https://www.finextra.com/newsarticle/44507/transactions-database-tigerbeetle-raises-24m"
+    "https://www.finextra.com/newsarticle/44507/transactions-database-tigerbeetle-raises-24m",
+    "https://tigerbeetle.com/company"
   ],
   "last_verified": "2026-12-03",
   "employees_range": "11-50",
+  "founded_year_source": "https://tigerbeetle.com/company",
+  "founded_year_note": "TigerBeetle, Inc. was founded on August 29, 2022, by Joran Dirk Greef and team, spinning out of Coil.",
+  "founders_source": "https://tigerbeetle.com/company",
+  "origin": [
+    {
+      "year": 2020,
+      "event": "project_start",
+      "text": "Joran Dirk Greef creates TigerBeetle in July 2020 while consulting on a central bank switch for the Gates Foundation.",
+      "source": "https://tigerbeetle.com/company"
+    },
+    {
+      "year": 2022,
+      "event": "spin_out",
+      "text": "The company spins out of Coil with its first customer (August 29, 2022).",
+      "source": "https://tigerbeetle.com/company"
+    }
+  ],
   "profile_url": "https://databaseradar.com/companies/tigerbeetle/"
 }

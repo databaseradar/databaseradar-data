@@ -20,5 +20,25 @@
     "https://en.wikipedia.org/wiki/Open_Source_Geospatial_Foundation"
   ],
   "last_verified": "2026-12-03",
+  "founders": [
+    {
+      "name": "Arnulf Christl"
+    },
+    {
+      "name": "Chris Holmes"
+    },
+    {
+      "name": "Gary Lang"
+    },
+    {
+      "name": "Markus Neteler"
+    },
+    {
+      "name": "Frank Warmerdam"
+    }
+  ],
+  "founders_source": "https://en.wikipedia.org/wiki/Open_Source_Geospatial_Foundation",
+  "founded_year_source": "https://en.wikipedia.org/wiki/Open_Source_Geospatial_Foundation",
+  "founded_year_note": "Formed in February 2006.",
   "profile_url": "https://databaseradar.com/companies/osgeo/"
 }

@@ -8,7 +8,7 @@
     "region": "MA",
     "country": "US"
   },
-  "founded_year": null,
+  "founded_year": 1981,
   "ownership": "public",
   "ticker": "NASDAQ:PRGS",
   "products": [
@@ -52,8 +52,22 @@
     "https://www.nasdaq.com/press-release/progress-completes-acquisition-of-marklogic-2023-02-07",
     "https://www.nasdaq.com/press-release/progress-software-acquires-nuclia-innovator-agentic-rag-ai-technology-2025-06-30",
     "https://www.progress.com/blogs/progress-software-to-acquire-domo-to-strengthen-its-ai-data-platform",
-    "https://www.domo.com/news/press/progress-software-completes-acquisition-of-domos-ai-and-data-platform-business"
+    "https://www.domo.com/news/press/progress-software-completes-acquisition-of-domos-ai-and-data-platform-business",
+    "https://en.wikipedia.org/wiki/Progress_Software"
   ],
   "last_verified": "2026-12-03",
+  "founded_year_source": "https://en.wikipedia.org/wiki/Progress_Software",
+  "founders": [
+    {
+      "name": "Joseph W. Alsop"
+    },
+    {
+      "name": "Clyde Kessel"
+    },
+    {
+      "name": "Charles \"Chip\" Ziering"
+    }
+  ],
+  "founders_source": "https://en.wikipedia.org/wiki/Progress_Software",
   "profile_url": "https://databaseradar.com/companies/progress-software/"
 }

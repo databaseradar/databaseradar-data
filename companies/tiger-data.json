@@ -79,8 +79,26 @@
     "https://venturebeat.com/business/timescale-raises-15-million-for-time-series-data-management-tools",
     "https://techcrunch.com/2018/04/21/timescale-db",
     "https://www.builtinnyc.com/company/timescale",
-    "https://en.wikipedia.org/wiki/TimescaleDB"
+    "https://en.wikipedia.org/wiki/TimescaleDB",
+    "https://yespress.io/timescale"
   ],
   "last_verified": "2026-12-03",
+  "founded_year_source": "https://yespress.io/timescale",
+  "founded_year_note": "Founded in New York in 2015; the founders began with an IoT platform called iobeam.",
+  "founders_source": "https://yespress.io/timescale",
+  "origin": [
+    {
+      "year": 2017,
+      "event": "first_release",
+      "text": "Timescale publicly launches TimescaleDB in April 2017.",
+      "source": "https://yespress.io/timescale"
+    },
+    {
+      "year": 2025,
+      "event": "renamed",
+      "text": "Timescale renames itself Tiger Data (June 17, 2025).",
+      "source": "https://www.tigerdata.com/blog/timescale-becomes-tigerdata"
+    }
+  ],
   "profile_url": "https://databaseradar.com/companies/tiger-data/"
 }

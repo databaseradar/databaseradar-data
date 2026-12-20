@@ -170,8 +170,32 @@
     "https://www.itpro.com/business/acquisition/clickhouse-expands-enterprise-platform-with-xata-acquisition",
     "https://businesswire.com/news/home/20260116008883/en/ClickHouse-Raises-$400M-Series-D-Led-by-Dragoneer-to-Accelerate-Expansion-Across-Analytics-and-AI-Infrastructure",
     "https://dealroom.co/news/148259-clickhouse-acquires-runreveal-to-deepen-its-push-into-security-analytics/",
-    "https://en.wikipedia.org/wiki/ClickHouse"
+    "https://en.wikipedia.org/wiki/ClickHouse",
+    "https://www.businesswire.com/news/home/20210920005219/en/ClickHouse-Inc.-Announces-Incorporation-Along-With-50M-In-Series-A-Funding"
   ],
   "last_verified": "2026-12-03",
+  "founded_year_source": "https://en.wikipedia.org/wiki/ClickHouse",
+  "founded_year_note": "ClickHouse, Inc. was incorporated in San Francisco in September 2021 to develop ClickHouse outside Yandex.",
+  "origin": [
+    {
+      "year": 2009,
+      "event": "project_start",
+      "text": "ClickHouse starts as an experimental project at Yandex; Alexey Milovidov is one of the developers.",
+      "source": "https://en.wikipedia.org/wiki/ClickHouse"
+    },
+    {
+      "year": 2012,
+      "event": "first_release",
+      "text": "ClickHouse goes into production to power Yandex.Metrica.",
+      "source": "https://en.wikipedia.org/wiki/ClickHouse"
+    },
+    {
+      "year": 2016,
+      "event": "open_sourced",
+      "text": "ClickHouse is released as open source (June 15, 2016).",
+      "source": "https://en.wikipedia.org/wiki/ClickHouse"
+    }
+  ],
+  "founders_source": "https://www.businesswire.com/news/home/20210920005219/en/ClickHouse-Inc.-Announces-Incorporation-Along-With-50M-In-Series-A-Funding",
   "profile_url": "https://databaseradar.com/companies/clickhouse-inc/"
 }

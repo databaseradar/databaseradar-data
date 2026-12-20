@@ -29,8 +29,102 @@
   ],
   "sources": [
     "https://www.apache.org/foundation/",
-    "https://www.apache.org/foundation/how-it-works/"
+    "https://www.apache.org/foundation/how-it-works/",
+    "https://en.wikipedia.org/wiki/Apache_Software_Foundation"
   ],
   "last_verified": "2026-12-03",
+  "founders": [
+    {
+      "name": "Brian Behlendorf",
+      "role": "Apache Group member"
+    },
+    {
+      "name": "Ken Coar",
+      "role": "Apache Group member"
+    },
+    {
+      "name": "Miguel Gonzales",
+      "role": "Apache Group member"
+    },
+    {
+      "name": "Mark Cox",
+      "role": "Apache Group member"
+    },
+    {
+      "name": "Lars Eilebrecht",
+      "role": "Apache Group member"
+    },
+    {
+      "name": "Ralf S. Engelschall",
+      "role": "Apache Group member"
+    },
+    {
+      "name": "Roy T. Fielding",
+      "role": "Apache Group member"
+    },
+    {
+      "name": "Dean Gaudet",
+      "role": "Apache Group member"
+    },
+    {
+      "name": "Ben Hyde",
+      "role": "Apache Group member"
+    },
+    {
+      "name": "Jim Jagielski",
+      "role": "Apache Group member"
+    },
+    {
+      "name": "Alexei Kosut",
+      "role": "Apache Group member"
+    },
+    {
+      "name": "Martin Kraemer",
+      "role": "Apache Group member"
+    },
+    {
+      "name": "Ben Laurie",
+      "role": "Apache Group member"
+    },
+    {
+      "name": "Doug MacEachern",
+      "role": "Apache Group member"
+    },
+    {
+      "name": "Aram Mirzadeh",
+      "role": "Apache Group member"
+    },
+    {
+      "name": "Sameer Parekh",
+      "role": "Apache Group member"
+    },
+    {
+      "name": "Cliff Skolnick",
+      "role": "Apache Group member"
+    },
+    {
+      "name": "Marc Slemko",
+      "role": "Apache Group member"
+    },
+    {
+      "name": "William (Bill) Stoddard",
+      "role": "Apache Group member"
+    },
+    {
+      "name": "Paul Sutton",
+      "role": "Apache Group member"
+    },
+    {
+      "name": "Randy Terbush",
+      "role": "Apache Group member"
+    },
+    {
+      "name": "Dirk-Willem van Gulik",
+      "role": "Apache Group member"
+    }
+  ],
+  "founders_source": "https://en.wikipedia.org/wiki/Apache_Software_Foundation",
+  "founded_year_source": "https://en.wikipedia.org/wiki/Apache_Software_Foundation",
+  "founded_year_note": "Incorporated on March 25, 1999, by members of the Apache Group.",
   "profile_url": "https://databaseradar.com/companies/apache-software-foundation/"
 }

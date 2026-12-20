@@ -8,7 +8,7 @@
     "region": null,
     "country": "GB"
   },
-  "founded_year": null,
+  "founded_year": 2021,
   "founders": [
     {
       "name": "Tobie Morgan Hitchcock",
@@ -67,8 +67,29 @@
     "https://surrealdb.com/blog/surrealdb-raises-23m-series-a-extension-to-power-the-ai-native-database-era",
     "https://siliconangle.com/2024/06/18/multi-model-database-startup-surrealdb-raises-20m-announces-cloud-beta-access/",
     "https://techcrunch.com/2023/01/04/surrealdb-raises-6m-startup-funding-database-as-a-service",
-    "https://github.com/surrealdb/surrealdb/blob/main/LICENSE"
+    "https://github.com/surrealdb/surrealdb/blob/main/LICENSE",
+    "https://dealroom.co/companies/surrealdb/",
+    "https://dbdb.io/db/surrealdb",
+    "https://surrealdb.com/about",
+    "https://find-and-update.company-information.service.gov.uk/company/13615201"
   ],
   "last_verified": "2026-12-11",
+  "founded_year_source": "https://find-and-update.company-information.service.gov.uk/company/13615201",
+  "founded_year_note": "SurrealDB Ltd was incorporated in the UK on 10 September 2021 (Companies House 13615201).",
+  "founders_source": "https://surrealdb.com/about",
+  "origin": [
+    {
+      "year": 2016,
+      "event": "project_start",
+      "text": "Tobie and Jaime Morgan Hitchcock begin SurrealDB as a private project.",
+      "source": "https://dbdb.io/db/surrealdb"
+    },
+    {
+      "year": 2022,
+      "event": "first_release",
+      "text": "SurrealDB is released publicly, built in the open on GitHub.",
+      "source": "https://surrealdb.com/about"
+    }
+  ],
   "profile_url": "https://databaseradar.com/companies/surrealdb-ltd/"
 }

@@ -64,8 +64,27 @@
     "https://www.scylladb.com/company/",
     "https://scylladb.com/press-release/scylladb-raises-43m-to-take-on-mongodb-at-scale-push-database-performance-to-new-levels",
     "https://scylladb.com/press-release/scylladb-secures-25-million-open-source-amazon-dynamodb-compatible-api",
-    "https://techcrunch.com/?p=2609827"
+    "https://techcrunch.com/?p=2609827",
+    "https://en.wikipedia.org/wiki/ScyllaDB",
+    "https://www.scylladb.com/company/the-scylla-story/"
   ],
   "last_verified": "2026-12-03",
+  "founders_source": "https://en.wikipedia.org/wiki/ScyllaDB",
+  "origin": [
+    {
+      "year": 2014,
+      "event": "project_start",
+      "text": "Cloudius Systems, founded by Avi Kivity and Dor Laor, starts ScyllaDB in December 2014.",
+      "source": "https://en.wikipedia.org/wiki/ScyllaDB"
+    },
+    {
+      "year": 2015,
+      "event": "first_release",
+      "text": "ScyllaDB is first released on September 22, 2015, under the AGPL.",
+      "source": "https://en.wikipedia.org/wiki/ScyllaDB"
+    }
+  ],
+  "founded_year_source": "https://www.scylladb.com/company/the-scylla-story/",
+  "founded_year_note": "Dor Laor and Avi Kivity started the company in 2012 as Cloudius Systems (OSv); it pivoted to ScyllaDB in 2014 and was later renamed ScyllaDB Inc.",
   "profile_url": "https://databaseradar.com/companies/scylladb/"
 }

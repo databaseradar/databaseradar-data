@@ -75,8 +75,26 @@
     "https://en.globes.co.il/en/article-1001366643",
     "https://www.globenewswire.com/news-release/2026/01/27/3226559/0/en/redis-passes-300m-in-annualized-recurring-revenue.html",
     "https://finance.yahoo.com/news/redis-acquires-featureform-help-developers-130000739.html",
-    "https://redis.io/blog/redis-to-acquire-decodable-to-turbocharge-our-real-time-data-platform/"
+    "https://redis.io/blog/redis-to-acquire-decodable-to-turbocharge-our-real-time-data-platform/",
+    "https://en.wikipedia.org/wiki/Redis_(company)"
   ],
   "last_verified": "2026-12-03",
+  "founded_year_source": "https://en.wikipedia.org/wiki/Redis_(company)",
+  "founded_year_note": "Founded in 2011 as Garantia Data.",
+  "founders_source": "https://en.wikipedia.org/wiki/Redis_(company)",
+  "origin": [
+    {
+      "year": 2014,
+      "event": "renamed",
+      "text": "Garantia Data becomes Redis Labs (January 29, 2014).",
+      "source": "https://en.wikipedia.org/wiki/Redis_(company)"
+    },
+    {
+      "year": 2021,
+      "event": "renamed",
+      "text": "Redis Labs becomes Redis (August 11, 2021).",
+      "source": "https://en.wikipedia.org/wiki/Redis_(company)"
+    }
+  ],
   "profile_url": "https://databaseradar.com/companies/redis-ltd/"
 }

@@ -54,8 +54,25 @@
   "sources": [
     "https://www.influxdata.com/about/",
     "https://www.businesswire.com/news/home/20230208005295/en",
-    "https://techcrunch.com/2023/02/13/influxdata-lands-51m-to-grow-its-time-series-database-offerings/"
+    "https://techcrunch.com/2023/02/13/influxdata-lands-51m-to-grow-its-time-series-database-offerings/",
+    "https://en.wikipedia.org/wiki/InfluxDB"
   ],
   "last_verified": "2026-12-03",
+  "origin": [
+    {
+      "year": 2013,
+      "event": "open_sourced",
+      "text": "Errplane starts InfluxDB as an open-source project; first release September 24, 2013.",
+      "source": "https://en.wikipedia.org/wiki/InfluxDB"
+    },
+    {
+      "year": 2015,
+      "event": "renamed",
+      "text": "Errplane changes its name to InfluxData Inc.",
+      "source": "https://en.wikipedia.org/wiki/InfluxDB"
+    }
+  ],
+  "founded_year_source": "https://www.influxdata.com/about/",
+  "founders_source": "https://www.influxdata.com/about/",
   "profile_url": "https://databaseradar.com/companies/influxdata/"
 }

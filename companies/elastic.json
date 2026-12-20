@@ -61,5 +61,15 @@
     "https://www.businesswire.com/news/home/20251009619654/en/Elastic-Completes-Acquisition-of-Jina-AI-a-Leader-in-Frontier-Models-for-Multimodal-and-Multilingual-Search"
   ],
   "last_verified": "2026-12-03",
+  "founded_year_source": "https://en.wikipedia.org/wiki/Elastic_NV",
+  "founders_source": "https://en.wikipedia.org/wiki/Elastic_NV",
+  "origin": [
+    {
+      "year": 2009,
+      "event": "project_start",
+      "text": "Shay Banon builds Elasticsearch and develops it with the open-source community before founding the company.",
+      "source": "https://en.wikipedia.org/wiki/Elastic_NV"
+    }
+  ],
   "profile_url": "https://databaseradar.com/companies/elastic/"
 }

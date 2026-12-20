@@ -40,5 +40,21 @@
   },
   "project_origin_year": 2002,
   "employees_range": "5001+",
+  "founders": [
+    {
+      "name": "Andy Jassy",
+      "role": "assembled and led the founding team"
+    },
+    {
+      "name": "Chris Pinkham",
+      "role": "presented the internal paper behind EC2"
+    },
+    {
+      "name": "Benjamin Black",
+      "role": "presented the internal paper behind EC2"
+    }
+  ],
+  "founders_source": "https://en.wikipedia.org/wiki/Amazon_Web_Services",
+  "founded_year_source": "https://en.wikipedia.org/wiki/Amazon_Web_Services",
   "profile_url": "https://databaseradar.com/companies/amazon-web-services/"
 }

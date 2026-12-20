@@ -54,8 +54,13 @@
     "https://techcrunch.com/2023/03/21/dragonfly-a-database-startup-developing-a-drop-in-replacement-for-redis-raises-21m",
     "https://github.com/dragonflydb/dragonfly",
     "https://www.dragonflydb.io/docs/cloud",
-    "https://www.dragonflydb.io/docs/about/license"
+    "https://www.dragonflydb.io/docs/about/license",
+    "https://www.dragonflydb.io/about",
+    "https://finder.startupnationcentral.org/company_page/dragonflydb"
   ],
   "last_verified": "2026-12-07",
+  "founders_source": "https://www.dragonflydb.io/about",
+  "founded_year_source": "https://finder.startupnationcentral.org/company_page/dragonflydb",
+  "founded_year_note": "Founded in January 2022 in Tel Aviv.",
   "profile_url": "https://databaseradar.com/companies/dragonflydb/"
 }

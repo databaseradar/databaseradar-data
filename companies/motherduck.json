@@ -65,8 +65,11 @@
     "https://www.geekwire.com/2023/seattle-startup-motherduck-raises-52-5m-at-a-400m-valuation-to-fuel-duckdb-analytics-platform/",
     "https://techcrunch.com/2022/11/15/motherduck-secures-investment-from-andreessen-horowitz-to-commercialize-duckdb",
     "https://en.wikipedia.org/wiki/MotherDuck",
-    "https://motherduck.com/pricing/"
+    "https://motherduck.com/pricing/",
+    "https://motherduck.com/about-us/"
   ],
   "last_verified": "2026-12-11",
+  "founded_year_source": "https://motherduck.com/about-us/",
+  "founded_year_note": "The team first met in Seattle the week of June 20, 2022, to decide what to build.",
   "profile_url": "https://databaseradar.com/companies/motherduck/"
 }

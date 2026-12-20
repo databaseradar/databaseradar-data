@@ -20,8 +20,32 @@
     "https://au.finance.yahoo.com/news/chinese-fintech-giant-ant-group-093000451.html",
     "https://www.equalocean.com/news/2026073022065-oceanbase-reportedly-seeks-up-cny-3-billion-ai-platform-overseas-expansion",
     "https://finance.eastmoney.com/a/202607293825043324.html",
-    "https://finance.sina.cn/tech/2026-11-24/detail-inizveck0129021.d.html?vt=4"
+    "https://finance.sina.cn/tech/2026-11-24/detail-inizveck0129021.d.html?vt=4",
+    "https://en.wikipedia.org/wiki/OceanBase"
   ],
   "last_verified": "2026-12-03",
+  "founders": [
+    {
+      "name": "Yang Zhenkun",
+      "role": "led development from 2010 at Alibaba"
+    }
+  ],
+  "founders_source": "https://en.wikipedia.org/wiki/OceanBase",
+  "origin": [
+    {
+      "year": 2010,
+      "event": "project_start",
+      "text": "OceanBase development starts inside Alibaba, led by Yang Zhenkun.",
+      "source": "https://en.wikipedia.org/wiki/OceanBase"
+    },
+    {
+      "year": 2020,
+      "event": "spin_out",
+      "text": "Ant Group sets up Beijing OceanBase Technology Co., Ltd. as an independent entity.",
+      "source": "https://en.wikipedia.org/wiki/OceanBase"
+    }
+  ],
+  "founded_year_source": "https://en.wikipedia.org/wiki/OceanBase",
+  "founded_year_note": "Beijing OceanBase Technology Co., Ltd. was set up by Ant Group as an independent entity in June 2020.",
   "profile_url": "https://databaseradar.com/companies/oceanbase/"
 }

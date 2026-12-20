@@ -68,5 +68,8 @@
     "https://en.wikipedia.org/wiki/TigerGraph"
   ],
   "last_verified": "2026-12-11",
+  "founded_year_source": "https://en.wikipedia.org/wiki/TigerGraph",
+  "founded_year_note": "Founded in 2012 as GraphSQL.",
+  "founders_source": "https://en.wikipedia.org/wiki/TigerGraph",
   "profile_url": "https://databaseradar.com/companies/tigergraph-inc/"
 }

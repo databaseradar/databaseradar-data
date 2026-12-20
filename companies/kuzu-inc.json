@@ -44,8 +44,10 @@
   },
   "sources": [
     "https://cs.uwaterloo.ca/news/waterloo-based-graph-database-start-up-kuzu-acquired-apple",
-    "https://www.theregister.com/2025/10/14/kuzudb_abandoned/"
+    "https://www.theregister.com/2025/10/14/kuzudb_abandoned/",
+    "https://kuzudb.com/"
   ],
   "last_verified": "2026-12-11",
+  "founders_source": "https://kuzudb.com/",
   "profile_url": "https://databaseradar.com/companies/kuzu-inc/"
 }

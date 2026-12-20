@@ -4,19 +4,35 @@
   "org_type": "company",
   "website": "https://objectbox.io",
   "hq": {
-    "city": null,
+    "city": "Munich",
     "region": null,
     "country": "DE"
   },
-  "founded_year": null,
+  "founded_year": 2015,
   "ownership": "private",
   "products": [
     "objectbox"
   ],
   "sources": [
     "https://objectbox.io/about-us/",
-    "https://dbdb.io/db/objectbox/revisions/5"
+    "https://dbdb.io/db/objectbox/revisions/5",
+    "https://www.eu-startups.com/directory/objectbox/",
+    "https://www.crunchbase.com/person/vivien-dollinger",
+    "https://www.crunchbase.com/organization/objectbox"
   ],
   "last_verified": "2026-12-11",
+  "founded_year_source": "https://www.crunchbase.com/person/vivien-dollinger",
+  "founded_year_note": "ObjectBox publishes no founding year; 2015 is when Vivien Dollinger is listed as co-founder and CEO on Crunchbase.",
+  "founders": [
+    {
+      "name": "Vivien Dollinger",
+      "role": "Co-founder & CEO"
+    },
+    {
+      "name": "Markus Junginger",
+      "role": "Co-founder & CTO"
+    }
+  ],
+  "founders_source": "https://www.crunchbase.com/organization/objectbox",
   "profile_url": "https://databaseradar.com/companies/objectbox-ltd/"
 }

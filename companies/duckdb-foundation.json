@@ -27,8 +27,27 @@
   "sources": [
     "https://duckdb.foundation/",
     "https://duckdb.org/history",
-    "https://duckdb.org/2026/08/26/ducklabs-to-join-aws"
+    "https://duckdb.org/2026/08/26/ducklabs-to-join-aws",
+    "https://en.wikipedia.org/wiki/DuckDB",
+    "https://duckdb.org/history/"
   ],
   "last_verified": "2026-12-03",
+  "origin": [
+    {
+      "year": 2018,
+      "event": "project_start",
+      "text": "Mark Raasveldt and Hannes Mühleisen begin developing DuckDB at CWI in Amsterdam.",
+      "source": "https://duckdb.org/history/"
+    },
+    {
+      "year": 2019,
+      "event": "first_release",
+      "text": "DuckDB, created by Mark Raasveldt and Hannes Mühleisen at CWI, is first released.",
+      "source": "https://en.wikipedia.org/wiki/DuckDB"
+    }
+  ],
+  "founded_year_source": "https://duckdb.org/history/",
+  "founded_year_note": "The independent DuckDB Foundation was incorporated in the Netherlands later in 2021.",
+  "founders_source": "https://duckdb.foundation/",
   "profile_url": "https://databaseradar.com/companies/duckdb-foundation/"
 }

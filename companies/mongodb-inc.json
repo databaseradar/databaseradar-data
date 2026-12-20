@@ -78,8 +78,26 @@
     "https://news.bloombergtax.com/artificial-intelligence/mongodb-buys-voyage-ai-for-220-million-to-bolster-ai-search",
     "https://www.mongodb.com/press/mongodb-strengthens-mobile-offerings-with-acquisition-of-realm",
     "https://www.sec.gov/Archives/edgar/data/0001441816/000144181618000112/pressreleasemlab.htm",
-    "https://mongodb.com/press/wired-tiger"
+    "https://mongodb.com/press/wired-tiger",
+    "https://en.wikipedia.org/wiki/MongoDB_Inc."
   ],
   "last_verified": "2026-12-03",
+  "founded_year_source": "https://en.wikipedia.org/wiki/MongoDB_Inc.",
+  "founded_year_note": "Founded as 10gen in New York in 2007; renamed MongoDB, Inc. in August 2013.",
+  "founders_source": "https://en.wikipedia.org/wiki/MongoDB_Inc.",
+  "origin": [
+    {
+      "year": 2009,
+      "event": "open_sourced",
+      "text": "10gen releases MongoDB as open source (February 2009).",
+      "source": "https://en.wikipedia.org/wiki/MongoDB_Inc."
+    },
+    {
+      "year": 2013,
+      "event": "renamed",
+      "text": "10gen is renamed MongoDB, Inc. (August 2013).",
+      "source": "https://en.wikipedia.org/wiki/MongoDB_Inc."
+    }
+  ],
   "profile_url": "https://databaseradar.com/companies/mongodb-inc/"
 }

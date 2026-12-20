@@ -1,0 +1,44 @@
+{
+  "slug": "pgbouncer-authors",
+  "name": "PgBouncer Authors",
+  "org_type": "community",
+  "website": "https://www.pgbouncer.org/",
+  "hq": {
+    "city": null,
+    "region": null,
+    "country": null
+  },
+  "founded_year": 2007,
+  "ownership": "non-profit",
+  "products": [
+    "pgbouncer"
+  ],
+  "sources": [
+    "https://www.pgbouncer.org/",
+    "https://github.com/pgbouncer/pgbouncer/blob/master/COPYRIGHT",
+    "https://www.postgresql.org/message-id/54333.194.126.108.9.1173801248.squirrel@mail.skype.net"
+  ],
+  "last_verified": "2026-12-19",
+  "founders": [
+    {
+      "name": "Marko Kreen",
+      "role": "original author"
+    },
+    {
+      "name": "Skype",
+      "kind": "organization",
+      "role": "released PgBouncer 1.0 in 2007"
+    }
+  ],
+  "founded_year_source": "https://www.postgresql.org/message-id/54333.194.126.108.9.1173801248.squirrel@mail.skype.net",
+  "founders_source": "https://www.postgresql.org/message-id/54333.194.126.108.9.1173801248.squirrel@mail.skype.net",
+  "origin": [
+    {
+      "year": 2007,
+      "event": "first_release",
+      "text": "Marko Kreen announces PgBouncer 1.0 for Skype on the pgsql-announce list.",
+      "source": "https://www.postgresql.org/message-id/54333.194.126.108.9.1173801248.squirrel@mail.skype.net"
+    }
+  ],
+  "profile_url": "https://databaseradar.com/companies/pgbouncer-authors/"
+}

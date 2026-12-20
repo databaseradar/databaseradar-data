@@ -69,5 +69,22 @@
     "https://www.eweek.com/enterprise-apps/partners-found-software-development-laboratories/"
   ],
   "last_verified": "2026-12-03",
+  "founded_year_source": "https://en.wikipedia.org/wiki/Oracle_Corporation",
+  "founded_year_note": "Founded on June 16, 1977, in Santa Clara, California, as Software Development Laboratories.",
+  "founders_source": "https://en.wikipedia.org/wiki/Oracle_Corporation",
+  "origin": [
+    {
+      "year": 1979,
+      "event": "renamed",
+      "text": "Software Development Laboratories becomes Relational Software, Inc.",
+      "source": "https://en.wikipedia.org/wiki/Oracle_Corporation"
+    },
+    {
+      "year": 1983,
+      "event": "renamed",
+      "text": "Relational Software becomes Oracle Systems Corporation, later Oracle Corporation.",
+      "source": "https://en.wikipedia.org/wiki/Oracle_Corporation"
+    }
+  ],
   "profile_url": "https://databaseradar.com/companies/oracle/"
 }

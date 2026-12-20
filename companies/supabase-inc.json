@@ -4,7 +4,7 @@
   "org_type": "company",
   "website": "https://supabase.com",
   "hq": {
-    "city": null,
+    "city": "Singapore",
     "region": null,
     "country": "SG"
   },
@@ -162,8 +162,12 @@
     "https://techcrunch.com/2025/04/22/vibe-coding-helps-supabase-nab-200m-at-2b-valuation-just-seven-months-after-its-last-raise/",
     "https://techcrunch.com/2024/09/25/supabase-a-postgres-centric-developer-platform-raises-80m-series-c",
     "https://supabase.com/blog/supabase-series-b",
-    "https://technode.global/2022/05/12/singapores-supabase-announces-80m-series-b-funding-led-by-felicis/"
+    "https://technode.global/2022/05/12/singapores-supabase-announces-80m-series-b-funding-led-by-felicis/",
+    "https://www.ycombinator.com/companies/supabase"
   ],
   "last_verified": "2026-12-03",
+  "founded_year_source": "https://www.ycombinator.com/companies/supabase",
+  "founded_year_note": "Founded in 2020 (Y Combinator Summer 2020). Supabase is fully remote; Y Combinator lists it in Singapore.",
+  "founders_source": "https://www.ycombinator.com/companies/supabase",
   "profile_url": "https://databaseradar.com/companies/supabase-inc/"
 }

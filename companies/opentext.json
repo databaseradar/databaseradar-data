@@ -30,8 +30,22 @@
     "https://www.opentext.com/about/press-releases/opentext-buys-micro-focus",
     "https://hpe.com/us/en/newsroom/press-release/2017/09/hewlett-packard-enterprise-completes-spin-off-and-merger-of-software-business-with-micro-focus.html",
     "https://www.businesswire.com/news/home/20110214006220/en/HP-Acquire-Vertica-Customers-Analyze-Massive-Amounts",
-    "https://www.globenewswire.com/news-release/2026/05/11/3291915/0/en/Rocket-Software-Completes-Acquisition-of-Vertica-Expanding-High-Performance-Analytics-and-AI-for-Mission-Critical-Systems.html"
+    "https://www.globenewswire.com/news-release/2026/05/11/3291915/0/en/Rocket-Software-Completes-Acquisition-of-Vertica-Expanding-High-Performance-Analytics-and-AI-for-Mission-Critical-Systems.html",
+    "https://en.wikipedia.org/wiki/OpenText"
   ],
   "last_verified": "2026-12-03",
+  "founders": [
+    {
+      "name": "Anouar Namouh"
+    },
+    {
+      "name": "Frank Tompa"
+    },
+    {
+      "name": "Gaston Gonnet"
+    }
+  ],
+  "founders_source": "https://en.wikipedia.org/wiki/OpenText",
+  "founded_year_source": "https://en.wikipedia.org/wiki/OpenText",
   "profile_url": "https://databaseradar.com/companies/opentext/"
 }

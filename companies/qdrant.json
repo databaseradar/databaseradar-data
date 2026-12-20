@@ -81,5 +81,8 @@
     "https://techcrunch.com/2024/01/23/qdrant-open-source-vector-database/"
   ],
   "last_verified": "2026-12-03",
+  "founded_year_source": "https://qdrant.tech/about-us/",
+  "founded_year_note": "Qdrant began in 2021 when André Zayarni and Andrey Vasnetsov set out to build a vector search engine; the company was formally established once the project gained traction.",
+  "founders_source": "https://qdrant.tech/about-us/",
   "profile_url": "https://databaseradar.com/companies/qdrant/"
 }

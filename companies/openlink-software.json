@@ -26,8 +26,10 @@
   "sources": [
     "https://www.openlinksw.com/company/",
     "https://virtuoso.openlinksw.com/DAV/virtuoso2.openlinksw.com/content/history.html",
-    "https://www.openlinksw.com/virtuoso/"
+    "https://www.openlinksw.com/virtuoso/",
+    "https://www.openlinksw.com/"
   ],
   "last_verified": "2026-12-07",
+  "founded_year_source": "https://www.openlinksw.com/",
   "profile_url": "https://databaseradar.com/companies/openlink-software/"
 }

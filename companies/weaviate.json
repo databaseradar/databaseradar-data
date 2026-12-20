@@ -71,9 +71,12 @@
     "https://siliconangle.com/2023/04/21/weaviate-reels-50m-ai-optimized-vector-database/",
     "https://www.datanami.com/this-just-in/semi-technologies-announces-16m-series-a-round",
     "https://www.ricoh.com/release/2026/0616_1",
-    "https://tech.eu/2023/04/21/weaviate-raises-50-million-for-its-ai-native-vector-database-and-cloud-service/"
+    "https://tech.eu/2023/04/21/weaviate-raises-50-million-for-its-ai-native-vector-database-and-cloud-service/",
+    "https://techcrunch.com/2022/02/22/semi-technologies-search-engine-data/"
   ],
   "last_verified": "2026-12-03",
   "project_origin_year": 2017,
+  "founded_year_source": "https://techcrunch.com/2022/02/22/semi-technologies-search-engine-data/",
+  "founders_source": "https://techcrunch.com/2022/02/22/semi-technologies-search-engine-data/",
   "profile_url": "https://databaseradar.com/companies/weaviate/"
 }

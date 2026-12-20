@@ -12,8 +12,32 @@
   "project_origin_year": 2009,
   "founders": [
     {
+      "name": "Patrik Backman",
+      "role": "co-founder of SkySQL"
+    },
+    {
+      "name": "Ralf Wahlsten",
+      "role": "co-founder of SkySQL"
+    },
+    {
+      "name": "Kaj Arnö",
+      "role": "co-founder of SkySQL"
+    },
+    {
+      "name": "Max Mether",
+      "role": "co-founder of SkySQL"
+    },
+    {
+      "name": "Ulf Sandberg",
+      "role": "co-founder of SkySQL"
+    },
+    {
+      "name": "Mick Carney",
+      "role": "co-founder of SkySQL"
+    },
+    {
       "name": "Michael \"Monty\" Widenius",
-      "role": "Creator of MariaDB"
+      "role": "co-founder of SkySQL; creator of MariaDB"
     }
   ],
   "ownership": "acquired",
@@ -64,8 +88,38 @@
     "https://mariadb.com/newsroom/press-releases/mariadb-to-acquire-gridgain-architecting-the-real-time-foundation-for-the-agentic-enterprise/",
     "https://mariadb.com/newsroom/press-releases/mariadb-completes-gridgain-acquisition-to-power-the-next-generation-of-agentic-ai/",
     "https://mariadb.com/newsroom/press-releases/mariadb-accelerates-cloud-deployments-adds-agentic-ai-and-serverless-capability-with-acquisition-of-skysql/",
-    "https://mariadb.com/newsroom/press-releases/mariadb-acquires-galera-cluster/"
+    "https://mariadb.com/newsroom/press-releases/mariadb-acquires-galera-cluster/",
+    "https://en.wikipedia.org/wiki/MariaDB"
   ],
   "last_verified": "2026-12-03",
+  "founded_year_source": "https://en.wikipedia.org/wiki/MariaDB",
+  "founded_year_note": "The company began as SkySQL Corporation Ab in 2010; it became MariaDB Corporation Ab in 2014 and MariaDB plc in 2022.",
+  "founders_source": "https://en.wikipedia.org/wiki/MariaDB",
+  "origin": [
+    {
+      "year": 2009,
+      "event": "first_release",
+      "text": "Monty Widenius and other original MySQL developers fork MySQL; MariaDB 5.1.38 is released on October 29, 2009.",
+      "source": "https://en.wikipedia.org/wiki/MariaDB"
+    },
+    {
+      "year": 2013,
+      "event": "merger",
+      "text": "SkySQL merges with Monty Program Ab (April 23, 2013).",
+      "source": "https://en.wikipedia.org/wiki/MariaDB"
+    },
+    {
+      "year": 2014,
+      "event": "renamed",
+      "text": "SkySQL is renamed MariaDB Corporation Ab (October 1, 2014).",
+      "source": "https://en.wikipedia.org/wiki/MariaDB"
+    },
+    {
+      "year": 2022,
+      "event": "renamed",
+      "text": "The company lists on the NYSE as MariaDB plc (December 2022).",
+      "source": "https://en.wikipedia.org/wiki/MariaDB"
+    }
+  ],
   "profile_url": "https://databaseradar.com/companies/mariadb-plc/"
 }

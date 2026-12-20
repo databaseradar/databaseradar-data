@@ -59,8 +59,12 @@
     "https://techcrunch.com/2026/01/08/snowflake-announces-its-intent-to-buy-observability-platform-observe",
     "https://www.techcrunch.com/2025/06/02/snowflake-to-acquire-database-startup-crunchy-data/",
     "https://snowflake.com/en/news/press-releases/snowflake-agrees-to-acquire-open-data-integration-platform-datavolo",
-    "https://investors.snowflake.com/news/news-details/2026/Snowflake-Announces-Intent-to-Acquire-Natoma-Providing-Secure-Connectivity-For-The-Agentic-Enterprise/default.aspx"
+    "https://investors.snowflake.com/news/news-details/2026/Snowflake-Announces-Intent-to-Acquire-Natoma-Providing-Secure-Connectivity-For-The-Agentic-Enterprise/default.aspx",
+    "https://en.wikipedia.org/wiki/Snowflake_Inc."
   ],
   "last_verified": "2026-12-03",
+  "founded_year_source": "https://en.wikipedia.org/wiki/Snowflake_Inc.",
+  "founded_year_note": "Founded in July 2012 in San Mateo, California.",
+  "founders_source": "https://en.wikipedia.org/wiki/Snowflake_Inc.",
   "profile_url": "https://databaseradar.com/companies/snowflake-inc/"
 }

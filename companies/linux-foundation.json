@@ -26,5 +26,33 @@
     "https://en.wikipedia.org/wiki/Linux_Foundation"
   ],
   "last_verified": "2026-12-03",
+  "founders": [
+    {
+      "name": "Open Source Development Labs",
+      "kind": "organization",
+      "role": "merged in 2007"
+    },
+    {
+      "name": "Free Standards Group",
+      "kind": "organization",
+      "role": "merged in 2007"
+    }
+  ],
+  "founders_source": "https://en.wikipedia.org/wiki/Linux_Foundation",
+  "founded_year_source": "https://en.wikipedia.org/wiki/Linux_Foundation",
+  "origin": [
+    {
+      "year": 2000,
+      "event": "project_start",
+      "text": "The Free Standards Group and Open Source Development Labs start.",
+      "source": "https://en.wikipedia.org/wiki/Linux_Foundation"
+    },
+    {
+      "year": 2007,
+      "event": "merger",
+      "text": "The two merge to form the Linux Foundation.",
+      "source": "https://en.wikipedia.org/wiki/Linux_Foundation"
+    }
+  ],
   "profile_url": "https://databaseradar.com/companies/linux-foundation/"
 }

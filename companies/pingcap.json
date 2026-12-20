@@ -78,8 +78,20 @@
     "https://www.pingcap.com/about-us/",
     "https://pingcap.com/press-release/pingcap-the-company-behind-tidb-raises-270-million-in-series-d-funding/",
     "https://techcrunch.com/2020/11/16/pingcap-the-open-source-developer-behind-tidb-closes-270-million-series-d",
-    "https://techcrunch.com/2018/09/11/tidb-developer-pingcap-wants-to-expand-in-north-america-after-raising-50m-series-c/"
+    "https://techcrunch.com/2018/09/11/tidb-developer-pingcap-wants-to-expand-in-north-america-after-raising-50m-series-c/",
+    "https://en.wikipedia.org/wiki/PingCAP"
   ],
   "last_verified": "2026-12-03",
+  "founded_year_source": "https://en.wikipedia.org/wiki/PingCAP",
+  "founded_year_note": "Founded in Beijing in 2015; later headquartered in Sunnyvale, California.",
+  "founders_source": "https://en.wikipedia.org/wiki/PingCAP",
+  "origin": [
+    {
+      "year": 2017,
+      "event": "first_release",
+      "text": "TiDB 1.0, the first general-availability release, ships in October 2017.",
+      "source": "https://en.wikipedia.org/wiki/PingCAP"
+    }
+  ],
   "profile_url": "https://databaseradar.com/companies/pingcap/"
 }

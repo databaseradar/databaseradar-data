@@ -20,8 +20,21 @@
     "https://linuxfoundation.org/press/linux-foundation-announces-opensearch-software-foundation-to-foster-open-collaboration-in-search-and-analytics",
     "https://techcrunch.com/2024/09/16/aws-brings-opensearch-under-the-linux-foundation-umbrella",
     "https://www.linuxfoundation.org/press/opensearch-software-foundation-welcomes-ibm-as-a-premier-member",
-    "https://www.linuxfoundation.org/press/opensearch-software-foundation-expands-enterprise-ecosystem-with-new-members"
+    "https://www.linuxfoundation.org/press/opensearch-software-foundation-expands-enterprise-ecosystem-with-new-members",
+    "https://en.wikipedia.org/wiki/OpenSearch_(software)"
   ],
   "last_verified": "2026-12-03",
+  "founders": [
+    {
+      "name": "The Linux Foundation",
+      "kind": "organization"
+    },
+    {
+      "name": "Amazon Web Services",
+      "kind": "organization"
+    }
+  ],
+  "founders_source": "https://en.wikipedia.org/wiki/OpenSearch_(software)",
+  "founded_year_source": "https://en.wikipedia.org/wiki/OpenSearch_(software)",
   "profile_url": "https://databaseradar.com/companies/opensearch-software-foundation/"
 }

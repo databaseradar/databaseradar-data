@@ -9,7 +9,7 @@
     "country": "NO"
   },
   "founded_year": 2023,
-  "project_origin_year": 2001,
+  "project_origin_year": 1997,
   "ownership": "private",
   "products": [
     "vespa"
@@ -31,8 +31,44 @@
     "https://vespa.ai/?p=1813",
     "https://blog.vespa.ai/announcing-our-series-a-funding/",
     "https://techcrunch.com/2023/11/01/yahoo-spin-out-vespa-lands-31m-investment-from-blossom",
-    "https://norway.dlapiper.com/no/node/4944"
+    "https://norway.dlapiper.com/no/node/4944",
+    "https://blog.vespa.ai/vespa-is-becoming-its-own-company/",
+    "https://vespa.ai/2023-10-04-yahoo-spins-out-vespa/"
   ],
   "last_verified": "2026-12-07",
+  "founded_year_source": "https://vespa.ai/2023-10-04-yahoo-spins-out-vespa/",
+  "founded_year_note": null,
+  "founders": [
+    {
+      "name": "Yahoo",
+      "kind": "organization",
+      "role": "spun Vespa.ai out as an independent company and kept a stake"
+    },
+    {
+      "name": "Jon Bratseth",
+      "role": "CEO at the spin-out"
+    }
+  ],
+  "founders_source": "https://vespa.ai/2023-10-04-yahoo-spins-out-vespa/",
+  "origin": [
+    {
+      "year": 1997,
+      "event": "project_start",
+      "text": "Vespa originates as a search engine; it joined Yahoo through the Overture deal in 2003.",
+      "source": "https://vespa.ai/2023-10-04-yahoo-spins-out-vespa/"
+    },
+    {
+      "year": 2017,
+      "event": "open_sourced",
+      "text": "Yahoo open-sources Vespa.",
+      "source": "https://blog.vespa.ai/vespa-is-becoming-its-own-company/"
+    },
+    {
+      "year": 2023,
+      "event": "spin_out",
+      "text": "Yahoo spins Vespa.ai out as an independent company and keeps a stake.",
+      "source": "https://vespa.ai/2023-10-04-yahoo-spins-out-vespa/"
+    }
+  ],
   "profile_url": "https://databaseradar.com/companies/vespa-ai/"
 }

@@ -20,8 +20,53 @@
     "https://prestodb.io/blog/2019/09/23/linux-foundation/",
     "https://prestodb.io/members-presto-foundation/",
     "https://www.uber.com/blog/presto-foundation/",
-    "https://businesswire.com/news/home/20230606005992/en/Presto-Foundation-Announces-IBM-Membership-and-Community-Momentum-as-Annual-PrestoCon-Day-Approaches"
+    "https://businesswire.com/news/home/20230606005992/en/Presto-Foundation-Announces-IBM-Membership-and-Community-Momentum-as-Annual-PrestoCon-Day-Approaches",
+    "https://en.wikipedia.org/wiki/Presto_(SQL_query_engine)"
   ],
   "last_verified": "2026-12-03",
+  "founders": [
+    {
+      "name": "Facebook",
+      "kind": "organization",
+      "role": "founding member"
+    },
+    {
+      "name": "Alibaba",
+      "kind": "organization",
+      "role": "founding member"
+    },
+    {
+      "name": "Twitter",
+      "kind": "organization",
+      "role": "founding member"
+    },
+    {
+      "name": "Uber",
+      "kind": "organization",
+      "role": "founding member"
+    }
+  ],
+  "founded_year_source": "https://www.linuxfoundation.org/press/press-release/facebook-uber-twitter-and-alibaba-form-presto-foundation-to-tackle-distributed-data-processing-at-scale",
+  "founders_source": "https://www.linuxfoundation.org/press/press-release/facebook-uber-twitter-and-alibaba-form-presto-foundation-to-tackle-distributed-data-processing-at-scale",
+  "origin": [
+    {
+      "year": 2012,
+      "event": "project_start",
+      "text": "Presto development starts at Facebook.",
+      "source": "https://en.wikipedia.org/wiki/Presto_(SQL_query_engine)"
+    },
+    {
+      "year": 2013,
+      "event": "open_sourced",
+      "text": "Facebook open-sources Presto (November 2013).",
+      "source": "https://en.wikipedia.org/wiki/Presto_(SQL_query_engine)"
+    },
+    {
+      "year": 2019,
+      "event": "incorporated",
+      "text": "Facebook, Alibaba, Twitter and Uber form the Presto Foundation under the Linux Foundation (September 23, 2019).",
+      "source": "https://www.linuxfoundation.org/press/press-release/facebook-uber-twitter-and-alibaba-form-presto-foundation-to-tackle-distributed-data-processing-at-scale"
+    }
+  ],
   "profile_url": "https://databaseradar.com/companies/presto-foundation/"
 }

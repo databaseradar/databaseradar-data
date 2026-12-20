@@ -80,5 +80,27 @@
     "https://en.wikipedia.org/wiki/Neo4j"
   ],
   "last_verified": "2026-12-03",
+  "founded_year_source": "https://en.wikipedia.org/wiki/Neo4j",
+  "founders_source": "https://en.wikipedia.org/wiki/Neo4j",
+  "origin": [
+    {
+      "year": 2000,
+      "event": "idea",
+      "text": "Emil Eifrem sketches the property-graph idea on a napkin during a flight; it is first built inside a CMS product.",
+      "source": "https://en.wikipedia.org/wiki/Neo4j"
+    },
+    {
+      "year": 2007,
+      "event": "open_sourced",
+      "text": "Neo4j is released as open source in Sweden.",
+      "source": "https://en.wikipedia.org/wiki/Neo4j"
+    },
+    {
+      "year": 2010,
+      "event": "first_release",
+      "text": "Neo4j 1.0 is released.",
+      "source": "https://en.wikipedia.org/wiki/Neo4j"
+    }
+  ],
   "profile_url": "https://databaseradar.com/companies/neo4j-inc/"
 }

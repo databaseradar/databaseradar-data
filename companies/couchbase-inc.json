@@ -13,15 +13,15 @@
   "founders": [
     {
       "name": "James Phillips",
-      "role": "Co-founder (NorthScale)"
+      "role": "original officer of NorthScale"
     },
     {
       "name": "Steve Yen",
-      "role": "Co-founder (NorthScale)"
+      "role": "original officer of NorthScale"
     },
     {
       "name": "Dustin Sallings",
-      "role": "Co-founder (NorthScale)"
+      "role": "original officer of NorthScale"
     }
   ],
   "ownership": "acquired",
@@ -52,5 +52,22 @@
     "https://en.wikipedia.org/wiki/Couchbase,_Inc."
   ],
   "last_verified": "2026-12-03",
+  "founded_year_source": "https://en.wikipedia.org/wiki/Couchbase,_Inc.",
+  "founded_year_note": "Couchbase, Inc. was formed in February 2011 by the merger of Membase (founded 2009 as NorthScale) and CouchOne (founded 2009).",
+  "founders_source": "https://en.wikipedia.org/wiki/Couchbase,_Inc.",
+  "origin": [
+    {
+      "year": 2009,
+      "event": "incorporated",
+      "text": "NorthScale (later Membase) and CouchOne (first named Relaxed) are founded.",
+      "source": "https://en.wikipedia.org/wiki/Couchbase,_Inc."
+    },
+    {
+      "year": 2011,
+      "event": "merger",
+      "text": "Membase and CouchOne merge to form Couchbase, Inc. (February 2011).",
+      "source": "https://en.wikipedia.org/wiki/Couchbase,_Inc."
+    }
+  ],
   "profile_url": "https://databaseradar.com/companies/couchbase-inc/"
 }

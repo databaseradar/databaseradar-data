@@ -46,8 +46,12 @@
   "sources": [
     "https://memgraph.com/company",
     "https://www.businesswire.com/news/home/20211005006099/en",
-    "https://www.businesswire.com/news/home/20251111832729/en"
+    "https://www.businesswire.com/news/home/20251111832729/en",
+    "https://memgraph.com/about-us"
   ],
   "last_verified": "2026-12-03",
+  "founded_year_source": "https://memgraph.com/about-us",
+  "founded_year_note": "Memgraph says it celebrated its sixth year in 2022, which puts its start in 2016.",
+  "founders_source": "https://memgraph.com/about-us",
   "profile_url": "https://databaseradar.com/companies/memgraph/"
 }

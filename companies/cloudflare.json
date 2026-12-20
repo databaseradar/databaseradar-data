@@ -42,7 +42,8 @@
     "https://www.cloudflare.com/our-story",
     "https://www.cloudflare.com/about-overview/",
     "https://www.cloudflare.com/press-releases/2025/cloudflare-acquires-outerbase-to-expand-developer-experience",
-    "https://www.businesswire.com/news/home/20250407816327/en/Cloudflare-Acquires-Outerbase-to-Expand-Capabilities-for-Database-and-Agent-Developer-Experience"
+    "https://www.businesswire.com/news/home/20250407816327/en/Cloudflare-Acquires-Outerbase-to-Expand-Capabilities-for-Database-and-Agent-Developer-Experience",
+    "https://en.wikipedia.org/wiki/Cloudflare"
   ],
   "last_verified": "2026-12-03",
   "offices": [
@@ -57,5 +58,7 @@
     "New York, US",
     "Washington DC, US"
   ],
+  "founded_year_source": "https://en.wikipedia.org/wiki/Cloudflare",
+  "founders_source": "https://en.wikipedia.org/wiki/Cloudflare",
   "profile_url": "https://databaseradar.com/companies/cloudflare/"
 }

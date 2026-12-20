@@ -8,8 +8,7 @@
     "region": "TX",
     "country": "US"
   },
-  "founded_year": null,
-  "project_origin_year": 2015,
+  "founded_year": 2016,
   "founders": [
     {
       "name": "Jason Bosco",
@@ -30,8 +29,27 @@
     "https://typesense.org/about/",
     "https://console.dev/qa/typesense-jason-bosco/",
     "https://github.com/typesense/typesense",
-    "https://dev.to/kishorenc/announcing-typesense-an-open-source-alternative-to-algolia-7h3"
+    "https://dev.to/kishorenc/announcing-typesense-an-open-source-alternative-to-algolia-7h3",
+    "https://www.crunchbase.com/organization/typesense",
+    "https://tracxn.com/d/companies/typesense/__MeBt1TrNY7CCdJAE3mYesTS3A6L0cDmBIwY61z4LFwY"
   ],
   "last_verified": "2026-12-11",
+  "founders_source": "https://www.crunchbase.com/organization/typesense",
+  "founded_year_note": "Typesense publishes no incorporation year; 2016 is the founding year given by Tracxn.",
+  "founded_year_source": "https://tracxn.com/d/companies/typesense/__MeBt1TrNY7CCdJAE3mYesTS3A6L0cDmBIwY61z4LFwY",
+  "origin": [
+    {
+      "year": 2014,
+      "event": "project_start",
+      "text": "Co-founder Kishore Nallan traces Typesense to a 2014 side project on search engines.",
+      "source": "https://dev.to/kishorenc/announcing-typesense-an-open-source-alternative-to-algolia-7h3"
+    },
+    {
+      "year": 2015,
+      "event": "idea",
+      "text": "The Typesense timeline marks 2015 as the year the idea for Typesense was born.",
+      "source": "https://typesense.org/about/"
+    }
+  ],
   "profile_url": "https://databaseradar.com/companies/typesense-inc/"
 }

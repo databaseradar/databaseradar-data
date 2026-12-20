@@ -8,7 +8,7 @@
     "region": "CA",
     "country": "US"
   },
-  "founded_year": 2012,
+  "founded_year": 2008,
   "project_origin_year": 2008,
   "founders": [
     {
@@ -21,6 +21,10 @@
     },
     {
       "name": "Enes Akar",
+      "role": "Co-founder"
+    },
+    {
+      "name": "Mehmet Dogan",
       "role": "Co-founder"
     }
   ],
@@ -99,8 +103,28 @@
     "https://hazelcast.com/press-release/hazelcast-raises-11m/",
     "https://hazelcast.com/press-release/hazelcast-closes-21-5-million-to-advance-in-memory-computing-leadership-bring-system-of-now-to-enterprises/",
     "https://venturebeat.com/technology/hazelcast-raises-50-million-to-deliver-speedy-in-memory-compute-services",
-    "https://en.wikipedia.org/wiki/Hazelcast"
+    "https://en.wikipedia.org/wiki/Hazelcast",
+    "https://ahmet.im/blog/interview-on-hazelcast-with-fuad-malikov/",
+    "https://dbdb.io/db/hazelcast",
+    "https://www.crunchbase.com/organization/hazelcast"
   ],
   "last_verified": "2026-12-03",
+  "origin": [
+    {
+      "year": 2008,
+      "event": "project_start",
+      "text": "Talip Ozturk starts the Hazelcast project in spring 2008 in Turkey, with Fuad Malikov as co-founder.",
+      "source": "https://ahmet.im/blog/interview-on-hazelcast-with-fuad-malikov/"
+    },
+    {
+      "year": 2009,
+      "event": "open_sourced",
+      "text": "The first open-source implementation of Hazelcast is released at the beginning of 2009.",
+      "source": "https://dbdb.io/db/hazelcast"
+    }
+  ],
+  "founded_year_source": "https://dbdb.io/db/hazelcast",
+  "founded_year_note": "Database of Databases says the start-up was founded in 2008 by Talip Ozturk and Fuad Malikov; the company moved its headquarters to Palo Alto by 2013.",
+  "founders_source": "https://www.crunchbase.com/organization/hazelcast",
   "profile_url": "https://databaseradar.com/companies/hazelcast/"
 }

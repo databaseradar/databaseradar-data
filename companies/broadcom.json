@@ -41,9 +41,21 @@
     "https://www.broadcom.com/products/mainframe/databases/idms",
     "https://docs.broadcom.com/doc/ca-datacom",
     "https://cloudberry.apache.org/docs/introduction/cloudberry-history",
-    "https://en.wikipedia.org/wiki/Broadcom"
+    "https://en.wikipedia.org/wiki/Broadcom",
+    "https://en.wikipedia.org/wiki/Broadcom_Corporation"
   ],
   "last_verified": "2026-12-03",
   "employees_range": "5001+",
+  "founders": [
+    {
+      "name": "Henry Samueli",
+      "role": "co-founder of Broadcom Corporation (1991)"
+    },
+    {
+      "name": "Henry Nicholas",
+      "role": "co-founder of Broadcom Corporation (1991)"
+    }
+  ],
+  "founders_source": "https://en.wikipedia.org/wiki/Broadcom_Corporation",
   "profile_url": "https://databaseradar.com/companies/broadcom/"
 }

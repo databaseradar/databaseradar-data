@@ -58,8 +58,12 @@
     "https://news.microsoft.com/facts-about-microsoft/",
     "https://blogs.microsoft.com/blog/2019/01/24/microsoft-acquires-citus-data-re-affirming-its-commitment-to-open-source-and-accelerating-azure-postgresql-performance-and-scale/",
     "https://news.microsoft.com/source/2008/07/24/microsoft-to-acquire-datallegro",
-    "https://news.microsoft.com/source/2008/09/16/microsoft-closes-acquisition-of-datallegro/"
+    "https://news.microsoft.com/source/2008/09/16/microsoft-closes-acquisition-of-datallegro/",
+    "https://en.wikipedia.org/wiki/Microsoft"
   ],
   "last_verified": "2026-12-03",
+  "founded_year_source": "https://en.wikipedia.org/wiki/Microsoft",
+  "founded_year_note": "Founded on April 4, 1975, in Albuquerque, New Mexico.",
+  "founders_source": "https://en.wikipedia.org/wiki/Microsoft",
   "profile_url": "https://databaseradar.com/companies/microsoft/"
 }

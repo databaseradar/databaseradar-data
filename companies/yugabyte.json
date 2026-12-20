@@ -113,5 +113,16 @@
     "https://yourstory.com/2022/10/from-building-distributed-system-meta-netflix-yugabyte/amp"
   ],
   "last_verified": "2026-12-03",
+  "founded_year_source": "https://en.wikipedia.org/wiki/YugabyteDB",
+  "founded_year_note": "The founders came together in February 2016 to build YugabyteDB.",
+  "founders_source": "https://en.wikipedia.org/wiki/YugabyteDB",
+  "origin": [
+    {
+      "year": 2019,
+      "event": "open_sourced",
+      "text": "Yugabyte open-sources its previously commercial features under Apache 2.0 (July 2019).",
+      "source": "https://en.wikipedia.org/wiki/YugabyteDB"
+    }
+  ],
   "profile_url": "https://databaseradar.com/companies/yugabyte/"
 }

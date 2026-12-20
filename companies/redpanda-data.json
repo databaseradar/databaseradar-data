@@ -100,8 +100,12 @@
     "https://techcrunch.com/2021/01/26/vectorized-announces-15-5m-investment-to-build-simpler-streaming-data-tool/",
     "https://techcrunch.com/2024/05/30/redpanda-acquires-benthos-to-expand-its-end-to-end-streaming-data-platform",
     "https://www.bloomberg.com/news/articles/2025-04-03/gv-lightspeed-funding-deal-lifts-redpanda-to-unicorn-valuation",
-    "https://www.redpanda.com/blog/open-source"
+    "https://www.redpanda.com/blog/open-source",
+    "https://finance.yahoo.com/news/vectorized-creates-redpanda-intelligent-data-160000658.html"
   ],
   "last_verified": "2026-12-07",
+  "founded_year_source": "https://finance.yahoo.com/news/vectorized-creates-redpanda-intelligent-data-160000658.html",
+  "founded_year_note": "Founded in 2019 in San Francisco as Vectorized; renamed Redpanda Data.",
+  "founders_source": "https://finance.yahoo.com/news/vectorized-creates-redpanda-intelligent-data-160000658.html",
   "profile_url": "https://databaseradar.com/companies/redpanda-data/"
 }

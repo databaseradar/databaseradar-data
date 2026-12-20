@@ -88,5 +88,16 @@
     "https://en.wikipedia.org/wiki/SingleStore"
   ],
   "last_verified": "2026-12-03",
+  "founded_year_source": "https://en.wikipedia.org/wiki/SingleStore",
+  "founded_year_note": "Founded in January 2011 as MemSQL.",
+  "founders_source": "https://en.wikipedia.org/wiki/SingleStore",
+  "origin": [
+    {
+      "year": 2020,
+      "event": "renamed",
+      "text": "MemSQL rebrands as SingleStore (October 27, 2020).",
+      "source": "https://en.wikipedia.org/wiki/SingleStore"
+    }
+  ],
   "profile_url": "https://databaseradar.com/companies/singlestore/"
 }

@@ -18,8 +18,43 @@
     "https://firebirdsql.org/en/firebird-foundation/",
     "https://firebirdsql.org/en/firebird-foundation-retrospective/",
     "https://firebirdsql.org/en/about-firebird/",
-    "https://en.wikipedia.org/wiki/Firebird_Foundation"
+    "https://en.wikipedia.org/wiki/Firebird_Foundation",
+    "https://en.wikipedia.org/wiki/Firebird_(database_server)"
   ],
   "last_verified": "2026-12-03",
+  "founders": [
+    {
+      "name": "Mark O'Donohue",
+      "role": "first President"
+    },
+    {
+      "name": "Geoff Worboys",
+      "role": "first Vice-President"
+    },
+    {
+      "name": "Jason Wharton",
+      "role": "first Treasurer"
+    },
+    {
+      "name": "Helen Borrie",
+      "role": "first Secretary"
+    }
+  ],
+  "founded_year_source": "https://firebirdsql.org/en/firebird-foundation-retrospective/",
+  "founders_source": "https://firebirdsql.org/en/firebird-foundation-retrospective/",
+  "origin": [
+    {
+      "year": 2000,
+      "event": "project_start",
+      "text": "Firebird forks from the open-source InterBase 6.0 code within a week of its release in July 2000.",
+      "source": "https://en.wikipedia.org/wiki/Firebird_(database_server)"
+    },
+    {
+      "year": 2002,
+      "event": "incorporated",
+      "text": "The FirebirdSQL Foundation receives its first certificate of incorporation in November 2002.",
+      "source": "https://firebirdsql.org/en/firebird-foundation-retrospective/"
+    }
+  ],
   "profile_url": "https://databaseradar.com/companies/firebird-foundation/"
 }

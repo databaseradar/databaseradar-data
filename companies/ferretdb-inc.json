@@ -34,8 +34,12 @@
     "https://www.ferretdb.com/about",
     "https://www.theregister.com/2023/04/14/ferretdb_10_ga/",
     "https://www.cbinsights.com/company/ferretdb",
-    "https://alternativeto.net/news/2025/8/ferretdb-cloud-launches-with-mongodb-compatibility-and-feature-parity"
+    "https://alternativeto.net/news/2025/8/ferretdb-cloud-launches-with-mongodb-compatibility-and-feature-parity",
+    "https://www.ferretdb.com/about/"
   ],
   "last_verified": "2026-12-07",
+  "founded_year_source": "https://www.ferretdb.com/about/",
+  "founded_year_note": "FerretDB is a remote-first company with no published headquarters city.",
+  "founders_source": "https://www.ferretdb.com/about/",
   "profile_url": "https://databaseradar.com/companies/ferretdb-inc/"
 }

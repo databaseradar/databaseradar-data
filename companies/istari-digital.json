@@ -8,7 +8,7 @@
     "region": "VA",
     "country": "US"
   },
-  "founded_year": null,
+  "founded_year": 2022,
   "ownership": "private",
   "products": [
     "dgraph"
@@ -24,8 +24,22 @@
   ],
   "sources": [
     "https://www.istaridigital.com/resources/istari-acquires-dgraph",
-    "https://www.prnewswire.com/news-releases/istari-digital-acquires-dgraph-to-strengthen-data-foundation-for-ai-and-engineering-302593246.html"
+    "https://www.prnewswire.com/news-releases/istari-digital-acquires-dgraph-to-strengthen-data-foundation-for-ai-and-engineering-302593246.html",
+    "https://www.istaridigital.com/about",
+    "https://www.prnewswire.com/news-releases/will-ropers-istari-inc-emerges-from-stealth-mode-to-transform-digital-engineering-and-accelerate-industry-4-0--301745189.html"
   ],
   "last_verified": "2026-12-11",
+  "founders": [
+    {
+      "name": "Will Roper",
+      "role": "CEO & Co-founder"
+    },
+    {
+      "name": "Christopher Benson",
+      "role": "President & Co-founder"
+    }
+  ],
+  "founders_source": "https://www.istaridigital.com/about",
+  "founded_year_source": "https://www.prnewswire.com/news-releases/will-ropers-istari-inc-emerges-from-stealth-mode-to-transform-digital-engineering-and-accelerate-industry-4-0--301745189.html",
   "profile_url": "https://databaseradar.com/companies/istari-digital/"
 }

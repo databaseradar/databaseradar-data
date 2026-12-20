@@ -11,8 +11,19 @@
   "founded_year": 2004,
   "founders": [
     {
-      "name": "Mark Zuckerberg",
-      "role": "Co-founder, Chairman & CEO"
+      "name": "Mark Zuckerberg"
+    },
+    {
+      "name": "Eduardo Saverin"
+    },
+    {
+      "name": "Dustin Moskovitz"
+    },
+    {
+      "name": "Andrew McCollum"
+    },
+    {
+      "name": "Chris Hughes"
     }
   ],
   "ownership": "public",
@@ -25,8 +36,12 @@
     "https://rocksdb.org/",
     "https://github.com/facebook/rocksdb/wiki/RocksDB-Overview",
     "https://github.com/facebook/mysql-5.6",
-    "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Fourth-Quarter-and-Full-Year-2025-Results/default.aspx"
+    "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Fourth-Quarter-and-Full-Year-2025-Results/default.aspx",
+    "https://en.wikipedia.org/wiki/Meta_Platforms"
   ],
   "last_verified": "2026-12-03",
+  "founded_year_source": "https://en.wikipedia.org/wiki/Meta_Platforms",
+  "founded_year_note": "Founded on February 4, 2004, in Cambridge, Massachusetts, as TheFacebook, Inc.",
+  "founders_source": "https://en.wikipedia.org/wiki/Meta_Platforms",
   "profile_url": "https://databaseradar.com/companies/meta/"
 }

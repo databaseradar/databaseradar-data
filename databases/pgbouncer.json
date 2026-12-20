@@ -1,0 +1,69 @@
+{
+  "slug": "pgbouncer",
+  "name": "PgBouncer",
+  "aliases": [
+    "PgBouncer connection pooler"
+  ],
+  "company_slug": "pgbouncer-authors",
+  "categories": [
+    "relational-oltp"
+  ],
+  "tags": [
+    "connection-pooling",
+    "postgres-tooling"
+  ],
+  "status": "active",
+  "license": "ISC",
+  "open_source": true,
+  "first_release_year": 2007,
+  "latest_version": "1.26.2",
+  "latest_release_date": "2026-12-15",
+  "releases": [
+    {
+      "version": "1.26.2",
+      "date": "2026-12-15",
+      "source": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+      "added": [],
+      "changed": [],
+      "deprecated": [],
+      "removed": [],
+      "security": [
+        "CVE-2026-145678: NULL auth_query password stored as md5 could allow login (1.6.0 to 1.26.1).",
+        "CVE-2026-145679: HBA ldap rules checked the wrong rule for replication connections (1.25.0 to 1.26.1).",
+        "CVE-2026-145680: SCRAM accepted empty passwords for password-less users; they now fail like a wrong password.",
+        "CVE-2026-145681: out-of-memory during Parse could free prepared statement data twice (1.21.0 to 1.26.1).",
+        "CVE-2026-145682: a client could finish login while holding the auth_user connection.",
+        "CVE-2026-145683: in transaction and statement pooling, a server connection could be reused mid-packet.",
+        "CVE-2026-145684: killing or removing a database could leave a waiting client on a freed pool (use-after-free).",
+        "CVE-2026-145685: incomplete fix for CVE-2026-6665 still allowed a SCRAM stack overflow from long nonces.",
+        "CVE-2026-145686: an over-long clear-text password could hang or crash PgBouncer.",
+        "CVE-2026-145687: a large StartupMessage with a too-long user name could read freed memory when log_connections is enabled (1.23.0 to 1.26.1)."
+      ],
+      "breaking": false
+    }
+  ],
+  "deployment": [
+    "self-hosted"
+  ],
+  "wire_compatibility": [
+    "postgres"
+  ],
+  "query_languages": [
+    "SQL"
+  ],
+  "written_in": [
+    "C"
+  ],
+  "website": "https://www.pgbouncer.org/",
+  "github_repo": "https://github.com/pgbouncer/pgbouncer",
+  "docs_url": "https://www.pgbouncer.org/config.html",
+  "sources": [
+    "https://www.pgbouncer.org/",
+    "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+    "https://www.pgbouncer.org/config.html",
+    "https://github.com/pgbouncer/pgbouncer/blob/master/COPYRIGHT",
+    "https://github.com/pgbouncer/pgbouncer"
+  ],
+  "last_verified": "2026-12-19",
+  "profile_url": "https://databaseradar.com/databases/pgbouncer/"
+}

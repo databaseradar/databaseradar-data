@@ -17,6 +17,10 @@
     {
       "name": "James Cowling",
       "role": "Co-founder & CTO"
+    },
+    {
+      "name": "Sujay Jayakar",
+      "role": "Co-founder"
     }
   ],
   "ownership": "private",
@@ -44,8 +48,12 @@
   ],
   "sources": [
     "https://news.convex.dev/convex-raises-57m/",
-    "https://pulse2.com/convex-raises-57-million-series-b-bringing-total-funding-to-110-5-million/"
+    "https://pulse2.com/convex-raises-57-million-series-b-bringing-total-funding-to-110-5-million/",
+    "https://yespress.io/convex"
   ],
   "last_verified": "2026-12-11",
+  "founded_year_source": "https://yespress.io/convex",
+  "founded_year_note": "Founded in San Francisco in 2021 by three engineers who had worked on Dropbox's storage migration.",
+  "founders_source": "https://yespress.io/convex",
   "profile_url": "https://databaseradar.com/companies/convex-inc/"
 }

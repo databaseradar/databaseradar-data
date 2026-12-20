@@ -32,8 +32,32 @@
   "sources": [
     "https://trino.io/blog/2020/12/27/announcing-trino",
     "https://trino.io/blog/2019/01/31/presto-software-foundation-launch",
-    "https://en.wikipedia.org/wiki/Trino_(SQL_query_engine)"
+    "https://en.wikipedia.org/wiki/Trino_(SQL_query_engine)",
+    "https://en.wikipedia.org/wiki/Presto_(SQL_query_engine)"
   ],
   "last_verified": "2026-12-03",
+  "founded_year_source": "https://en.wikipedia.org/wiki/Trino_(SQL_query_engine)",
+  "founded_year_note": "Presto's creators announced the Presto Software Foundation in January 2019; it became the Trino Software Foundation when PrestoSQL was rebranded Trino in December 2020.",
+  "founders_source": "https://en.wikipedia.org/wiki/Trino_(SQL_query_engine)",
+  "origin": [
+    {
+      "year": 2012,
+      "event": "project_start",
+      "text": "Martin Traverso, Dain Sundstrom, David Phillips and Eric Hwang start Presto at Facebook.",
+      "source": "https://en.wikipedia.org/wiki/Presto_(SQL_query_engine)"
+    },
+    {
+      "year": 2013,
+      "event": "open_sourced",
+      "text": "Facebook open-sources Presto (November 2013).",
+      "source": "https://en.wikipedia.org/wiki/Presto_(SQL_query_engine)"
+    },
+    {
+      "year": 2020,
+      "event": "renamed",
+      "text": "PrestoSQL is rebranded Trino (December 2020).",
+      "source": "https://en.wikipedia.org/wiki/Trino_(SQL_query_engine)"
+    }
+  ],
   "profile_url": "https://databaseradar.com/companies/trino-software-foundation/"
 }

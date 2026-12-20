@@ -42,8 +42,34 @@
     "https://www.cwi.nl/en/news/cwi-spin-off-company-duckdb-labs-provides-solutions-for-fast-database-analytics/",
     "https://duckdb.org/2026/08/26/ducklabs-to-join-aws",
     "https://aws.amazon.com/blogs/big-data/aws-and-ducklabs-building-the-future-of-analytics-together/",
-    "https://duckdb.org/history"
+    "https://duckdb.org/history",
+    "https://en.wikipedia.org/wiki/DuckDB",
+    "https://duckdb.org/history/",
+    "https://ducklabs.com/about/"
   ],
   "last_verified": "2026-12-03",
+  "origin": [
+    {
+      "year": 2018,
+      "event": "project_start",
+      "text": "Mark Raasveldt and Hannes Mühleisen begin developing DuckDB at CWI in Amsterdam.",
+      "source": "https://duckdb.org/history/"
+    },
+    {
+      "year": 2019,
+      "event": "first_release",
+      "text": "DuckDB, created by Mark Raasveldt and Hannes Mühleisen at CWI, is first released.",
+      "source": "https://en.wikipedia.org/wiki/DuckDB"
+    },
+    {
+      "year": 2024,
+      "event": "first_release",
+      "text": "DuckDB 1.0.0 is released (June 3, 2024).",
+      "source": "https://duckdb.org/history/"
+    }
+  ],
+  "founded_year_source": "https://duckdb.org/history/",
+  "founded_year_note": "Announced as a CWI spin-off on July 14, 2021; now trading as DuckLabs.",
+  "founders_source": "https://ducklabs.com/about/",
   "profile_url": "https://databaseradar.com/companies/duckdb-labs/"
 }

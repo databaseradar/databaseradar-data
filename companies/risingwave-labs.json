@@ -8,11 +8,14 @@
     "region": "CA",
     "country": "US"
   },
-  "founded_year": null,
+  "founded_year": 2021,
   "founders": [
     {
       "name": "Yingjun Wu",
       "role": "Founder & CEO"
+    },
+    {
+      "name": "Scott Shi"
     }
   ],
   "ownership": "private",
@@ -36,8 +39,12 @@
     "https://risingwave.com",
     "https://www.dbta.com/Editorial/News-Flashes/RisingWave-Labs-Secures-36-Million-in-Funding-Round-to-Deliver-a-Simple-Affordable-Cloud-Native-Streaming-Database-155476.aspx",
     "https://techtarget.com/searchdatamanagement/news/252526292/RisingWave-Labs-raises-36M-for-stream-processing-database",
-    "https://venturebeat.com/data-infrastructure/want-a-streaming-database-without-hiring-a-data-engineer-risingwave-raises-36m-bring-it-to-you"
+    "https://venturebeat.com/data-infrastructure/want-a-streaming-database-without-hiring-a-data-engineer-risingwave-raises-36m-bring-it-to-you",
+    "https://risingwave.com/about-us/",
+    "https://www.crunchbase.com/organization/risingwave-labs"
   ],
   "last_verified": "2026-12-03",
+  "founded_year_source": "https://risingwave.com/about-us/",
+  "founders_source": "https://www.crunchbase.com/organization/risingwave-labs",
   "profile_url": "https://databaseradar.com/companies/risingwave-labs/"
 }

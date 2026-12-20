@@ -24,5 +24,124 @@
     "https://cncf.io/announcements/2020/11/24/cloud-native-computing-foundation-announces-etcd-graduation"
   ],
   "last_verified": "2026-12-03",
+  "founders": [
+    {
+      "name": "The Linux Foundation",
+      "kind": "organization",
+      "role": "parent foundation"
+    },
+    {
+      "name": "AT&T",
+      "kind": "organization",
+      "role": "founding organization"
+    },
+    {
+      "name": "Box",
+      "kind": "organization",
+      "role": "founding organization"
+    },
+    {
+      "name": "Cisco",
+      "kind": "organization",
+      "role": "founding organization"
+    },
+    {
+      "name": "Cloud Foundry Foundation",
+      "kind": "organization",
+      "role": "founding organization"
+    },
+    {
+      "name": "CoreOS",
+      "kind": "organization",
+      "role": "founding organization"
+    },
+    {
+      "name": "Cycle Computing",
+      "kind": "organization",
+      "role": "founding organization"
+    },
+    {
+      "name": "Docker",
+      "kind": "organization",
+      "role": "founding organization"
+    },
+    {
+      "name": "eBay",
+      "kind": "organization",
+      "role": "founding organization"
+    },
+    {
+      "name": "Goldman Sachs",
+      "kind": "organization",
+      "role": "founding organization"
+    },
+    {
+      "name": "Google",
+      "kind": "organization",
+      "role": "founding organization"
+    },
+    {
+      "name": "Huawei",
+      "kind": "organization",
+      "role": "founding organization"
+    },
+    {
+      "name": "IBM",
+      "kind": "organization",
+      "role": "founding organization"
+    },
+    {
+      "name": "Intel",
+      "kind": "organization",
+      "role": "founding organization"
+    },
+    {
+      "name": "Joyent",
+      "kind": "organization",
+      "role": "founding organization"
+    },
+    {
+      "name": "Kismatic",
+      "kind": "organization",
+      "role": "founding organization"
+    },
+    {
+      "name": "Mesosphere",
+      "kind": "organization",
+      "role": "founding organization"
+    },
+    {
+      "name": "Red Hat",
+      "kind": "organization",
+      "role": "founding organization"
+    },
+    {
+      "name": "Switch SUPERNAP",
+      "kind": "organization",
+      "role": "founding organization"
+    },
+    {
+      "name": "Twitter",
+      "kind": "organization",
+      "role": "founding organization"
+    },
+    {
+      "name": "Univa",
+      "kind": "organization",
+      "role": "founding organization"
+    },
+    {
+      "name": "VMware",
+      "kind": "organization",
+      "role": "founding organization"
+    },
+    {
+      "name": "Weaveworks",
+      "kind": "organization",
+      "role": "founding organization"
+    }
+  ],
+  "founders_source": "https://www.cncf.io/announcements/2015/06/21/new-cloud-native-computing-foundation-to-drive-alignment-among-container-technologies/",
+  "founded_year_source": "https://www.cncf.io/announcements/2015/06/21/new-cloud-native-computing-foundation-to-drive-alignment-among-container-technologies/",
   "profile_url": "https://databaseradar.com/companies/cloud-native-computing-foundation/"
 }

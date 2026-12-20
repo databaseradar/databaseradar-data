@@ -55,8 +55,12 @@
   "sources": [
     "https://materialize.com/press-releases/materialize-funding-reaches-over-100m-as-demand-for-streaming-data-rises/",
     "https://www.prnewswire.com/news-releases/materialize-raises-40-million-to-simplify-streaming-data-with-sql-and-speed-up-real-time-analytics-301180777.html",
-    "https://venturebeat.com/2021/09/30/streaming-database-platform-provider-materialize-lands-60m"
+    "https://venturebeat.com/2021/09/30/streaming-database-platform-provider-materialize-lands-60m",
+    "https://materialize.com/about/"
   ],
   "last_verified": "2026-12-03",
+  "founded_year_source": "https://materialize.com/about/",
+  "founded_year_note": "Founded in January 2019 by Arjun Narayan and Frank McSherry.",
+  "founders_source": "https://materialize.com/about/",
   "profile_url": "https://databaseradar.com/companies/materialize-inc/"
 }

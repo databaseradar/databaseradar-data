@@ -46,5 +46,31 @@
     "https://en.wikipedia.org/wiki/Teradata"
   ],
   "last_verified": "2026-12-03",
+  "founders": [
+    {
+      "name": "Jack E. Shemer"
+    },
+    {
+      "name": "Philip M. Neches"
+    },
+    {
+      "name": "Walter E. Muir"
+    },
+    {
+      "name": "Jerold R. Modes"
+    },
+    {
+      "name": "William P. Worth"
+    },
+    {
+      "name": "Carroll Reed"
+    },
+    {
+      "name": "David Hartke"
+    }
+  ],
+  "founders_source": "https://en.wikipedia.org/wiki/Teradata",
+  "founded_year_source": "https://en.wikipedia.org/wiki/Teradata",
+  "founded_year_note": "Incorporated in 1979 in Brentwood, California.",
   "profile_url": "https://databaseradar.com/companies/teradata/"
 }

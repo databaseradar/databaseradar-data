@@ -86,8 +86,25 @@
     "https://aerospike.com/bio/don-dama",
     "https://itbrief.news/story/aerospike-names-don-dama-as-chief-executive-officer",
     "https://dataconomy.com/2014/06/25/aerospike-gain-20-million-funding-plan-expand-new-markets/",
-    "https://en.wikipedia.org/wiki/Aerospike_(company)"
+    "https://en.wikipedia.org/wiki/Aerospike_(company)",
+    "https://en.wikipedia.org/wiki/Aerospike_(database)"
   ],
   "last_verified": "2026-12-03",
+  "founded_year_source": "https://en.wikipedia.org/wiki/Aerospike_(company)",
+  "founders_source": "https://en.wikipedia.org/wiki/Aerospike_(company)",
+  "origin": [
+    {
+      "year": 2009,
+      "event": "incorporated",
+      "text": "The company is founded as Citrusleaf in Mountain View, California.",
+      "source": "https://en.wikipedia.org/wiki/Aerospike_(company)"
+    },
+    {
+      "year": 2012,
+      "event": "renamed",
+      "text": "Citrusleaf renames the company and its database Aerospike.",
+      "source": "https://en.wikipedia.org/wiki/Aerospike_(database)"
+    }
+  ],
   "profile_url": "https://databaseradar.com/companies/aerospike/"
 }

@@ -8,7 +8,7 @@
     "region": null,
     "country": "IL"
   },
-  "founded_year": null,
+  "founded_year": 2009,
   "project_origin_year": 2008,
   "founders": [
     {
@@ -23,8 +23,20 @@
   "funding_total_usd": null,
   "sources": [
     "https://en.wikipedia.org/wiki/RavenDB",
-    "https://github.com/ravendb/ravendb/blob/v7.2/LICENSE.txt"
+    "https://github.com/ravendb/ravendb/blob/v7.2/LICENSE.txt",
+    "https://finder.startupnationcentral.org/company_page/hibernating-rhinos"
   ],
   "last_verified": "2026-12-11",
+  "founded_year_note": "Founded as Hibernating Rhinos in September 2009, per Start-Up Nation Central; renamed RavenDB Ltd in 2025.",
+  "founded_year_source": "https://finder.startupnationcentral.org/company_page/hibernating-rhinos",
+  "founders_source": "https://en.wikipedia.org/wiki/RavenDB",
+  "origin": [
+    {
+      "year": 2008,
+      "event": "project_start",
+      "text": "Oren Eini starts RavenDB as a project.",
+      "source": "https://en.wikipedia.org/wiki/RavenDB"
+    }
+  ],
   "profile_url": "https://databaseradar.com/companies/ravendb-ltd/"
 }

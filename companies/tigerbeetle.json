@@ -4,9 +4,9 @@
   "org_type": "company",
   "website": "https://tigerbeetle.com",
   "hq": {
-    "city": null,
-    "region": null,
-    "country": null
+    "city": "San Francisco",
+    "region": "CA",
+    "country": "US"
   },
   "founded_year": 2022,
   "project_origin_year": 2020,
@@ -66,7 +66,8 @@
     "https://tigerbeetle.com/blog/2023-01-30-series-seed-announcement/",
     "https://techcrunch.com/2024/07/23/tigerbeetle-is-building-database-software-optimized-for-financial-transactions",
     "https://www.finextra.com/newsarticle/44507/transactions-database-tigerbeetle-raises-24m",
-    "https://tigerbeetle.com/company"
+    "https://tigerbeetle.com/company",
+    "https://www.crunchbase.com/organization/tigerbeetle"
   ],
   "last_verified": "2026-12-03",
   "employees_range": "11-50",
@@ -87,5 +88,6 @@
       "source": "https://tigerbeetle.com/company"
     }
   ],
+  "contact_url": "mailto:hello@tigerbeetle.com",
   "profile_url": "https://databaseradar.com/companies/tigerbeetle/"
 }

@@ -9,8 +9,8 @@
   "license": "Apache-2.0",
   "open_source": true,
   "first_release_year": 2013,
-  "latest_version": "3.7.4",
-  "latest_release_date": null,
+  "latest_version": "3.7.5",
+  "latest_release_date": "2026-12-15",
   "deployment": [
     "self-hosted"
   ],

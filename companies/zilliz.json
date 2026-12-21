@@ -50,9 +50,12 @@
     "https://zilliz.com/about",
     "https://zilliz.com/news/vector-database-company-zilliz-series-b-extension",
     "https://techcrunch.com/2022/08/24/zilliz-the-startup-behind-the-milvus-open-source-vector-database-for-ai-applications-raises-60m-and-relocates-to-sf",
-    "https://zilliz.com/news/milvus-3-0-lake-native-vector-database"
+    "https://zilliz.com/news/milvus-3-0-lake-native-vector-database",
+    "https://www.unite.ai/charles-xie-founder-ceo-of-zilliz-interview-series/"
   ],
   "last_verified": "2026-12-03",
   "founded_year_source": "https://zilliz.com/about",
+  "founders_source": "https://www.unite.ai/charles-xie-founder-ceo-of-zilliz-interview-series/",
+  "contact_url": "https://zilliz.com/contact-sales",
   "profile_url": "https://databaseradar.com/companies/zilliz/"
 }

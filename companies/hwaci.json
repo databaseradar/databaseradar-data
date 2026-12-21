@@ -25,7 +25,8 @@
   "sources": [
     "https://hwaci.com/",
     "https://www.sqlite.org/consortium.html",
-    "https://en.wikipedia.org/wiki/SQLite"
+    "https://en.wikipedia.org/wiki/SQLite",
+    "https://www.hwaci.com/"
   ],
   "last_verified": "2026-12-03",
   "founded_year": 1992,
@@ -39,5 +40,9 @@
       "source": "https://en.wikipedia.org/wiki/SQLite"
     }
   ],
+  "founded_year_source": "https://www.hwaci.com/",
+  "founded_year_note": "Hwaci has provided services since 1992; it is an S corporation owned by Richard Hipp and Ginger Wyrick.",
+  "founders_source": "https://www.hwaci.com/",
+  "contact_url": "mailto:drh@hwaci.com",
   "profile_url": "https://databaseradar.com/companies/hwaci/"
 }

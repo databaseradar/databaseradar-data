@@ -1,0 +1,43 @@
+{
+  "slug": "apache-phoenix",
+  "name": "Apache Phoenix",
+  "aliases": [
+    "Phoenix"
+  ],
+  "company_slug": "apache-software-foundation",
+  "categories": [
+    "bigtable-style"
+  ],
+  "status": "active",
+  "license": "Apache-2.0",
+  "open_source": true,
+  "first_release_year": 2014,
+  "latest_version": "5.3.2",
+  "latest_release_date": "2026-07-04",
+  "deployment": [
+    "self-hosted"
+  ],
+  "wire_compatibility": [
+    "odbc-jdbc-only"
+  ],
+  "query_languages": [
+    "SQL"
+  ],
+  "written_in": [
+    "Java"
+  ],
+  "website": "https://phoenix.apache.org",
+  "github_repo": "https://github.com/apache/phoenix",
+  "docs_url": "https://phoenix.apache.org/docs/single-page/",
+  "alternatives": [
+    "apache-hbase",
+    "cockroachdb",
+    "yugabytedb"
+  ],
+  "sources": [
+    "https://phoenix.apache.org/downloads",
+    "https://apache.rediris.es/phoenix/phoenix-5.3.2/CHANGES.md"
+  ],
+  "last_verified": "2026-12-21",
+  "profile_url": "https://databaseradar.com/databases/apache-phoenix/"
+}

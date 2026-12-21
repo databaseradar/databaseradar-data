@@ -67,8 +67,20 @@
     "https://finsmes.com/?p=197379",
     "https://www.donews.com/news/detail/4/3151963.html",
     "https://segmentfault.com/a/1190000040052160/en",
-    "https://iottechnews.com/news/2022/apr/04/jeff-tao-taos-data-becoming-the-de-facto-standard-iot-big-data-platform/"
+    "https://iottechnews.com/news/2022/apr/04/jeff-tao-taos-data-becoming-the-de-facto-standard-iot-big-data-platform/",
+    "https://tdengine.com/taos-data-completes-47-million-series-b-financing-led-by-matrixpartners-china-followed-by-sequoia-capital-china-ggv-capital-and-index-capital/"
   ],
   "last_verified": "2026-12-07",
+  "founded_year_source": "https://tdengine.com/taos-data-completes-47-million-series-b-financing-led-by-matrixpartners-china-followed-by-sequoia-capital-china-ggv-capital-and-index-capital/",
+  "founders_source": "https://tdengine.com/taos-data-completes-47-million-series-b-financing-led-by-matrixpartners-china-followed-by-sequoia-capital-china-ggv-capital-and-index-capital/",
+  "origin": [
+    {
+      "year": 2019,
+      "event": "open_sourced",
+      "text": "The TDengine community edition is open-sourced (July 2019).",
+      "source": "https://tdengine.com/taos-data-completes-47-million-series-b-financing-led-by-matrixpartners-china-followed-by-sequoia-capital-china-ggv-capital-and-index-capital/"
+    }
+  ],
+  "contact_url": "https://tdengine.com/contact/",
   "profile_url": "https://databaseradar.com/companies/taosdata/"
 }

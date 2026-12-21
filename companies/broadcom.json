@@ -57,5 +57,15 @@
     }
   ],
   "founders_source": "https://en.wikipedia.org/wiki/Broadcom_Corporation",
+  "founded_year_source": "https://en.wikipedia.org/wiki/Broadcom",
+  "founded_year_note": "Broadcom Inc. traces its founding to 1961, when HP Associates was set up as a semiconductor division of Hewlett-Packard; that business later became Avago Technologies (2005).",
+  "origin": [
+    {
+      "year": 2005,
+      "event": "spin_out",
+      "text": "KKR and Silver Lake form Avago Technologies from Agilent's semiconductor group.",
+      "source": "https://en.wikipedia.org/wiki/Broadcom"
+    }
+  ],
   "profile_url": "https://databaseradar.com/companies/broadcom/"
 }

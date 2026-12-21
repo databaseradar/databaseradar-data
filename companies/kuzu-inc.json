@@ -49,5 +49,7 @@
   ],
   "last_verified": "2026-12-11",
   "founders_source": "https://kuzudb.com/",
+  "founded_year_source": "https://cs.uwaterloo.ca/news/waterloo-based-graph-database-start-up-kuzu-acquired-apple",
+  "founded_year_note": "Kùzu began as a research project in Semih Salihoğlu's group at the University of Waterloo; the team launched the company in 2023.",
   "profile_url": "https://databaseradar.com/companies/kuzu-inc/"
 }

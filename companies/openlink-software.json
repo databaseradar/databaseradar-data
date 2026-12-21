@@ -27,9 +27,21 @@
     "https://www.openlinksw.com/company/",
     "https://virtuoso.openlinksw.com/DAV/virtuoso2.openlinksw.com/content/history.html",
     "https://www.openlinksw.com/virtuoso/",
-    "https://www.openlinksw.com/"
+    "https://www.openlinksw.com/",
+    "https://en.wikipedia.org/wiki/Virtuoso_Universal_Server",
+    "https://www.crunchbase.com/organization/openlink-software"
   ],
   "last_verified": "2026-12-07",
   "founded_year_source": "https://www.openlinksw.com/",
+  "origin": [
+    {
+      "year": 1998,
+      "event": "merger",
+      "text": "Virtuoso is born from a merger of OpenLink's data-access middleware and the Kubl RDBMS.",
+      "source": "https://en.wikipedia.org/wiki/Virtuoso_Universal_Server"
+    }
+  ],
+  "founders_source": "https://www.crunchbase.com/organization/openlink-software",
+  "contact_url": "https://www.openlinksw.com/contact/",
   "profile_url": "https://databaseradar.com/companies/openlink-software/"
 }

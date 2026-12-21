@@ -40,5 +40,6 @@
       "source": "https://www.postgresql.org/message-id/54333.194.126.108.9.1173801248.squirrel@mail.skype.net"
     }
   ],
+  "contact_url": "https://github.com/pgbouncer/pgbouncer/issues",
   "profile_url": "https://databaseradar.com/companies/pgbouncer-authors/"
 }

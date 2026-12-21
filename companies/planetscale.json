@@ -86,5 +86,7 @@
   "last_verified": "2026-12-03",
   "founded_year_source": "https://planetscale.com/about",
   "founded_year_note": "Founded in 2018 by the co-creators and maintainers of the Vitess open-source project.",
+  "founders_source": "https://techcrunch.com/2019/05/23/planetscale-vitess/",
+  "contact_url": "https://planetscale.com/contact",
   "profile_url": "https://databaseradar.com/companies/planetscale/"
 }

@@ -4,7 +4,7 @@
   "org_type": "company",
   "website": "https://weaviate.io",
   "hq": {
-    "city": null,
+    "city": "Amsterdam",
     "region": null,
     "country": "NL"
   },
@@ -78,5 +78,6 @@
   "project_origin_year": 2017,
   "founded_year_source": "https://techcrunch.com/2022/02/22/semi-technologies-search-engine-data/",
   "founders_source": "https://techcrunch.com/2022/02/22/semi-technologies-search-engine-data/",
+  "contact_url": "https://weaviate.io/contact",
   "profile_url": "https://databaseradar.com/companies/weaviate/"
 }

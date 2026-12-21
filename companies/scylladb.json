@@ -86,5 +86,6 @@
   ],
   "founded_year_source": "https://www.scylladb.com/company/the-scylla-story/",
   "founded_year_note": "Dor Laor and Avi Kivity started the company in 2012 as Cloudius Systems (OSv); it pivoted to ScyllaDB in 2014 and was later renamed ScyllaDB Inc.",
+  "contact_url": "https://www.scylladb.com/company/contact-us/",
   "profile_url": "https://databaseradar.com/companies/scylladb/"
 }

@@ -4,8 +4,8 @@
   "org_type": "foundation",
   "website": "https://www.linuxfoundation.org",
   "hq": {
-    "city": null,
-    "region": null,
+    "city": "Wilmington",
+    "region": "DE",
     "country": "US"
   },
   "founded_year": 2007,
@@ -54,5 +54,6 @@
       "source": "https://en.wikipedia.org/wiki/Linux_Foundation"
     }
   ],
+  "contact_url": "https://www.linuxfoundation.org/about/contact",
   "profile_url": "https://databaseradar.com/companies/linux-foundation/"
 }

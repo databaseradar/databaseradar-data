@@ -51,10 +51,13 @@
     "https://www.seenews.com/news/bulgarian-sirma-group-arm-ontotext-eyes-us-expansion-after-integral-led-takeover-787012",
     "https://en.wikipedia.org/wiki/Ontotext",
     "https://www.bloorresearch.com/company/ontotext",
-    "https://www.ontotext.com/company/"
+    "https://www.ontotext.com/company/",
+    "https://www.crunchbase.com/organization/ontotext"
   ],
   "last_verified": "2026-12-03",
   "founded_year_source": "https://en.wikipedia.org/wiki/Ontotext",
   "founded_year_note": "Founded in Bulgaria in 2000.",
+  "founders_source": "https://www.crunchbase.com/organization/ontotext",
+  "contact_url": "https://www.ontotext.com/contact/",
   "profile_url": "https://databaseradar.com/companies/ontotext/"
 }

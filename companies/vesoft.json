@@ -68,7 +68,8 @@
     "https://www.prweb.com/releases/nebula-graph-tm-database-secures-10-million-vc-funding-in-new-round-808344183.html",
     "https://www.finsmes.com/2020/06/nebula-graph-raises-8m-in-series-pre-a-funding.html",
     "https://www.caixinglobal.com/2021-07-06/graph-database-startup-vesoft-values-itself-at-1-billion-in-new-funding-round-101736615.html",
-    "https://en.wikipedia.org/wiki/NebulaGraph"
+    "https://en.wikipedia.org/wiki/NebulaGraph",
+    "https://techcrunch.com/2020/06/15/vesoft-china-graph-database-8m-funding/"
   ],
   "last_verified": "2026-12-03",
   "offices": [
@@ -88,5 +89,9 @@
       "source": "https://en.wikipedia.org/wiki/NebulaGraph"
     }
   ],
+  "founded_year_source": "https://techcrunch.com/2020/06/15/vesoft-china-graph-database-8m-funding/",
+  "founded_year_note": "Sherman Ye founded VESoft in Hangzhou in 2018.",
+  "founders_source": "https://techcrunch.com/2020/06/15/vesoft-china-graph-database-8m-funding/",
+  "contact_url": "https://nebula-graph.io/contact",
   "profile_url": "https://databaseradar.com/companies/vesoft/"
 }

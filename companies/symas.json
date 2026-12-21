@@ -33,8 +33,21 @@
   "sources": [
     "https://www.symas.com/about-symas",
     "https://www.symas.com/lmdb",
-    "https://www.symas.com/symas-lmdb-tech-info"
+    "https://www.symas.com/symas-lmdb-tech-info",
+    "https://en.wikipedia.org/wiki/Lightning_Memory-Mapped_Database"
   ],
   "last_verified": "2026-12-07",
+  "origin": [
+    {
+      "year": 2011,
+      "event": "first_release",
+      "text": "Howard Chu's LMDB first appears in the OpenLDAP source repository (June 2011).",
+      "source": "https://en.wikipedia.org/wiki/Lightning_Memory-Mapped_Database"
+    }
+  ],
+  "founded_year_source": "https://www.symas.com/about-symas",
+  "founded_year_note": "Founded in 1999 as a Delaware C corporation; Howard Chu joined within weeks and is counted as a founder. Symas is a virtual company with a mailing address in Grand Junction, Colorado.",
+  "founders_source": "https://www.symas.com/about-symas",
+  "contact_url": "https://www.symas.com/contact.php",
   "profile_url": "https://databaseradar.com/companies/symas/"
 }

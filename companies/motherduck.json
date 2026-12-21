@@ -17,6 +17,19 @@
     {
       "name": "Ryan Boyd",
       "role": "Co-founder"
+    },
+    {
+      "name": "Valentino (Tino) Tereshko",
+      "role": "Co-founder"
+    },
+    {
+      "name": "Leila Horejsi",
+      "role": "Co-founder"
+    },
+    {
+      "name": "DuckLabs",
+      "kind": "organization",
+      "role": "co-founding partner, per MotherDuck"
     }
   ],
   "ownership": "private",
@@ -66,10 +79,13 @@
     "https://techcrunch.com/2022/11/15/motherduck-secures-investment-from-andreessen-horowitz-to-commercialize-duckdb",
     "https://en.wikipedia.org/wiki/MotherDuck",
     "https://motherduck.com/pricing/",
-    "https://motherduck.com/about-us/"
+    "https://motherduck.com/about-us/",
+    "https://www.crunchbase.com/organization/motherduck"
   ],
   "last_verified": "2026-12-11",
   "founded_year_source": "https://motherduck.com/about-us/",
   "founded_year_note": "The team first met in Seattle the week of June 20, 2022, to decide what to build.",
+  "founders_source": "https://www.crunchbase.com/organization/motherduck",
+  "contact_url": "https://motherduck.com/contact-us/",
   "profile_url": "https://databaseradar.com/companies/motherduck/"
 }

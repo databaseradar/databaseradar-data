@@ -35,9 +35,13 @@
   "sources": [
     "https://victoriametrics.com/about-us/",
     "https://www.theregister.com/2023/12/11/victoriametrics_interview/",
-    "https://tech.eu/2024/05/03/how-victoriametrics-open-source-approach-led-to-mass-industry-adoption/"
+    "https://tech.eu/2024/05/03/how-victoriametrics-open-source-approach-led-to-mass-industry-adoption/",
+    "https://www.theregister.com/security/2023/12/11/victoriametrics-co-founder-on-open-source-and-funding/1419568"
   ],
   "last_verified": "2026-12-03",
   "founders_source": "https://victoriametrics.com/about-us/",
+  "founded_year_source": "https://www.theregister.com/security/2023/12/11/victoriametrics-co-founder-on-open-source-and-funding/1419568",
+  "founded_year_note": "Founded in Kyiv, Ukraine, in 2018; now headquartered in San Francisco.",
+  "contact_url": "https://victoriametrics.com/contact-us/",
   "profile_url": "https://databaseradar.com/companies/victoriametrics/"
 }

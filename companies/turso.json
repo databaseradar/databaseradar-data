@@ -58,9 +58,13 @@
     "https://siliconangle.com/2026/10/02/database-startup-supabase-raises-150m-acquires-turso/",
     "https://prnewswire.com/news-releases/chiselstrike-raises-7-million-in-seed-funding-to-advance-open-source-backend-development-platform-301593869.html",
     "https://turso.tech/blog/announcing-chiselstrike-turso-164472456b29",
-    "https://turso.tech/about-us"
+    "https://turso.tech/about-us",
+    "https://en.wikipedia.org/wiki/Glauber_Costa"
   ],
   "last_verified": "2026-12-03",
-  "founders_source": "https://turso.tech/about-us",
+  "founders_source": "https://en.wikipedia.org/wiki/Glauber_Costa",
+  "founded_year_source": "https://en.wikipedia.org/wiki/Glauber_Costa",
+  "founded_year_note": "Founded in 2021 as ChiselStrike by Glauber Costa and Pekka Enberg.",
+  "contact_url": "https://turso.tech/contact",
   "profile_url": "https://databaseradar.com/companies/turso/"
 }

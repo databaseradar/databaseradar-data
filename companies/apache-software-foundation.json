@@ -4,8 +4,8 @@
   "org_type": "foundation",
   "website": "https://www.apache.org",
   "hq": {
-    "city": null,
-    "region": null,
+    "city": "Wilmington",
+    "region": "DE",
     "country": "US"
   },
   "founded_year": 1999,
@@ -25,14 +25,15 @@
     "apache-pulsar",
     "apache-zookeeper",
     "apache-doris",
-    "apache-hudi"
+    "apache-hudi",
+    "apache-phoenix"
   ],
   "sources": [
     "https://www.apache.org/foundation/",
     "https://www.apache.org/foundation/how-it-works/",
     "https://en.wikipedia.org/wiki/Apache_Software_Foundation"
   ],
-  "last_verified": "2026-12-03",
+  "last_verified": "2026-12-21",
   "founders": [
     {
       "name": "Brian Behlendorf",
@@ -126,5 +127,6 @@
   "founders_source": "https://en.wikipedia.org/wiki/Apache_Software_Foundation",
   "founded_year_source": "https://en.wikipedia.org/wiki/Apache_Software_Foundation",
   "founded_year_note": "Incorporated on March 25, 1999, by members of the Apache Group.",
+  "contact_url": "https://www.apache.org/foundation/contact",
   "profile_url": "https://databaseradar.com/companies/apache-software-foundation/"
 }

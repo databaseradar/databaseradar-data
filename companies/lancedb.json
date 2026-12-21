@@ -87,10 +87,13 @@
     "https://siliconangle.com/?p=854396",
     "https://wkzo.com/?p=808297",
     "https://techcrunch.com/2024/05/15/lancedb-which-counts-midjourney-as-a-customer-is-building-databases-for-multimodal-ai",
-    "https://www.ycombinator.com/companies/lancedb"
+    "https://www.ycombinator.com/companies/lancedb",
+    "https://www.crunchbase.com/organization/lancedb"
   ],
   "last_verified": "2026-12-03",
   "founded_year_source": "https://www.ycombinator.com/companies/lancedb",
   "founded_year_note": "Founded in San Francisco in 2022; Y Combinator Winter 2022 batch.",
+  "founders_source": "https://www.crunchbase.com/organization/lancedb",
+  "contact_url": "https://www.lancedb.com/contact",
   "profile_url": "https://databaseradar.com/companies/lancedb/"
 }

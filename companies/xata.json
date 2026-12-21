@@ -4,11 +4,11 @@
   "org_type": "company",
   "website": "https://xata.io",
   "hq": {
-    "city": "Berlin",
-    "region": null,
-    "country": "DE"
+    "city": "San Francisco",
+    "region": "CA",
+    "country": "US"
   },
-  "founded_year": 2021,
+  "founded_year": 2020,
   "founders": [
     {
       "name": "Monica Sarbu",
@@ -63,8 +63,20 @@
     "https://dealroom.co/news/170903-clickhouse-buys-xata-to-pull-ai-data-workloads-onto-one-platform/",
     "https://itbrief.com.au/story/clickhouse-expands-with-xata-deal-into-postgres-ai",
     "https://xata.io/blog/hello-world",
-    "https://xata.io/blog/xata-series-a-announcement"
+    "https://xata.io/blog/xata-series-a-announcement",
+    "https://yespress.io/xata-io"
   ],
   "last_verified": "2026-12-11",
+  "founded_year_source": "https://yespress.io/xata-io",
+  "founded_year_note": "YesPress lists Xata as founded in 2020 by Monica Sarbu; TechCrunch covered its launch in September 2021.",
+  "origin": [
+    {
+      "year": 2020,
+      "event": "idea",
+      "text": "The idea for Xata forms while the team works on a non-profit project during the COVID-19 pandemic.",
+      "source": "https://xata.io/blog/xata-series-a-announcement"
+    }
+  ],
+  "contact_url": "https://xata.io/contact-support",
   "profile_url": "https://databaseradar.com/companies/xata/"
 }

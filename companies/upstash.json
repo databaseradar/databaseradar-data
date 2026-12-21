@@ -4,7 +4,7 @@
   "org_type": "company",
   "website": "https://upstash.com",
   "hq": {
-    "city": null,
+    "city": "San Jose",
     "region": "CA",
     "country": "US"
   },
@@ -12,7 +12,15 @@
   "founders": [
     {
       "name": "Enes Akar",
-      "role": "Founder & CEO"
+      "role": "Co-founder & CEO"
+    },
+    {
+      "name": "Mehmet Dogan",
+      "role": "Co-founder & CTO"
+    },
+    {
+      "name": "Bilal Yasar",
+      "role": "Co-founder"
     }
   ],
   "ownership": "private",
@@ -51,8 +59,13 @@
     "https://techcrunch.com/2022/03/17/upstash-snags-1-9m-seed-to-build-serverless-data-platform-for-redis-and-kafka",
     "https://webrazzi.com/2024/02/09/upstash-andreessen-horowitz-liderliginde-10-milyon-dolar-yatirim-aldi/",
     "https://upstash.com/blog/workflow-kafka",
-    "https://upstash.com/docs/search/overall/getstarted"
+    "https://upstash.com/docs/search/overall/getstarted",
+    "https://yespress.io/upstash"
   ],
   "last_verified": "2026-12-07",
+  "founded_year_source": "https://yespress.io/upstash",
+  "founded_year_note": "Founded in San Jose, California, in 2020 by former Hazelcast engineers.",
+  "founders_source": "https://yespress.io/upstash",
+  "contact_url": "https://upstash.com/contact",
   "profile_url": "https://databaseradar.com/companies/upstash/"
 }

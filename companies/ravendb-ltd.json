@@ -4,7 +4,7 @@
   "org_type": "company",
   "website": "https://ravendb.net",
   "hq": {
-    "city": null,
+    "city": "Hadera",
     "region": null,
     "country": "IL"
   },
@@ -38,5 +38,6 @@
       "source": "https://en.wikipedia.org/wiki/RavenDB"
     }
   ],
+  "contact_url": "https://ravendb.net/contact",
   "profile_url": "https://databaseradar.com/companies/ravendb-ltd/"
 }

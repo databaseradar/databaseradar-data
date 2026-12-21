@@ -2,7 +2,7 @@ slug,name,org_type,ownership,ticker,parent_company_slug,founded_year,hq_city,hq_
 aerospike,"Aerospike, Inc.",company,private,,,2009,Mountain View,US,161000000,aerospike,https://aerospike.com,2026-12-03,https://databaseradar.com/companies/aerospike/
 algolia,Algolia,company,private,,,2012,San Francisco,US,315000000,algolia,https://www.algolia.com,2026-12-03,https://databaseradar.com/companies/algolia/
 amazon-web-services,Amazon Web Services,cloud-provider,subsidiary,,,2006,Seattle,US,,amazon-dynamodb|amazon-redshift|amazon-aurora|amazon-neptune|amazon-aurora-dsql|amazon-documentdb|amazon-elasticache|amazon-keyspaces|amazon-timestream,https://aws.amazon.com,2026-12-03,https://databaseradar.com/companies/amazon-web-services/
-apache-software-foundation,The Apache Software Foundation,foundation,non-profit,,,1999,,US,,apache-cassandra|apache-hive|apache-iceberg|apache-kafka|apache-solr|apache-spark-sql|apache-hbase|apache-impala|apache-couchdb|apache-druid|apache-pinot|apache-pulsar|apache-zookeeper|apache-doris|apache-hudi,https://www.apache.org,2026-12-03,https://databaseradar.com/companies/apache-software-foundation/
+apache-software-foundation,The Apache Software Foundation,foundation,non-profit,,,1999,Wilmington,US,,apache-cassandra|apache-hive|apache-iceberg|apache-kafka|apache-solr|apache-spark-sql|apache-hbase|apache-impala|apache-couchdb|apache-druid|apache-pinot|apache-pulsar|apache-zookeeper|apache-doris|apache-hudi|apache-phoenix,https://www.apache.org,2026-12-21,https://databaseradar.com/companies/apache-software-foundation/
 apple,Apple Inc.,company,public,NASDAQ:AAPL,,1976,Cupertino,US,,foundationdb,https://www.apple.com,2026-12-11,https://databaseradar.com/companies/apple/
 arangodb,Arango (ArangoDB Inc.),company,private,,,2014,San Francisco,US,47000000,arangodb,https://arango.ai,2026-12-03,https://databaseradar.com/companies/arangodb/
 broadcom,Broadcom Inc.,company,public,NASDAQ:AVGO,,1961,Palo Alto,US,,greenplum,https://www.broadcom.com,2026-12-03,https://databaseradar.com/companies/broadcom/
@@ -31,7 +31,7 @@ istari-digital,"Istari Digital, Inc.",company,private,,,2022,Arlington,US,,dgrap
 kuzu-inc,Kùzu Inc.,company,acquired,,apple,2023,Waterloo,CA,,kuzu,https://kuzudb.github.io/docs,2026-12-11,https://databaseradar.com/companies/kuzu-inc/
 kx,KX,company,acquired,,,1993,New York,US,,kdb,https://kx.com,2026-12-03,https://databaseradar.com/companies/kx/
 lancedb,LanceDB,company,private,,,2022,San Francisco,US,98500000,lancedb,https://lancedb.com,2026-12-03,https://databaseradar.com/companies/lancedb/
-linux-foundation,The Linux Foundation,foundation,non-profit,,,2007,,US,,valkey|delta-lake|starrocks|janusgraph,https://www.linuxfoundation.org,2026-12-03,https://databaseradar.com/companies/linux-foundation/
+linux-foundation,The Linux Foundation,foundation,non-profit,,,2007,Wilmington,US,,valkey|delta-lake|starrocks|janusgraph,https://www.linuxfoundation.org,2026-12-03,https://databaseradar.com/companies/linux-foundation/
 mariadb-plc,MariaDB plc,company,acquired,,,2010,Redwood City,US,,mariadb,https://mariadb.com,2026-12-03,https://databaseradar.com/companies/mariadb-plc/
 materialize-inc,"Materialize, Inc.",company,private,,,2019,New York,US,100000000,materialize,https://materialize.com,2026-12-03,https://databaseradar.com/companies/materialize-inc/
 meilisearch,Meilisearch,company,private,,,2018,Paris,FR,22000000,meilisearch,https://www.meilisearch.com,2026-12-03,https://databaseradar.com/companies/meilisearch/
@@ -58,7 +58,7 @@ presto-foundation,Presto Foundation,foundation,non-profit,,linux-foundation,2019
 progress-software,Progress Software Corporation,company,public,NASDAQ:PRGS,,1981,Burlington,US,,marklogic,https://www.progress.com,2026-12-03,https://databaseradar.com/companies/progress-software/
 qdrant,Qdrant,company,private,,,2021,Berlin,DE,85500000,qdrant,https://qdrant.tech,2026-12-03,https://databaseradar.com/companies/qdrant/
 questdb,QuestDB,company,private,,,2019,London,GB,14300000,questdb,https://questdb.com,2026-12-03,https://databaseradar.com/companies/questdb/
-ravendb-ltd,RavenDB Ltd,company,private,,,2009,,IL,,ravendb,https://ravendb.net,2026-12-11,https://databaseradar.com/companies/ravendb-ltd/
+ravendb-ltd,RavenDB Ltd,company,private,,,2009,Hadera,IL,,ravendb,https://ravendb.net,2026-12-11,https://databaseradar.com/companies/ravendb-ltd/
 redis-ltd,Redis Ltd.,company,private,,,2011,San Francisco,US,347000000,redis,https://redis.io,2026-12-03,https://databaseradar.com/companies/redis-ltd/
 redpanda-data,"Redpanda Data, Inc.",company,private,,,2019,San Francisco,US,265500000,redpanda,https://www.redpanda.com,2026-12-07,https://databaseradar.com/companies/redpanda-data/
 risingwave-labs,RisingWave Labs,company,private,,,2021,San Francisco,US,36000000,risingwave,https://risingwave.com,2026-12-03,https://databaseradar.com/companies/risingwave-labs/
@@ -74,17 +74,17 @@ symas,Symas Corporation,company,private,,,1999,Grand Junction,US,,lmdb,https://w
 taosdata,TAOS Data,company,private,,,2017,Beijing,CN,70000000,tdengine,https://tdengine.com,2026-12-07,https://databaseradar.com/companies/taosdata/
 teradata,Teradata Corporation,company,public,NYSE:TDC,,1979,San Diego,US,,teradata,https://www.teradata.com,2026-12-03,https://databaseradar.com/companies/teradata/
 tiger-data,Tiger Data,company,private,,,2015,New York,US,180000000,timescaledb,https://www.tigerdata.com,2026-12-03,https://databaseradar.com/companies/tiger-data/
-tigerbeetle,"TigerBeetle, Inc.",company,private,,,2022,,,30400000,tigerbeetle,https://tigerbeetle.com,2026-12-03,https://databaseradar.com/companies/tigerbeetle/
+tigerbeetle,"TigerBeetle, Inc.",company,private,,,2022,San Francisco,US,30400000,tigerbeetle,https://tigerbeetle.com,2026-12-03,https://databaseradar.com/companies/tigerbeetle/
 tigergraph-inc,"TigerGraph, Inc.",company,private,,,2012,Redwood City,US,170000000,tigergraph,https://www.tigergraph.com,2026-12-11,https://databaseradar.com/companies/tigergraph-inc/
 trino-software-foundation,Trino Software Foundation,foundation,non-profit,,,2019,,US,,trino,https://trino.io,2026-12-03,https://databaseradar.com/companies/trino-software-foundation/
 turbopuffer,turbopuffer,company,private,,,2023,Ottawa,CA,,turbopuffer,https://turbopuffer.com,2026-12-03,https://databaseradar.com/companies/turbopuffer/
 turso,Turso,company,private,,,2021,San Francisco,US,7000000,turso|libsql,https://turso.tech,2026-12-03,https://databaseradar.com/companies/turso/
 typesense-inc,"Typesense, Inc.",company,private,,,2016,Houston,US,,typesense,https://typesense.org,2026-12-11,https://databaseradar.com/companies/typesense-inc/
-upstash,Upstash,company,private,,,2020,,US,11900000,upstash-redis|upstash-vector|upstash-kafka,https://upstash.com,2026-12-07,https://databaseradar.com/companies/upstash/
+upstash,Upstash,company,private,,,2020,San Jose,US,11900000,upstash-redis|upstash-vector|upstash-kafka,https://upstash.com,2026-12-07,https://databaseradar.com/companies/upstash/
 vesoft,Vesoft Inc.,company,private,,,2018,Cupertino,US,,nebulagraph,https://www.nebula-graph.io,2026-12-03,https://databaseradar.com/companies/vesoft/
 vespa-ai,Vespa.ai AS,company,private,,,2023,Trondheim,NO,31000000,vespa,https://vespa.ai/,2026-12-07,https://databaseradar.com/companies/vespa-ai/
 victoriametrics,VictoriaMetrics,company,private,,,2018,San Francisco,US,,victoriametrics,https://victoriametrics.com,2026-12-03,https://databaseradar.com/companies/victoriametrics/
-weaviate,Weaviate B.V.,company,private,,,2019,,NL,67700000,weaviate,https://weaviate.io,2026-12-03,https://databaseradar.com/companies/weaviate/
-xata,Xata,company,acquired,,clickhouse-inc,2021,Berlin,DE,35000000,xata,https://xata.io,2026-12-11,https://databaseradar.com/companies/xata/
+weaviate,Weaviate B.V.,company,private,,,2019,Amsterdam,NL,67700000,weaviate,https://weaviate.io,2026-12-03,https://databaseradar.com/companies/weaviate/
+xata,Xata,company,acquired,,clickhouse-inc,2020,San Francisco,US,35000000,xata,https://xata.io,2026-12-11,https://databaseradar.com/companies/xata/
 yugabyte,"Yugabyte, Inc.",company,private,,,2016,Sunnyvale,US,290000000,yugabytedb,https://www.yugabyte.com,2026-12-03,https://databaseradar.com/companies/yugabyte/
 zilliz,"Zilliz, Inc.",company,private,,,2017,Redwood City,US,113000000,milvus,https://zilliz.com,2026-12-03,https://databaseradar.com/companies/zilliz/

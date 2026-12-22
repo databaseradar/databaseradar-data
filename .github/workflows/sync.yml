@@ -20,6 +20,26 @@ jobs:
           git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
             commit --author="Mehmet <166406477+mehmetakar17@users.noreply.github.com>" -m "Sync from databaseradar.com ($(date -u +%F))" -m "Co-authored-by: Mehmet <166406477+mehmetakar17@users.noreply.github.com>"
           git push
+      # Publish a GitHub release for each changed snapshot, so Zenodo can archive it.
+      - name: Create GitHub release
+        if: steps.commit.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="v$(date -u +%Y.%m.%d)"
+          if gh release view "$TAG" >/dev/null 2>&1; then TAG="$TAG.$(date -u +%H%M%S)"; fi
+          gh release create "$TAG" --target "$GITHUB_SHA" --title "$TAG snapshot" \
+            --notes "Daily snapshot from databaseradar.com, generated $(date -u +%F). Licensed CC BY 4.0."
+      # Mirror to Zenodo as a new version of the concept record. Runs only when the
+      # repo has ZENODO_TOKEN and ZENODO_DEPOSITION_ID secrets; fails if one is missing.
+      - name: Push new version to Zenodo
+        if: steps.commit.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
+        env:
+          ZENODO_TOKEN: ${{ secrets.ZENODO_TOKEN }}
+          ZENODO_DEPOSITION_ID: ${{ secrets.ZENODO_DEPOSITION_ID }}
+        run: |
+          if [ -z "$ZENODO_TOKEN" ] || [ -z "$ZENODO_DEPOSITION_ID" ]; then echo "::error::ZENODO_TOKEN or ZENODO_DEPOSITION_ID secret is missing; Zenodo not updated."; exit 1; fi
+          python3 scripts/zenodo.py
       # Mirror to Kaggle. Runs only when the repo has the KAGGLE_API_TOKEN secret
       # (Settings > Secrets and variables > Actions). Creates the dataset on the first run.
       - name: Push new version to Kaggle
@@ -27,7 +47,7 @@ jobs:
         env:
           KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
         run: |
-          if [ -z "$KAGGLE_API_TOKEN" ]; then echo "KAGGLE_API_TOKEN not set; skipping."; exit 0; fi
+          if [ -z "$KAGGLE_API_TOKEN" ]; then echo "::error::KAGGLE_API_TOKEN secret is missing; Kaggle mirror not updated."; exit 1; fi
           pip install --quiet "kaggle>=1.8.0"
           mkdir -p /tmp/kaggle
           cp -r databases companies databases.csv companies.csv taxonomy.json README.md LICENSE CITATION.cff kaggle/dataset-metadata.json /tmp/kaggle/
@@ -48,7 +68,7 @@ jobs:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
           HF_REPO: mehmetakar/databaseradar-open-data
         run: |
-          if [ -z "$HF_TOKEN" ]; then echo "HF_TOKEN not set; skipping."; exit 0; fi
+          if [ -z "$HF_TOKEN" ]; then echo "::error::HF_TOKEN secret is missing; Hugging Face mirror not updated."; exit 1; fi
           pip install --quiet huggingface_hub
           mkdir -p /tmp/hf
           cp -r databases companies databases.csv companies.csv taxonomy.json LICENSE CITATION.cff /tmp/hf/

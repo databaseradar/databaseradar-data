@@ -20,7 +20,8 @@ jobs:
           git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
             commit --author="Mehmet <166406477+mehmetakar17@users.noreply.github.com>" -m "Sync from databaseradar.com ($(date -u +%F))" -m "Co-authored-by: Mehmet <166406477+mehmetakar17@users.noreply.github.com>"
           git push
-      # Publish a GitHub release for each changed snapshot, so Zenodo can archive it.
+      # Publish a GitHub release for each changed snapshot. The Zenodo-GitHub integration
+      # archives each published release as a new version of the DOI record.
       - name: Create GitHub release
         if: steps.commit.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
         env:
@@ -30,16 +31,6 @@ jobs:
           if gh release view "$TAG" >/dev/null 2>&1; then TAG="$TAG.$(date -u +%H%M%S)"; fi
           gh release create "$TAG" --target "$GITHUB_SHA" --title "$TAG snapshot" \
             --notes "Daily snapshot from databaseradar.com, generated $(date -u +%F). Licensed CC BY 4.0."
-      # Mirror to Zenodo as a new version of the concept record. Runs only when the
-      # repo has ZENODO_TOKEN and ZENODO_DEPOSITION_ID secrets; fails if one is missing.
-      - name: Push new version to Zenodo
-        if: steps.commit.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
-        env:
-          ZENODO_TOKEN: ${{ secrets.ZENODO_TOKEN }}
-          ZENODO_DEPOSITION_ID: ${{ secrets.ZENODO_DEPOSITION_ID }}
-        run: |
-          if [ -z "$ZENODO_TOKEN" ] || [ -z "$ZENODO_DEPOSITION_ID" ]; then echo "::error::ZENODO_TOKEN or ZENODO_DEPOSITION_ID secret is missing; Zenodo not updated."; exit 1; fi
-          python3 scripts/zenodo.py
       # Mirror to Kaggle. Runs only when the repo has the KAGGLE_API_TOKEN secret
       # (Settings > Secrets and variables > Actions). Creates the dataset on the first run.
       - name: Push new version to Kaggle

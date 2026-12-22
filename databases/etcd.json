@@ -10,7 +10,7 @@
   "open_source": true,
   "first_release_year": 2013,
   "latest_version": "3.7.5",
-  "latest_release_date": "2026-12-15",
+  "latest_release_date": "2026-12-16",
   "deployment": [
     "self-hosted"
   ],
@@ -39,7 +39,7 @@
     "https://www.cncf.io/announcements/2020/11/24/cloud-native-computing-foundation-announces-etcd-graduation/",
     "https://en.wikipedia.org/wiki/Etcd"
   ],
-  "last_verified": "2026-12-03",
+  "last_verified": "2026-12-22",
   "free_access": {
     "model": "fully-free-open-source",
     "limits_summary": "Not applicable (Apache License 2.0 open-source project).",

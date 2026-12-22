@@ -11,8 +11,8 @@
   "license_notes": "Core single-node and cluster versions are Apache-2.0. Enterprise features and binaries are proprietary. The project maintains long-term-support release lines with at least 12 months of fixes.",
   "open_source": true,
   "first_release_year": 2018,
-  "latest_version": "1.157.0",
-  "latest_release_date": "2026-11-23",
+  "latest_version": "1.158.0",
+  "latest_release_date": "2026-12-04",
   "deployment": [
     "self-hosted",
     "managed"
@@ -46,7 +46,7 @@
     "https://raw.githubusercontent.com/VictoriaMetrics/VictoriaMetrics/master/LICENSE",
     "https://db-engines.com/en/system/VictoriaMetrics"
   ],
-  "last_verified": "2026-12-03",
+  "last_verified": "2026-12-22",
   "free_access": {
     "model": "fully-free-open-source",
     "limits_summary": "Not applicable (product listed under Open Source with a GitHub link).",

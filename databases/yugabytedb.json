@@ -14,8 +14,8 @@
   "license_notes": "The core database is Apache-2.0. The YugabyteDB Anywhere management platform is under the Polyform Free Trial License 1.0.0 and requires a commercial license for production. Releases follow LTS and STS tracks.",
   "open_source": true,
   "first_release_year": 2018,
-  "latest_version": "2026.1.3.2",
-  "latest_release_date": "2026-12-01",
+  "latest_version": "2026.1.3.3",
+  "latest_release_date": "2026-12-16",
   "deployment": [
     "self-hosted",
     "managed"
@@ -49,6 +49,7 @@
     "oceanbase"
   ],
   "sources": [
+    "https://github.com/yugabyte/yugabyte-db/releases",
     "https://docs.yugabyte.com/stable/releases/ybdb-releases/",
     "https://docs.yugabyte.com/stable/releases/ybdb-releases/v2026.1/",
     "https://docs.yugabyte.com/stable/releases/ybdb-releases/v2025.2/",
@@ -58,7 +59,7 @@
     "https://en.wikipedia.org/wiki/YugabyteDB",
     "https://yourstory.com/2022/10/from-building-distributed-system-meta-netflix-yugabyte/amp"
   ],
-  "last_verified": "2026-12-03",
+  "last_verified": "2026-12-22",
   "tags": [
     "geo-distributed"
   ],

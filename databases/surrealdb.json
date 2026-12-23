@@ -20,8 +20,8 @@
   "license_notes": "The database engine is under the Business Source License 1.1, which allows use except as a Database Service offered to third parties; each version converts to Apache 2.0 on its change date (2030-01-01 for the 3.0 code). SDKs and tools are Apache 2.0 or MIT. Distributed storage (SurrealDS) is available in SurrealDB Cloud and the self-hosted Enterprise Edition.",
   "open_source": false,
   "first_release_year": 2022,
-  "latest_version": "4.0.2",
-  "latest_release_date": "2026-12-02",
+  "latest_version": "4.1.2",
+  "latest_release_date": "2026-12-18",
   "deployment": [
     "self-hosted",
     "managed",
@@ -61,7 +61,7 @@
     "https://surrealdb.com/blog/announcing-surrealdb-1-0.md",
     "https://techcrunch.com/2023/01/04/surrealdb-raises-6m-startup-funding-database-as-a-service"
   ],
-  "last_verified": "2026-12-11",
+  "last_verified": "2026-12-22",
   "radar_ring": "trial",
   "radar_updated": "2026-12-13",
   "profile_url": "https://databaseradar.com/databases/surrealdb/"

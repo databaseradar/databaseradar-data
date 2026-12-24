@@ -31,6 +31,15 @@ jobs:
           if gh release view "$TAG" >/dev/null 2>&1; then TAG="$TAG.$(date -u +%H%M%S)"; fi
           gh release create "$TAG" --target "$GITHUB_SHA" --title "$TAG snapshot" \
             --notes "Daily snapshot from databaseradar.com, generated $(date -u +%F). Licensed CC BY 4.0."
+      # Check that the Wikidata dataset item still matches the Zenodo DOI. Needs the
+      # WIKIDATA_BOT_USERNAME and WIKIDATA_BOT_PASSWORD secrets (a bot password for the
+      # account that owns the items). Read-only: it fails the run on a mismatch.
+      - name: Check Wikidata
+        if: steps.commit.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
+        env:
+          WIKIDATA_BOT_USERNAME: ${{ secrets.WIKIDATA_BOT_USERNAME }}
+          WIKIDATA_BOT_PASSWORD: ${{ secrets.WIKIDATA_BOT_PASSWORD }}
+        run: python3 scripts/wikidata.py
       # Mirror to Kaggle. Runs only when the repo has the KAGGLE_API_TOKEN secret
       # (Settings > Secrets and variables > Actions). Creates the dataset on the first run.
       - name: Push new version to Kaggle

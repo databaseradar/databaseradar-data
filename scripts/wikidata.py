@@ -1,12 +1,11 @@
 #!/usr/bin/env python3
 """Check that the DatabaseRadar Wikidata items still point at the Zenodo record.
 
-Logs in with a bot password (WIKIDATA_BOT_USERNAME, WIKIDATA_BOT_PASSWORD), checks the
-DOI and Zenodo ID on the dataset item against CITATION.cff, then records the current
-release (P348, version) and the sync date (P5017, last update) on the item. Values
-that are already current are left alone.
+Logs in with a bot password (WIKIDATA_BOT_USERNAME, WIKIDATA_BOT_PASSWORD) and reads
+the dataset item. It fails if the login fails or if the DOI or Zenodo ID on Wikidata
+differs from the Zenodo record in CITATION.cff. It does not edit anything.
 """
-import datetime, http.cookiejar, json, os, re, sys, urllib.parse, urllib.request
+import http.cookiejar, json, os, re, sys, urllib.parse, urllib.request
 
 API = "https://www.wikidata.org/w/api.php"
 ITEM = "Q142542864"           # DatabaseRadar open data
@@ -36,28 +35,6 @@ def login():
     if res.get("login", {}).get("result") != "Success":
         sys.exit(f"::error::Wikidata login failed: {res.get('login', {}).get('reason', res)}")
 
-def csrf_token():
-    return api("GET", action="query", meta="tokens")["query"]["tokens"]["csrftoken"]
-
-def set_claim(entity, prop, datavalue, datatype, token):
-    existing = entity.get("claims", {}).get(prop, [])
-    if existing and existing[0].get("mainsnak", {}).get("datavalue", {}).get("value") == datavalue:
-        return False
-    summary = "Sync with DatabaseRadar open data release"
-    if existing:
-        claim = {"id": existing[0]["id"], "type": "statement", "rank": "normal",
-                 "mainsnak": {"snaktype": "value", "property": prop,
-                              "datavalue": {"value": datavalue, "type": datatype}}}
-        res = api("POST", action="wbsetclaim", claim=json.dumps(claim), bot="1",
-                  summary=summary, token=token)
-    else:
-        res = api("POST", action="wbcreateclaim", entity=ITEM, property=prop,
-                  snaktype="value", value=json.dumps(datavalue), bot="1",
-                  summary=summary, token=token)
-    if "error" in res:
-        sys.exit(f"::error::Wikidata edit of {prop} failed: {res['error']}")
-    return True
-
 def claim_values(entity, prop):
     out = []
     for c in entity.get("claims", {}).get(prop, []):
@@ -81,18 +58,7 @@ def main():
         problems.append(f"Zenodo ID on Wikidata is {zids}, expected {zenodo_id}")
     if problems:
         sys.exit("::error::" + "; ".join(problems))
-    today = datetime.datetime.now(datetime.timezone.utc).date()
-    token = csrf_token()
-    release = f"v{today:%Y.%m.%d}"
-    changed = []
-    if set_claim(entity, "P348", release, "string", token):
-        changed.append("P348")
-    time_value = {"time": f"+{today.isoformat()}T00:00:00Z", "timezone": 0, "before": 0,
-                  "after": 0, "precision": 11,
-                  "calendarmodel": "http://www.wikidata.org/entity/Q1985727"}
-    if set_claim(entity, "P5017", time_value, "time", token):
-        changed.append("P5017")
-    print(f"Wikidata {ITEM} matches Zenodo {zenodo_id}. Updated: {', '.join(changed) or 'nothing'}.")
+    print(f"Wikidata {ITEM} matches Zenodo {zenodo_id}.")
 
 if __name__ == "__main__":
     main()

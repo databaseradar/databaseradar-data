@@ -43,13 +43,17 @@ def set_claim(entity, prop, datavalue, datatype, token):
     existing = entity.get("claims", {}).get(prop, [])
     if existing and existing[0].get("mainsnak", {}).get("datavalue", {}).get("value") == datavalue:
         return False
-    claim = {"type": "statement", "rank": "normal",
-             "mainsnak": {"snaktype": "value", "property": prop,
-                          "datavalue": {"value": datavalue, "type": datatype}}}
+    summary = "Sync with DatabaseRadar open data release"
     if existing:
-        claim["id"] = existing[0]["id"]
-    res = api("POST", action="wbsetclaim", claim=json.dumps(claim), bot="1",
-              summary="Sync with DatabaseRadar open data release", token=token)
+        claim = {"id": existing[0]["id"], "type": "statement", "rank": "normal",
+                 "mainsnak": {"snaktype": "value", "property": prop,
+                              "datavalue": {"value": datavalue, "type": datatype}}}
+        res = api("POST", action="wbsetclaim", claim=json.dumps(claim), bot="1",
+                  summary=summary, token=token)
+    else:
+        res = api("POST", action="wbcreateclaim", entity=ITEM, property=prop,
+                  snaktype="value", value=json.dumps(datavalue), bot="1",
+                  summary=summary, token=token)
     if "error" in res:
         sys.exit(f"::error::Wikidata edit of {prop} failed: {res['error']}")
     return True

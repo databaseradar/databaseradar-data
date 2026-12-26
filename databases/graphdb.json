@@ -15,8 +15,8 @@
   "license_notes": "Closed source. The Free edition costs nothing but is limited to a single parallel query; the Enterprise edition adds high-availability clustering and Elasticsearch, OpenSearch, Solr and Kafka connectors under a commercial license. Since 2024 the product is marketed by Graphwise, formed by the merger of Ontotext and Semantic Web Company.",
   "open_source": false,
   "first_release_year": 2014,
-  "latest_version": "11.5.3",
-  "latest_release_date": null,
+  "latest_version": "12.0.0",
+  "latest_release_date": "2026-12-16",
   "deployment": [
     "self-hosted"
   ],
@@ -52,7 +52,7 @@
     "https://db-engines.com/en/system/GraphDB",
     "https://help.graphwise.ai/en/graphdb/graphdb-release-notes.html"
   ],
-  "last_verified": "2026-12-07",
+  "last_verified": "2026-12-26",
   "free_access": {
     "model": "free-tier-permanent",
     "limits_summary": "GraphDB Free: free to use; concurrency limited to a single query in parallel; no data-size or query-volume limits stated. Enterprise adds unlimited parallel queries and extra connectors.",

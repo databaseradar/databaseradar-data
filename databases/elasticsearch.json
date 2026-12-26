@@ -16,7 +16,7 @@
   "open_source": true,
   "first_release_year": 2010,
   "latest_version": "9.5.7",
-  "latest_release_date": null,
+  "latest_release_date": "2026-11-23",
   "deployment": [
     "self-hosted",
     "managed",
@@ -58,7 +58,7 @@
     "https://www.elastic.co/jp/about/board",
     "https://en.wikipedia.org/wiki/Elasticsearch"
   ],
-  "last_verified": "2026-12-03",
+  "last_verified": "2026-12-26",
   "tags": [
     "hybrid-search"
   ],

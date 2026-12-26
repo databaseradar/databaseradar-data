@@ -18,8 +18,8 @@
   "license_notes": "The self-hostable platform on GitHub is Apache 2.0. Xata's proprietary storage engine (Xatastor), multi-region deployment code and some multi-tenant security features stay closed and are used in Xata Cloud and BYOC deployments.",
   "open_source": true,
   "first_release_year": 2022,
-  "latest_version": null,
-  "latest_release_date": null,
+  "latest_version": "rolling",
+  "latest_release_date": "2026-10-22",
   "deployment": [
     "self-hosted",
     "managed",

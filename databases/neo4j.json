@@ -14,8 +14,8 @@
   "license_notes": "Community Edition is GPLv3. Enterprise Edition and other self-managed commercial editions are closed source under the Neo4j Software Agreement since the company moved to an open-core model in 2018.",
   "open_source": true,
   "first_release_year": 2010,
-  "latest_version": "2026.10.2",
-  "latest_release_date": "2026-11-06",
+  "latest_version": "2026.11.0",
+  "latest_release_date": "2026-12-10",
   "deployment": [
     "self-hosted",
     "managed",
@@ -46,12 +46,13 @@
     "arangodb"
   ],
   "sources": [
+    "https://neo4j.com/release-notes/",
     "https://neo4j.com/release-notes/database/neo4j-2026-10-2/",
     "https://neo4j.com/release-notes/database/neo4j-2026-10-0/",
     "https://neo4j.com/licensing/",
     "https://en.wikipedia.org/wiki/Neo4j"
   ],
-  "last_verified": "2026-12-03",
+  "last_verified": "2026-12-25",
   "free_access": {
     "model": "fully-free-open-source",
     "limits_summary": "Community Edition: free to download, GPL3-licensed with community support; limits include no automatic HA, no hot backups, no multi-database support, and GDS community capped at 4 CPU cores.",

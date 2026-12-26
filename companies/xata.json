@@ -66,7 +66,7 @@
     "https://xata.io/blog/xata-series-a-announcement",
     "https://yespress.io/xata-io"
   ],
-  "last_verified": "2026-12-11",
+  "last_verified": "2026-12-26",
   "founded_year_source": "https://yespress.io/xata-io",
   "founded_year_note": "YesPress lists Xata as founded in 2020 by Monica Sarbu; TechCrunch covered its launch in September 2021.",
   "origin": [
@@ -78,5 +78,6 @@
     }
   ],
   "contact_url": "https://xata.io/contact-support",
+  "founders_source": "https://xata.io/blog/xata-series-a-announcement",
   "profile_url": "https://databaseradar.com/companies/xata/"
 }

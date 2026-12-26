@@ -19,7 +19,7 @@ dragonflydb,DragonflyDB Ltd.,company,private,,,2022,Tel Aviv,IL,21000000,dragonf
 duckdb-foundation,Stichting DuckDB Foundation,foundation,non-profit,,,2021,Amsterdam,NL,,duckdb,https://duckdb.foundation/,2026-12-03,https://databaseradar.com/companies/duckdb-foundation/
 duckdb-labs,DuckDB Labs B.V. (DuckLabs),company,acquired,,amazon-web-services,2021,Amsterdam,NL,,duckdb,https://duckdblabs.com,2026-12-03,https://databaseradar.com/companies/duckdb-labs/
 elastic,Elastic N.V.,company,public,NYSE:ESTC,,2012,Amsterdam,NL,,elasticsearch,https://www.elastic.co,2026-12-03,https://databaseradar.com/companies/elastic/
-ferretdb-inc,FerretDB Inc.,company,private,,,2021,,US,,ferretdb,https://www.ferretdb.com,2026-12-07,https://databaseradar.com/companies/ferretdb-inc/
+ferretdb-inc,FerretDB Inc.,company,private,,,2021,,US,,ferretdb,https://www.ferretdb.com,2026-12-26,https://databaseradar.com/companies/ferretdb-inc/
 firebird-foundation,Firebird Foundation,foundation,non-profit,,,2002,Prague,CZ,,firebird,https://firebirdsql.org/en/firebird-foundation/,2026-12-03,https://databaseradar.com/companies/firebird-foundation/
 gel-data,Gel Data Inc.,company,defunct,,,2019,San Francisco,US,,gel,https://www.geldata.com,2026-12-11,https://databaseradar.com/companies/gel-data/
 google,Google LLC,cloud-provider,subsidiary,,,1998,Mountain View,US,,google-bigquery|firebase-realtime-database|google-cloud-firestore|google-cloud-spanner|google-cloud-bigtable|leveldb,https://cloud.google.com/products/databases,2026-12-03,https://databaseradar.com/companies/google/
@@ -41,7 +41,7 @@ microsoft,Microsoft Corporation,cloud-provider,public,NASDAQ:MSFT,,1975,Redmond,
 mongodb-inc,"MongoDB, Inc.",company,public,NASDAQ:MDB,,2007,New York,US,,mongodb,https://www.mongodb.com,2026-12-03,https://databaseradar.com/companies/mongodb-inc/
 motherduck,MotherDuck,company,private,,,2022,Seattle,US,100000000,motherduck,https://motherduck.com,2026-12-11,https://databaseradar.com/companies/motherduck/
 neo4j-inc,"Neo4j, Inc.",company,private,,,2007,San Mateo,US,485000000,neo4j,https://neo4j.com,2026-12-03,https://databaseradar.com/companies/neo4j-inc/
-objectbox-ltd,ObjectBox Ltd,company,private,,,2015,Munich,DE,,objectbox,https://objectbox.io,2026-12-11,https://databaseradar.com/companies/objectbox-ltd/
+objectbox-ltd,ObjectBox Ltd,company,private,,,2015,Munich,DE,,objectbox,https://objectbox.io,2026-12-26,https://databaseradar.com/companies/objectbox-ltd/
 oceanbase,"OceanBase (Beijing OceanBase Technology Co., Ltd.)",company,private,,,2020,Beijing,CN,,oceanbase,https://en.oceanbase.com,2026-12-03,https://databaseradar.com/companies/oceanbase/
 ontotext,Ontotext,company,private,,,2000,Sofia,BG,,graphdb,https://www.ontotext.com,2026-12-03,https://databaseradar.com/companies/ontotext/
 openlink-software,"OpenLink Software, Inc.",company,private,,,1992,Needham Heights,US,,virtuoso,https://www.openlinksw.com/,2026-12-07,https://databaseradar.com/companies/openlink-software/
@@ -85,6 +85,6 @@ vesoft,Vesoft Inc.,company,private,,,2018,Cupertino,US,,nebulagraph,https://www.
 vespa-ai,Vespa.ai AS,company,private,,,2023,Trondheim,NO,31000000,vespa,https://vespa.ai/,2026-12-07,https://databaseradar.com/companies/vespa-ai/
 victoriametrics,VictoriaMetrics,company,private,,,2018,San Francisco,US,,victoriametrics,https://victoriametrics.com,2026-12-03,https://databaseradar.com/companies/victoriametrics/
 weaviate,Weaviate B.V.,company,private,,,2019,Amsterdam,NL,67700000,weaviate,https://weaviate.io,2026-12-03,https://databaseradar.com/companies/weaviate/
-xata,Xata,company,acquired,,clickhouse-inc,2020,San Francisco,US,35000000,xata,https://xata.io,2026-12-11,https://databaseradar.com/companies/xata/
+xata,Xata,company,acquired,,clickhouse-inc,2020,San Francisco,US,35000000,xata,https://xata.io,2026-12-26,https://databaseradar.com/companies/xata/
 yugabyte,"Yugabyte, Inc.",company,private,,,2016,Sunnyvale,US,290000000,yugabytedb,https://www.yugabyte.com,2026-12-03,https://databaseradar.com/companies/yugabyte/
 zilliz,"Zilliz, Inc.",company,private,,,2017,Redwood City,US,113000000,milvus,https://zilliz.com,2026-12-03,https://databaseradar.com/companies/zilliz/

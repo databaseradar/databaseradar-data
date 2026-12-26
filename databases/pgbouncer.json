@@ -65,5 +65,7 @@
     "https://github.com/pgbouncer/pgbouncer"
   ],
   "last_verified": "2026-12-26",
+  "radar_ring": "adopt",
+  "radar_updated": "2026-12-26",
   "profile_url": "https://databaseradar.com/databases/pgbouncer/"
 }

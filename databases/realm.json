@@ -52,5 +52,7 @@
   ],
   "last_verified": "2026-12-11",
   "radar_not_placed_reason": "MongoDB deprecated the Realm SDKs and Device Sync in September 2024 and ended them on 30 September 2025.",
+  "radar_ring": "hold",
+  "radar_updated": "2026-12-26",
   "profile_url": "https://databaseradar.com/databases/realm/"
 }

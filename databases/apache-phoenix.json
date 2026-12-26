@@ -39,5 +39,7 @@
     "https://apache.rediris.es/phoenix/phoenix-5.3.2/CHANGES.md"
   ],
   "last_verified": "2026-12-26",
+  "radar_ring": "assess",
+  "radar_updated": "2026-12-26",
   "profile_url": "https://databaseradar.com/databases/apache-phoenix/"
 }

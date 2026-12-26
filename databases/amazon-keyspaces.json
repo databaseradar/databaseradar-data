@@ -38,5 +38,7 @@
     "https://aws.amazon.com/about-aws/whats-new/2026/01/amazon-keyspaces-apache-cassandra-pre-warming-warmthroughput-tables/"
   ],
   "last_verified": "2026-12-26",
+  "radar_ring": "trial",
+  "radar_updated": "2026-12-26",
   "profile_url": "https://databaseradar.com/databases/amazon-keyspaces/"
 }

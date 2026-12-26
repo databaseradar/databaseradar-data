@@ -55,5 +55,6 @@
     "notes": "The page does not say whether the free plan is permanent; it is shown as an ongoing $0 tier, which is an inference. Audit logs kept for 7 days on Free."
   },
   "radar_not_placed_reason": "Upstash discontinued the service on 11 March 2025, after a six-month wind-down.",
+  "radar_ring": null,
   "profile_url": "https://databaseradar.com/databases/upstash-kafka/"
 }

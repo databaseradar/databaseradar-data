@@ -45,7 +45,7 @@
     "https://postgis.net/documentation/faq/",
     "https://github.com/postgis/postgis"
   ],
-  "last_verified": "2026-12-03",
+  "last_verified": "2026-12-28",
   "free_access": {
     "model": "fully-free-open-source",
     "limits_summary": "Not applicable (open-source spatial extension for PostgreSQL).",

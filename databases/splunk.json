@@ -14,8 +14,8 @@
   "license_notes": "Commercial software licensed by ingest volume or workload; a limited free tier exists. Splunk has been part of Cisco since March 2024.",
   "open_source": false,
   "first_release_year": 2005,
-  "latest_version": "10.6.2",
-  "latest_release_date": "2026-11-19",
+  "latest_version": "10.6.3",
+  "latest_release_date": "2026-12-23",
   "deployment": [
     "self-hosted",
     "managed"
@@ -39,13 +39,14 @@
     "clickhouse"
   ],
   "sources": [
+    "https://help.splunk.com/en/splunk-enterprise/release-notes-and-updates/release-notes/10.6",
     "https://help.splunk.com/en/splunk-enterprise/release-notes-and-updates/release-notes/10.6/whats-new",
     "https://www.splunk.com/en_us/blog/platform/announcing-splunk-cloud-platform-10-6-and-splunk-enterprise-10-6.html",
     "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2024/m03/cisco-completes-acquisition-of-splunk.html",
     "https://visualstudiomagazine.com/Articles/2005/11/15/Profile-In-Search-of-Better-DataCenter-Management.aspx",
     "https://en.wikipedia.org/wiki/Splunk"
   ],
-  "last_verified": "2026-12-03",
+  "last_verified": "2026-12-29",
   "free_access": {
     "model": "free-tier-permanent",
     "limits_summary": "Observability Cloud Free Edition: up to 15 hosts with no time limit (log monitoring marked coming soon). Other Splunk products have free trials with no length stated.",

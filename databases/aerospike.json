@@ -13,8 +13,8 @@
   "license_notes": "Community Edition server is AGPLv3; Enterprise and Federal editions are closed-source and add features such as multi-record transactions, durable deletes and cross-datacenter replication.",
   "open_source": true,
   "first_release_year": 2012,
-  "latest_version": "8.2.0",
-  "latest_release_date": "2026-09-29",
+  "latest_version": "8.2.0.1",
+  "latest_release_date": "2026-10-28",
   "deployment": [
     "self-hosted",
     "managed"
@@ -42,6 +42,7 @@
     "valkey"
   ],
   "sources": [
+    "https://github.com/aerospike/aerospike-server/releases/latest",
     "https://aerospike.com/docs/database/release",
     "https://aerospike.com/docs/database/release.md",
     "https://aerospike.com/docs/reference/faq",
@@ -49,7 +50,7 @@
     "https://aerospike.com/docs/database/reference/faq/",
     "https://en.wikipedia.org/wiki/Aerospike_(database)"
   ],
-  "last_verified": "2026-12-04",
+  "last_verified": "2026-12-29",
   "free_access": {
     "model": "free-tier-permanent",
     "limits_summary": "Community Edition is free; no namespace, data-size or node caps are stated. No free cloud tier stated.",

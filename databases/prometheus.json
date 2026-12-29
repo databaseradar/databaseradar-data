@@ -9,8 +9,8 @@
   "license": "Apache-2.0",
   "open_source": true,
   "first_release_year": 2015,
-  "latest_version": "3.16.0",
-  "latest_release_date": "2026-11-05",
+  "latest_version": "3.17.0",
+  "latest_release_date": "2026-12-10",
   "deployment": [
     "self-hosted",
     "managed"
@@ -38,12 +38,13 @@
     "timescaledb"
   ],
   "sources": [
+    "https://prometheus.io/download/",
     "https://prometheus.io/docs/introduction/overview/",
     "https://github.com/prometheus/prometheus/releases/tag/v3.16.0",
     "https://endoflife.date/prometheus",
     "https://prometheus.io/blog/2024/11/14/prometheus-3-0/"
   ],
-  "last_verified": "2026-12-03",
+  "last_verified": "2026-12-29",
   "free_access": {
     "model": "fully-free-open-source",
     "limits_summary": "Not applicable (all components available under Apache 2 License on GitHub).",

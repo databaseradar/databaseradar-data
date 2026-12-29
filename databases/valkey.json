@@ -11,7 +11,7 @@
   "open_source": true,
   "first_release_year": 2024,
   "latest_version": "9.2.2",
-  "latest_release_date": "2026-12-09",
+  "latest_release_date": "2026-12-08",
   "releases": [
     {
       "version": "9.2.2",
@@ -166,12 +166,13 @@
     "hazelcast"
   ],
   "sources": [
+    "https://endoflife.date/valkey",
     "https://valkey.io/download/",
     "https://github.com/valkey-io/valkey/releases/tag/9.2.2",
     "https://www.linuxfoundation.org/press/linux-foundation-launches-open-source-valkey-community",
     "https://github.com/valkey-io/valkey"
   ],
-  "last_verified": "2026-12-10",
+  "last_verified": "2026-12-29",
   "free_access": {
     "model": "fully-free-open-source",
     "limits_summary": "Not applicable (BSD open-source key/value datastore).",

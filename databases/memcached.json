@@ -9,8 +9,8 @@
   "license": "BSD-3-Clause",
   "open_source": true,
   "first_release_year": 2003,
-  "latest_version": "1.6.46",
-  "latest_release_date": "2026-11-28",
+  "latest_version": "1.6.47",
+  "latest_release_date": "2026-12-12",
   "deployment": [
     "self-hosted",
     "managed"
@@ -35,6 +35,7 @@
     "hazelcast"
   ],
   "sources": [
+    "https://memcached.org/downloads",
     "https://memcached.org/",
     "https://github.com/memcached/memcached",
     "https://github.com/memcached/memcached/blob/master/LICENSE",
@@ -43,7 +44,7 @@
     "https://memcached.org/about",
     "https://docs.memcached.org/releasenotes/releasenotes1628"
   ],
-  "last_verified": "2026-12-05",
+  "last_verified": "2026-12-29",
   "free_access": {
     "model": "fully-free-open-source",
     "limits_summary": "Not applicable (described on the site as free and open source).",

@@ -14,7 +14,7 @@
   "open_source": true,
   "first_release_year": 2008,
   "latest_version": "3.10.0",
-  "latest_release_date": "2026-11-25",
+  "latest_release_date": "2026-11-24",
   "deployment": [
     "self-hosted"
   ],
@@ -35,13 +35,14 @@
     "etcd"
   ],
   "sources": [
+    "https://endoflife.date/zookeeper",
     "https://zookeeper.apache.org/releases/",
     "https://zookeeper.apache.org/news/",
     "https://zookeeper.apache.org/doc/r3.6.0/zookeeperOver.html",
     "https://go.mail-archive.com/dev@zookeeper.apache.org/msg76637.html",
     "https://en.wikipedia.org/wiki/Apache_ZooKeeper"
   ],
-  "last_verified": "2026-12-11",
+  "last_verified": "2026-12-29",
   "free_access": {
     "model": "fully-free-open-source",
     "limits_summary": "Not applicable (open-source coordination service).",

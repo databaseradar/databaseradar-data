@@ -9,8 +9,8 @@
   "license": "Apache-2.0",
   "open_source": true,
   "first_release_year": 2021,
-  "latest_version": "1.20.3",
-  "latest_release_date": "2026-12-01",
+  "latest_version": "1.21.0",
+  "latest_release_date": "2026-12-21",
   "releases": [
     {
       "version": "1.20.0",
@@ -107,12 +107,13 @@
     "turbopuffer"
   ],
   "sources": [
+    "https://qdrant.tech/changelog/",
     "https://qdrant.tech/about-us",
     "https://github.com/qdrant/qdrant",
     "https://github.com/qdrant/qdrant/releases",
     "https://qdrant.tech/blog/qdrant-1.20.x/"
   ],
-  "last_verified": "2026-12-03",
+  "last_verified": "2026-12-29",
   "free_access": {
     "model": "free-tier-permanent",
     "limits_summary": "Free Cloud tier, free forever: single-node cluster, 0.5 vCPU, 1 GB RAM, 4 GB disk, no high availability; free cloud inference with selected models.",

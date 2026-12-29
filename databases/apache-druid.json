@@ -13,7 +13,7 @@
   "open_source": true,
   "first_release_year": 2012,
   "latest_version": "39.0.0",
-  "latest_release_date": "2026-11-18",
+  "latest_release_date": "2026-11-19",
   "deployment": [
     "self-hosted",
     "managed"
@@ -45,7 +45,7 @@
     "https://github.com/apache/druid",
     "https://release-catalog.apache.org/druid/39.0.0/index.html"
   ],
-  "last_verified": "2026-12-03",
+  "last_verified": "2026-12-29",
   "free_access": {
     "model": "fully-free-open-source",
     "limits_summary": "Not applicable (Apache License 2.0 open-source project).",

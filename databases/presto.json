@@ -13,7 +13,7 @@
   "open_source": true,
   "first_release_year": 2013,
   "latest_version": "0.300",
-  "latest_release_date": "2026-11-04",
+  "latest_release_date": "2026-10-05",
   "deployment": [
     "self-hosted",
     "managed"
@@ -40,13 +40,14 @@
     "apache-hive"
   ],
   "sources": [
+    "https://prestodb.io/docs/current/release.html",
     "https://prestodb.io/",
     "https://github.com/prestodb/presto",
     "https://github.com/prestodb/presto/releases/tag/0.300",
     "https://prestodb.github.io/docs/current/release.html",
     "https://en.wikipedia.org/wiki/Presto_(SQL_query_engine)"
   ],
-  "last_verified": "2026-12-03",
+  "last_verified": "2026-12-29",
   "free_access": {
     "model": "fully-free-open-source",
     "limits_summary": "Not applicable (open-source SQL query engine, a Linux Foundation project).",

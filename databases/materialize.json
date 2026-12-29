@@ -10,8 +10,8 @@
   "license_notes": "Business Source License 1.1. The additional use grant allows production use within a single installation whose clusters stay under 24 GiB of memory and 48 GiB of disk in total (the free Community Edition), but not as a database service; each version converts to Apache-2.0 after its change date (2030-09-29 for the current licensed work). Self-managed use requires a license key.",
   "open_source": false,
   "first_release_year": 2020,
-  "latest_version": "26.53.0",
-  "latest_release_date": "2026-12-04",
+  "latest_version": "26.56.0",
+  "latest_release_date": "2026-12-23",
   "deployment": [
     "managed",
     "self-hosted"
@@ -43,7 +43,7 @@
     "https://materialize.com/blog/introduction/",
     "https://materialize.com/blog/materialize-for-everyone/"
   ],
-  "last_verified": "2026-12-06",
+  "last_verified": "2026-12-29",
   "free_access": {
     "model": "free-tier-permanent",
     "limits_summary": "Self-Managed Community License: free forever within usage limits of 24 GiB memory and 48 GiB disk. Cloud has a free trial with no length or expiry stated.",

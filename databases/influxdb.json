@@ -16,8 +16,8 @@
   "license_notes": "InfluxDB 3 Core is dual-licensed MIT or Apache-2.0 at the user's choice. InfluxDB 3 Enterprise and the InfluxDB Cloud services are commercial. Earlier 1.x and 2.x open-source lines (Go) remain in use; 2.x introduced the Flux language, which version 3 does not carry forward as a primary query language.",
   "open_source": true,
   "first_release_year": 2013,
-  "latest_version": "3.12.3",
-  "latest_release_date": "2026-11-20",
+  "latest_version": "3.12.4",
+  "latest_release_date": "2026-12-17",
   "deployment": [
     "self-hosted",
     "managed",
@@ -56,7 +56,7 @@
     "https://docs.influxdata.com/influxdb3/core/release-notes/",
     "https://www.influxdata.com"
   ],
-  "last_verified": "2026-12-03",
+  "last_verified": "2026-12-29",
   "free_access": {
     "model": "fully-free-open-source",
     "limits_summary": "InfluxDB 3 Core is free to self-host and open source with no license required, per the page. Cloud Serverless has a free tier with limited ingestion rates and 30-day retention (no numeric caps stated).",

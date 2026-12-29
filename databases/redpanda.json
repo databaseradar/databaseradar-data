@@ -16,8 +16,8 @@
   "license_notes": "Released under a source-available Business Source License from November 2020, with BSL code converting to Apache 2.0 four years after each merge and enterprise features under the Redpanda Community License. As of version 26.3 (November 2026) the docs describe both editions as governed by the Redpanda Community Edition License; free use is capped at 50 cores per organization, offering Redpanda as a commercial streaming service is prohibited, and features such as tiered storage, Iceberg topics, RBAC and audit logging need an enterprise license. The redpanda-data/redpanda GitHub repository was archived on 2026-11-12; its newest tags are for 26.2, and issues moved to redpanda-data/community.",
   "open_source": false,
   "first_release_year": 2020,
-  "latest_version": "26.3.1",
-  "latest_release_date": "2026-11-20",
+  "latest_version": "26.3.2",
+  "latest_release_date": "2026-12-09",
   "deployment": [
     "self-hosted",
     "managed",
@@ -50,7 +50,7 @@
     "https://www.redpanda.com/blog/open-source",
     "https://pricingsaas.com/companies/redpanda/diffs/2026W47"
   ],
-  "last_verified": "2026-12-11",
+  "last_verified": "2026-12-29",
   "free_access": {
     "model": "free-tier-permanent",
     "limits_summary": "Community Edition: free for up to 50 CPU cores per corporate entity. Serverless: 'start for free' with no credit card; throughput caps 100 MB/s write and 300 MB/s read; 5,000 partitions. BYOC: 14-day trial. Enterprise: 30-day trial.",

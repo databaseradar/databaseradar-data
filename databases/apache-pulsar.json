@@ -17,8 +17,8 @@
   "license_notes": "Apache License 2.0. Commercial managed services and distributions are offered by third parties such as StreamNative.",
   "open_source": true,
   "first_release_year": 2016,
-  "latest_version": "5.0.1",
-  "latest_release_date": "2026-10-26",
+  "latest_version": "5.0.2",
+  "latest_release_date": "2026-12-22",
   "deployment": [
     "self-hosted",
     "managed"
@@ -39,6 +39,7 @@
     "redpanda"
   ],
   "sources": [
+    "https://github.com/apache/pulsar/releases/latest",
     "https://pulsar.apache.org/release-notes/",
     "https://pulsar.apache.org/versions/",
     "https://pulsar.apache.org/blog/2026/10/05/announcing-apache-pulsar-5-0/",
@@ -46,7 +47,7 @@
     "https://siliconangle.com/2016/09/08/yahoo-open-sources-pulsar-a-low-latency-alternative-to-apache-kafka/",
     "https://endoflife.date/pulsar"
   ],
-  "last_verified": "2026-12-28",
+  "last_verified": "2026-12-29",
   "free_access": {
     "model": "fully-free-open-source",
     "limits_summary": "Not applicable (available under the Apache License, version 2.0).",

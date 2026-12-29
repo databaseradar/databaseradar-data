@@ -12,8 +12,8 @@
     "cloud-native"
   ],
   "status": "active",
-  "license": "source-available",
-  "license_notes": "Released under a source-available Business Source License from November 2020, with BSL code converting to Apache 2.0 four years after each merge and enterprise features under the Redpanda Community License. As of version 26.3 (November 2026) the docs describe both editions as governed by the Redpanda Community Edition License; free use is capped at 50 cores per organization, offering Redpanda as a commercial streaming service is prohibited, and features such as tiered storage, Iceberg topics, RBAC and audit logging need an enterprise license. The redpanda-data/redpanda GitHub repository was archived on 2026-11-12; its newest tags are for 26.2, and issues moved to redpanda-data/community.",
+  "license": "Redpanda Community Edition License",
+  "license_notes": "Both editions are governed by the Redpanda Community Edition License (Redpanda Data, Inc., last updated 5 Nov 2026). Free use is allowed on up to 50 cores across the organization. Offering Redpanda as a streaming or queuing service is prohibited, and enterprise features need a license key. The license is not an OSI-approved open-source license. The 2020 Business Source License history is not described in the current license text.",
   "open_source": false,
   "first_release_year": 2020,
   "latest_version": "26.3.2",
@@ -42,6 +42,7 @@
     "apache-pulsar"
   ],
   "sources": [
+    "https://www.redpanda.com/legal/redpanda-community-edition-license",
     "https://docs.redpanda.com/streaming/current/reference/releases/redpanda/",
     "https://www.redpanda.com/blog/redpanda-streaming-26-3",
     "https://docs.redpanda.com/current/get-started/licensing/overview",

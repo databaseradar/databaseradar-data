@@ -18,8 +18,8 @@
   "license_notes": "OpenLDAP Public License 2.8, an OSI-approved permissive license. Developed by Symas within the OpenLDAP Project; the 0.9 maintenance line and the 1.0 series (which adds page-level encryption and checksum support) are released in parallel.",
   "open_source": true,
   "first_release_year": 2011,
-  "latest_version": "1.0.3",
-  "latest_release_date": "2026-10-21",
+  "latest_version": "1.0.2",
+  "latest_release_date": "2026-09-08",
   "deployment": [
     "embedded"
   ],
@@ -40,6 +40,7 @@
     "leveldb"
   ],
   "sources": [
+    "https://github.com/LMDB/lmdb/tags",
     "https://www.symas.com/lmdb",
     "https://www.symas.com/symas-lmdb-tech-info",
     "https://lists.openldap.org/hyperkitty/list/openldap-announce@openldap.org/latest",
@@ -49,7 +50,7 @@
     "https://nxr.netbsd.org/xref/src/external/bsd/openldap/dist/libraries/liblmdb/LICENSE",
     "https://www.symas.com/about-symas"
   ],
-  "last_verified": "2026-12-11",
+  "last_verified": "2026-12-29",
   "free_access": {
     "model": "unknown",
     "limits_summary": "",

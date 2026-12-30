@@ -16,8 +16,8 @@
   "license_notes": "Community Edition is distributed under Apache 2.0 together with the Hazelcast Community License for some components; Enterprise Edition is proprietary. Since 5.4, CVE fixes reach Enterprise as soon as ready and Community only with minor or major releases; from 5.5 the CP Subsystem and Kubernetes Operator are Enterprise-only. The latest Community Edition release is 5.7.0; 5.7.2 is an Enterprise patch.",
   "open_source": true,
   "first_release_year": 2008,
-  "latest_version": "5.7.2",
-  "latest_release_date": "2026-10-09",
+  "latest_version": "5.7.0",
+  "latest_release_date": "2026-05-13",
   "deployment": [
     "self-hosted",
     "managed",
@@ -43,6 +43,7 @@
     "memcached"
   ],
   "sources": [
+    "https://github.com/hazelcast/hazelcast/tags",
     "https://docs.hazelcast.com/hazelcast/5.7/release-notes/enterprise",
     "https://docs.hazelcast.com/hazelcast/5.7/release-notes/community",
     "https://github.com/hazelcast/hazelcast/releases",
@@ -54,7 +55,7 @@
     "https://dbdb.io/db/hazelcast",
     "https://docs.hazelcast.com/hazelcast/5.7/release-notes/releases"
   ],
-  "last_verified": "2026-12-07",
+  "last_verified": "2026-12-29",
   "free_access": {
     "model": "unknown",
     "limits_summary": "",

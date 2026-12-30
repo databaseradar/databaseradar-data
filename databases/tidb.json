@@ -15,8 +15,8 @@
   "license_notes": "TiDB, TiKV and TiFlash are Apache 2.0; PingCAP sells an Enterprise edition and the managed TiDB Cloud service.",
   "open_source": true,
   "first_release_year": 2017,
-  "latest_version": "8.5.8",
-  "latest_release_date": "2026-08-27",
+  "latest_version": "26.3.31",
+  "latest_release_date": "2026-12-30",
   "deployment": [
     "self-hosted",
     "managed",
@@ -49,12 +49,13 @@
     "mysql"
   ],
   "sources": [
+    "https://github.com/pingcap/tidb/tags",
     "https://docs.pingcap.com/tidb/v8.5/release-8.5.8/",
     "https://docs.pingcap.com/releases/tidb-self-managed/llms.txt",
     "https://www.pingcap.com/tidb-release-support-policy/",
     "https://github.com/pingcap/tidb/releases"
   ],
-  "last_verified": "2026-12-03",
+  "last_verified": "2026-12-29",
   "tags": [
     "serverless"
   ],

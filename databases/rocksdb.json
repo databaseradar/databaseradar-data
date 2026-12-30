@@ -10,8 +10,8 @@
   "license_notes": "Dual-licensed: users may choose GPL-2.0 or Apache-2.0.",
   "open_source": true,
   "first_release_year": 2013,
-  "latest_version": "11.15.1",
-  "latest_release_date": "2026-11-22",
+  "latest_version": "11.14.0",
+  "latest_release_date": "2026-12-02",
   "deployment": [
     "embedded"
   ],
@@ -28,6 +28,7 @@
   "radar_ring": "adopt",
   "radar_updated": "2026-12-03",
   "sources": [
+    "https://github.com/facebook/rocksdb/tags",
     "https://raw.githubusercontent.com/facebook/rocksdb/main/HISTORY.md",
     "https://github.com/facebook/rocksdb",
     "https://github.com/facebook/rocksdb/releases",
@@ -36,7 +37,7 @@
     "https://db-engines.com/en/system/RocksDB",
     "https://engineering.fb.com/2013/11/21/core-data/under-the-hood-building-and-open-sourcing-rocksdb/"
   ],
-  "last_verified": "2026-12-03",
+  "last_verified": "2026-12-29",
   "free_access": {
     "model": "unknown",
     "limits_summary": "",

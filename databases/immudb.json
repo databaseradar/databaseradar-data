@@ -15,8 +15,8 @@
   "license_notes": "Releases from 1.9DOM.2 (December 2023) onward are under Business Source License 1.1, which allows production use except offering immudb to third parties in competition with Codenotary's paid versions; each version converts to Apache-2.0 four years after publication. Earlier versions were Apache-2.0, and some documentation pages still say Apache 2.0.",
   "open_source": false,
   "first_release_year": 2020,
-  "latest_version": "1.12.2",
-  "latest_release_date": "2026-12-01",
+  "latest_version": "1.12.5",
+  "latest_release_date": "2026-12-23",
   "deployment": [
     "self-hosted",
     "embedded"
@@ -40,6 +40,7 @@
     "tigerbeetle"
   ],
   "sources": [
+    "https://github.com/codenotary/immudb/tags",
     "https://github.com/codenotary/immudb",
     "https://raw.githubusercontent.com/codenotary/immudb/master/LICENSE",
     "https://raw.githubusercontent.com/codenotary/immudb/master/README.md",
@@ -49,7 +50,7 @@
     "https://docs.immudb.io/master/",
     "https://www.businesswire.com/news/home/20260505298955/en/"
   ],
-  "last_verified": "2026-12-11",
+  "last_verified": "2026-12-29",
   "free_access": {
     "model": "unknown",
     "limits_summary": "",

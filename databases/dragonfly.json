@@ -18,8 +18,8 @@
   "license_notes": "Since v2.1 (November 2026) Dragonfly is released under the Dragonfly Source-Available License (DSAL): production use is free up to 100 vCPUs in aggregate across all instances including replicas, non-production use is unlimited, larger use needs a commercial license, and it may not be offered or distributed as a standalone database, data store or caching product. Versions before v2.1 (for example v2.0.x) remain under Business Source License 1.1, whose v2.0.2 terms convert to Apache-2.0 on 1 November 2030 or four years after each version's release, whichever comes first.",
   "open_source": false,
   "first_release_year": 2022,
-  "latest_version": "2.1.0",
-  "latest_release_date": "2026-11-04",
+  "latest_version": "2.2.1",
+  "latest_release_date": "2026-12-16",
   "deployment": [
     "self-hosted",
     "managed"
@@ -47,6 +47,7 @@
     "hazelcast"
   ],
   "sources": [
+    "https://github.com/dragonflydb/dragonfly/tags",
     "https://github.com/dragonflydb/dragonfly/releases/tag/v2.1",
     "https://github.com/dragonflydb/dragonfly",
     "https://www.dragonflydb.io/docs/about/license",
@@ -55,7 +56,7 @@
     "https://www.businesswire.com/news/home/20230321005067/en/5408812/DragonflyDB-Announces-21m-in-New-Funding-and-General-Availability",
     "https://phoronix.com/news/Dragonfly-2.0-Released"
   ],
-  "last_verified": "2026-12-07",
+  "last_verified": "2026-12-29",
   "free_access": {
     "model": "free-tier-permanent",
     "limits_summary": "Self-managed Dragonfly Enterprise is free up to 100 vCPUs; custom pricing beyond 100 vCPUs. Dragonfly Cloud Flex tier starts at $36/month with a 'Start Free Trial' (length not stated).",

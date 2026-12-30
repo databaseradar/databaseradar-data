@@ -17,8 +17,8 @@
   "license_notes": "Since v25 the full server is under Apache 2.0, after former enterprise features such as binary backups, encryption at rest, audit logging and multi-namespace support were moved into the open-source build. Dgraph Labs joined Hypermode in November 2023, and Istari Digital acquired Dgraph from Hypermode in October 2025.",
   "open_source": true,
   "first_release_year": 2015,
-  "latest_version": "25.5.1",
-  "latest_release_date": "2026-10-22",
+  "latest_version": "25.5.2",
+  "latest_release_date": "2026-12-19",
   "deployment": [
     "self-hosted",
     "managed"
@@ -45,6 +45,7 @@
     "amazon-neptune"
   ],
   "sources": [
+    "https://github.com/dgraph-io/dgraph/tags",
     "https://github.com/dgraph-io/dgraph",
     "https://github.com/dgraph-io/dgraph/blob/main/CHANGELOG.md",
     "https://dbdb.io/db/dgraph",
@@ -52,7 +53,7 @@
     "https://discuss.dgraph.io/t/dgraph-labs-is-becoming-part-of-hypermode-dgraph-blog/19040",
     "https://www.prnewswire.com/news-releases/istari-digital-acquires-dgraph-to-strengthen-data-foundation-for-ai-and-engineering-302593246.html"
   ],
-  "last_verified": "2026-12-11",
+  "last_verified": "2026-12-29",
   "radar_ring": "trial",
   "radar_updated": "2026-12-13",
   "profile_url": "https://databaseradar.com/databases/dgraph/"

@@ -20,7 +20,7 @@
   "open_source": true,
   "first_release_year": 2019,
   "latest_version": "3.4.4.2",
-  "latest_release_date": "2026-11-30",
+  "latest_release_date": "2026-11-27",
   "deployment": [
     "self-hosted",
     "managed"
@@ -45,6 +45,7 @@
     "questdb"
   ],
   "sources": [
+    "https://github.com/taosdata/TDengine/tags",
     "https://tdengine.com/open-source/",
     "https://www.github.com/Taosdata/TDengine",
     "https://whatsnew.fyi/product/tdengine",
@@ -53,7 +54,7 @@
     "https://docs.tdengine.com/reference/components/taosadapter/",
     "https://segmentfault.com/a/1190000040052160/en"
   ],
-  "last_verified": "2026-12-11",
+  "last_verified": "2026-12-29",
   "free_access": {
     "model": "free-tier-permanent",
     "limits_summary": "TDengine All-in-One self-hosted use is free for fewer than 5,000 tags (the page is inconsistent and also says 'free forever for up to 5,000 tags'). Free-tier deployments have no standard support by default.",

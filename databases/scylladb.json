@@ -15,8 +15,8 @@
   "license_notes": "Since ScyllaDB 2025.1 the open-source and enterprise editions were merged into one product under the ScyllaDB Source Available License, free up to 10 TB of storage and 50 vCPUs per organization. ScyllaDB Open Source 6.2 was the last AGPL-3.0 release.",
   "open_source": false,
   "first_release_year": 2015,
-  "latest_version": "2026.4",
-  "latest_release_date": "2026-11-30",
+  "latest_version": "2026.4.2",
+  "latest_release_date": "2026-12-11",
   "deployment": [
     "self-hosted",
     "managed"
@@ -46,6 +46,7 @@
     "apache-hbase"
   ],
   "sources": [
+    "https://github.com/scylladb/scylladb/tags",
     "https://forum.scylladb.com/t/release-scylladb-2026-4/12829",
     "https://forum.scylladb.com/latest",
     "https://www.scylladb.com/2026/09/08/scylladb-2026-3/",
@@ -56,7 +57,7 @@
     "https://www.scylladb.com/2016/03/31/release-1-0/",
     "https://en.wikipedia.org/wiki/ScyllaDB"
   ],
-  "last_verified": "2026-12-03",
+  "last_verified": "2026-12-29",
   "free_access": {
     "model": "fully-free-open-source",
     "limits_summary": "Not applicable as a limits item: ScyllaDB Open Source is described on the site with a link to a community page; ScyllaDB Cloud free trials: a 30-day Developer Free Trial on smaller instances and a 48-hour production evaluation.",

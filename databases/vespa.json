@@ -21,8 +21,8 @@
   "license_notes": "All code in the main repository is Apache License 2.0. Vespa Cloud is a commercial managed service.",
   "open_source": true,
   "first_release_year": 2017,
-  "latest_version": "8.797.12",
-  "latest_release_date": "2026-12-03",
+  "latest_version": "8.806.16",
+  "latest_release_date": "2026-12-21",
   "deployment": [
     "self-hosted",
     "managed"
@@ -51,6 +51,7 @@
     "qdrant"
   ],
   "sources": [
+    "https://github.com/vespa-engine/vespa/tags",
     "https://vespa.ai/",
     "https://docs.vespa.ai/en/features.html",
     "https://docs.vespa.ai/en/learn/releases.html",
@@ -59,7 +60,7 @@
     "https://blog.vespa.ai/announcing-our-series-a-funding/",
     "https://techcrunch.com/2023/11/01/yahoo-spin-out-vespa-lands-31m-investment-from-blossom"
   ],
-  "last_verified": "2026-12-11",
+  "last_verified": "2026-12-29",
   "free_access": {
     "model": "fully-free-open-source",
     "limits_summary": "Vespa core engine: Apache 2.0, released as monthly snapshot builds (community support, no SLA). Vespa Cloud: $300 trial credit, no card needed, no time limit; cluster tears down when the credit runs out.",

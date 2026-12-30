@@ -14,8 +14,8 @@
   "license_notes": "Apache-2.0; the project is hosted by the Linux Foundation.",
   "open_source": true,
   "first_release_year": 2019,
-  "latest_version": "4.4.1",
-  "latest_release_date": "2026-10-05",
+  "latest_version": "4.5.0",
+  "latest_release_date": "2026-12-11",
   "deployment": [
     "embedded",
     "managed"
@@ -38,11 +38,12 @@
     "apache-iceberg"
   ],
   "sources": [
+    "https://github.com/delta-io/delta/tags",
     "https://github.com/delta-io/delta",
     "https://github.com/delta-io/delta/releases",
     "https://delta.io"
   ],
-  "last_verified": "2026-12-03",
+  "last_verified": "2026-12-29",
   "free_access": {
     "model": "fully-free-open-source",
     "limits_summary": "Not applicable (open-source storage framework).",

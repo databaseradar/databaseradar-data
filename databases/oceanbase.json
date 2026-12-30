@@ -16,7 +16,7 @@
   "open_source": true,
   "first_release_year": 2010,
   "latest_version": "5.0.1",
-  "latest_release_date": "2026-08-10",
+  "latest_release_date": "2026-07-27",
   "deployment": [
     "self-hosted",
     "managed"
@@ -45,6 +45,7 @@
     "google-cloud-spanner"
   ],
   "sources": [
+    "https://github.com/oceanbase/oceanbase/tags",
     "https://github.com/oceanbase/oceanbase",
     "https://github.com/oceanbase/oceanbase/blob/master/LICENSE",
     "https://github.com/oceanbase/oceanbase/releases",
@@ -52,7 +53,7 @@
     "https://db-engines.com/en/system/OceanBase",
     "https://en.oceanbase.com/blog/25510361600"
   ],
-  "last_verified": "2026-12-03",
+  "last_verified": "2026-12-29",
   "free_access": {
     "model": "fully-free-open-source",
     "limits_summary": "Community Edition: described as the free, open-source distributed database with full kernel capabilities; no usage limits stated.",

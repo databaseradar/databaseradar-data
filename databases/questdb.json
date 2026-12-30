@@ -11,8 +11,8 @@
   "license_notes": "The open-source engine is Apache-2.0. QuestDB Enterprise, built on the same core, is proprietary and adds high availability, RBAC, automated backups and tiered object storage.",
   "open_source": true,
   "first_release_year": 2019,
-  "latest_version": "10.2.0",
-  "latest_release_date": "2026-11-10",
+  "latest_version": "10.4.0",
+  "latest_release_date": "2026-12-18",
   "deployment": [
     "self-hosted",
     "managed"
@@ -45,6 +45,7 @@
     "apache-druid"
   ],
   "sources": [
+    "https://github.com/questdb/questdb/tags",
     "https://questdb.com/release-notes/",
     "https://questdb.com/docs/",
     "https://questdb.com/about-us/",
@@ -52,7 +53,7 @@
     "https://raw.githubusercontent.com/questdb/questdb/master/LICENSE.txt",
     "https://dbdb.io/db/questdb"
   ],
-  "last_verified": "2026-12-03",
+  "last_verified": "2026-12-29",
   "free_access": {
     "model": "free-tier-permanent",
     "limits_summary": "Open Source edition: binaries, containers and source available; the page states its primary use as evaluation, prototyping and pilots. Enterprise is for production deployments. Free Enterprise trial with no length stated.",

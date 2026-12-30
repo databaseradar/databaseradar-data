@@ -14,8 +14,8 @@
   "license_notes": "Dual-licensed: the Apache-2 Edition covers the core, while features such as compression and continuous aggregates are in the Community Edition under the source-available Timescale License (TSL), which bars offering it as a hosted database service. The maintainer Timescale renamed itself Tiger Data in June 2025.",
   "open_source": true,
   "first_release_year": 2017,
-  "latest_version": "2.32.2",
-  "latest_release_date": "2026-12-01",
+  "latest_version": "2.32.3",
+  "latest_release_date": "2026-12-10",
   "deployment": [
     "self-hosted",
     "managed"
@@ -44,6 +44,7 @@
     "victoriametrics"
   ],
   "sources": [
+    "https://github.com/timescale/timescaledb/tags",
     "https://github.com/timescale/timescaledb/releases",
     "https://github.com/timescale/timescaledb/blob/2.32.2/CHANGELOG.md",
     "https://www.tigerdata.com/docs/about/latest/changelog",
@@ -51,7 +52,7 @@
     "https://www.tigerdata.com/newsroom/timescale-becomes-tiger-data-defining-a-new-standard-as-the-fastest-postgresql-platform-for-modern-applications",
     "https://i-programmer.info/news/84/10648.html"
   ],
-  "last_verified": "2026-12-04",
+  "last_verified": "2026-12-29",
   "free_access": {
     "model": "fully-free-open-source",
     "limits_summary": "Not applicable (self-hosted open-source TimescaleDB is described as free).",

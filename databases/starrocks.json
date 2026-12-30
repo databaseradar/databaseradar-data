@@ -11,8 +11,8 @@
   "license_notes": "Moved from the Elastic License 2.0 to Apache-2.0 in December 2022 and was contributed by CelerData to the Linux Foundation in 2023. CelerData offers a commercial managed service.",
   "open_source": true,
   "first_release_year": 2020,
-  "latest_version": "4.1.8",
-  "latest_release_date": "2026-11-18",
+  "latest_version": "4.1.10",
+  "latest_release_date": "2026-12-30",
   "deployment": [
     "self-hosted",
     "managed"
@@ -41,6 +41,7 @@
     "singlestore"
   ],
   "sources": [
+    "https://github.com/StarRocks/starrocks/tags",
     "https://github.com/StarRocks/starrocks/releases",
     "https://newreleases.io/project/github/StarRocks/starrocks/release/4.1.8",
     "https://docs.starrocks.io/releasenotes/release-4.1/",
@@ -49,7 +50,7 @@
     "https://www.hpcwire.com/bigdatawire/2023/02/14/celerdata-contributes-starrocks-to-the-linux-foundation/",
     "https://db-engines.com/en/system/StarRocks"
   ],
-  "last_verified": "2026-12-03",
+  "last_verified": "2026-12-29",
   "free_access": {
     "model": "fully-free-open-source",
     "limits_summary": "Not applicable (software licensed under the Apache License, Version 2.0).",
